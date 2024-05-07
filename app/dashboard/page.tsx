@@ -4,10 +4,8 @@ import Sidebar from '../components/Sidebar'
 
 export default function dashboard() {
   return (
-    <RootLayout>
-      <div className='mx-auto w-full'>
-        <Sidebar />
-      </div>
-    </RootLayout>
+    <div className='mx-auto w-full'>
+      <Sidebar />
+    </div>
   )
 }
