@@ -3,7 +3,7 @@
 import React from 'react'
 import Logo from './logo'
 import Image from 'next/image'
-import { dropDownIcon, homeIcon } from "../helpers/svgs"
+import { campaignIcon, dropDownIcon, earningIcon, homeIcon, messagesIcon, progressIcon, settingsIcon } from "../helpers/svgs"
 import { usePathname } from 'next/navigation'
 import SideBarBtn from './SideBarBtn'
 import { SideButtonProps } from '../types'
@@ -14,7 +14,11 @@ export default function Sidebar() {
   console.log(currentPage)
 
   const SidebarOptions: Record<string, SideButtonProps> = {
-    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard'}
+    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard'},
+    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns'},
+    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages'},
+    "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history'},
+    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings'},
   }
   return (
     <div className='p-10 shadow-md w-60 md:w-80'>
@@ -34,8 +38,19 @@ export default function Sidebar() {
         </div>
       </div>
 
-      <div>
-        <SideBarBtn options={SidebarOptions[currentPage]}/>
+      {/* Pages */}
+      <div className='mt-6'>
+        {Object.values(SidebarOptions).map((option, idx) => (
+          <SideBarBtn option={option} key={idx}/>
+        ))}
+      </div>
+
+      {/* Profile Information */}
+      <div className='bg-[#E7F5FF] p-4 flex flex-col justify-center items-center gap-y-2'>
+          {progressIcon()}
+          <h5 className='text-[13px] md:text-[16px] text-primary font-bold'>Profile Information</h5>
+          <p className='text-[10px] md:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
+          <button className='bg-primary py-2 text-center text-[10px] md:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
       </div>
     </div>
   )
