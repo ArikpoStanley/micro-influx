@@ -1,5 +1,12 @@
+import { getImageProps } from 'next/image';
+
 export interface SideButtonProps {
     name: string;
     icon: JSX.Element;
     active: boolean;
+}
+
+export interface CampaignShortcutProps {
+    text: string;
+    iconPath: string;
 }

@@ -7,11 +7,11 @@ import { campaignIcon, dropDownIcon, earningIcon, homeIcon, messagesIcon, progre
 import { usePathname } from 'next/navigation'
 import SideBarBtn from './SideBarBtn'
 import { SideButtonProps } from '../types'
+import { CampaignShortcuts } from '../data/dummyDatas'
+import CampaignShortcut from './CampaignShortcut'
 
 export default function Sidebar() {
   const currentPage = usePathname().substring(1);
-
-  console.log(currentPage)
 
   const SidebarOptions: Record<string, SideButtonProps> = {
     dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard'},
@@ -21,7 +21,7 @@ export default function Sidebar() {
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings'},
   }
   return (
-    <div className='p-10 shadow-md w-60 md:w-80'>
+    <div className='p-10 shadow-md w-60 md:w-96'>
       <div>
         <Logo />
         <div className='flex relative mt-6'>
@@ -46,11 +46,22 @@ export default function Sidebar() {
       </div>
 
       {/* Profile Information */}
-      <div className='bg-[#E7F5FF] p-4 flex flex-col justify-center items-center gap-y-2'>
+      <div className='bg-[#E7F5FF] p-4 flex flex-col justify-center items-center gap-y-2 my-12'>
           {progressIcon()}
           <h5 className='text-[13px] md:text-[16px] text-primary font-bold'>Profile Information</h5>
           <p className='text-[10px] md:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
           <button className='bg-primary py-2 text-center text-[10px] md:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
+      </div>
+
+      {/* Campaign Shortcuts */}
+      <div>
+        <div className='flex justify-between mb-5'>
+          <h6 className='text-[13px] md:text-[16px] font-medium'>Campaign Shortcuts</h6>
+          <button className='bg-[#E7F5FF] text-[10px] text-primary py-1 px-2 rounded-[4px] font-medium'>View All</button>
+        </div>
+        {CampaignShortcuts.map((campaign, idx) => (
+          <CampaignShortcut campaign={campaign} key={idx}/>
+        ))}
       </div>
     </div>
   )
