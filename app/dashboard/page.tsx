@@ -2,7 +2,7 @@ import React from 'react'
 import RootLayout from '../layout'
 import Sidebar from '../components/Sidebar'
 
-export default function dashboard() {
+export default function Dashboard() {
   return (
     <div className='mx-auto w-full'>
       {/* <Sidebar /> */}
