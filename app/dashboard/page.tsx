@@ -1,13 +1,15 @@
 import React from 'react'
 import DashboardHeader from './components/DashboardHeader'
 import FinancialOverview from './components/FinancialOverview'
+import ProfileInfo from './components/ProfileInfo'
 
 export default function Dashboard() {
   return (
     <div className='mx-auto w-full py-10'>
       <DashboardHeader />
-      <div className='grid grid-cols-3'>
+      <div className='grid grid-cols-3 py-4 gap-4'>
         <FinancialOverview />
+        <ProfileInfo />
       </div>
     </div>
   )

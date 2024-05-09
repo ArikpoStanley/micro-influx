@@ -5,7 +5,7 @@ import { FinanceOverview } from '@/app/data/dummyDatas'
 
 export default function FinancialOverview() {
   return (
-    <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-2xl gap-4 my-4'>
+    <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-2xl gap-4'>
         <div className='flex items-center justify-between border-b pb-2'>
             <h6 className='text-white text-xl font-medium'>Financial Overview</h6>
             <div className='flex items-center justify-between gap-3 text-[#E9E9E9] text-lg'>
