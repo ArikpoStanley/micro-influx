@@ -10,3 +10,8 @@ export interface CampaignShortcutProps {
     text: string;
     iconPath: string;
 }
+
+export interface FinanceProps {
+    title: string;
+    amount: string;
+}

@@ -21,7 +21,7 @@ export default function Sidebar() {
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings'},
   }
   return (
-    <div className='px-4 py-10 md:p-10 shadow-md rounded-r-2xl w-60 md:w-96'>
+    <div className='px-4 py-10 md:p-10 shadow-md rounded-r-2xl md:rounded-none w-60 md:w-96'>
       <div>
         <Logo />
         <div className='flex relative mt-6'>

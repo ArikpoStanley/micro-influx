@@ -1,11 +1,14 @@
 import React from 'react'
-import RootLayout from '../layout'
-import Sidebar from '../components/Sidebar'
+import DashboardHeader from './components/DashboardHeader'
+import FinancialOverview from './components/FinancialOverview'
 
 export default function Dashboard() {
   return (
-    <div className='mx-auto w-full'>
-      {/* <Sidebar /> */}
+    <div className='mx-auto w-full py-10'>
+      <DashboardHeader />
+      <div className='grid grid-cols-3'>
+        <FinancialOverview />
+      </div>
     </div>
   )
 }
