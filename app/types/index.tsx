@@ -15,3 +15,5 @@ export interface FinanceProps {
     title: string;
     amount: string;
 }
+
+export type DisplayOptions = 'grid' | 'tiles';
