@@ -21,7 +21,7 @@ export default function Sidebar() {
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings'},
   }
   return (
-    <div className='p-10 shadow-md w-60 md:w-96'>
+    <div className='px-4 py-10 md:p-10 shadow-md rounded-r-2xl w-60 md:w-96'>
       <div>
         <Logo />
         <div className='flex relative mt-6'>
@@ -46,7 +46,7 @@ export default function Sidebar() {
       </div>
 
       {/* Profile Information */}
-      <div className='bg-[#E7F5FF] p-4 flex flex-col justify-center items-center gap-y-2 my-12'>
+      <div className='bg-[#E7F5FF] p-4 rounded-lg flex flex-col justify-center items-center gap-y-2 my-12'>
           {progressIcon()}
           <h5 className='text-[13px] md:text-[16px] text-primary font-bold'>Profile Information</h5>
           <p className='text-[10px] md:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
