@@ -21,12 +21,12 @@ export default function FinancialOverview() {
           <div className='flex gap-2 items-center'>
             <p>Total Fund in Escrow</p>
             {dot()}
-            <p>$350</p>
+            <p className='font-bold'>$350</p>
           </div>
           <div className='flex gap-2 items-center'>
             <p>Total Income</p>
             {dot()}
-            <p>$350</p>
+            <p className='font-bold'>$850</p>
           </div>
         </div>
     </div>

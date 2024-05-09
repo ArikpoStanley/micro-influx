@@ -7,7 +7,7 @@ export default function ProfileInfo() {
         <div className='py-4 px-6 rounded-2xl border border-primary text-[13px]'>
             <div className='flex justify-between items-center border-b pb-2'>
                 <h4 className='text-[20px] font-medium text-primary'>Profile Information</h4>
-                <div className='text-[#0D98FE]'>{linkIcon()}</div>
+                <button className='text-[#0D98FE]'>{linkIcon()}</button>
             </div>
 
             <div className='flex items-center gap-2 my-4'>
