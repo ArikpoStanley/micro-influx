@@ -19,6 +19,17 @@ export interface FinanceProps {
 export type ViewOptions = 'grid' | 'list';
 
 export type ViewStoreType = {
-    display: string;
-    setDisplay: (value: string) => void;
+    view: string;
+    setView: (value: string) => void;
 };
+
+export interface CampaignProps {
+    title: string;
+    brand: string;
+    type: string;
+    description: string;
+    budget: string;
+    image: string;
+    posted: string;
+    bookmarked: boolean;
+}
