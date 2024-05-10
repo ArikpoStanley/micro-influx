@@ -16,4 +16,9 @@ export interface FinanceProps {
     amount: string;
 }
 
-export type DisplayOptions = 'grid' | 'tiles';
+export type ViewOptions = 'grid' | 'list';
+
+export type ViewStoreType = {
+    display: string;
+    setDisplay: (value: string) => void;
+};
