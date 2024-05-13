@@ -3,7 +3,7 @@ import { CampaignProps } from '@/app/types'
 import Image from 'next/image'
 import React from 'react'
 
-export default function CampaignCard({ campaign }: { campaign: CampaignProps }) {
+export default function CampaignCardList({ campaign }: { campaign: CampaignProps }) {
     return (
         <div className='my-4 rounded-2xl shadow-md p-6'>
             <div className='flex justify-between items-start'>
