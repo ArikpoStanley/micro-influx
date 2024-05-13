@@ -6,13 +6,13 @@ import ExploreCampaignsSection from './ExploreCampaignsSection'
 
 export default function Dashboard() {
   return (
-    <div className='mx-auto w-full py-10'>
+    <div className='mx-4 md:mx-auto w-full py-4 lg:py-10'>
       <DashboardHeader />
-      <div className='grid grid-cols-3 py-4 gap-4'>
+      {/* <div className='grid grid-cols-3 py-4 gap-4'>
         <FinancialOverview />
         <ProfileInfo />
       </div>
-      <ExploreCampaignsSection />
+      <ExploreCampaignsSection /> */}
     </div>
   )
 }
