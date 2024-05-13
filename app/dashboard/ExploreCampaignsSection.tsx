@@ -7,17 +7,29 @@ import { Campaigns } from '../data/dummyDatas'
 import { useViewStore } from './store/viewStore'
 import CampaignCardGrid from './components/CampaignCardGrid'
 import { ViewStoreType } from '../types'
+import CampaignCardMobile from './components/CampaignCardMobile'
 
 export default function ExploreCampaignsSection() {
   const { view } = useViewStore() as ViewStoreType;
 
   return (
-    <div className='mt-4'>
-      <ExploreHeader />
-      <div className={`mt-4 ${view === 'grid' ? 'grid grid-cols-3 gap-4' : ''}`}>
-        {Campaigns.map((campaign, index) => {
-          return view === 'list' ? <CampaignCardList campaign={campaign} key={index} /> : <CampaignCardGrid campaign={campaign} key={index} />
-        })}
+    <div>
+      <div className='hidden lg:block mt-4'>
+        <ExploreHeader />
+        <div className={`mt-4 ${view === 'grid' ? 'grid grid-cols-3 gap-4' : ''}`}>
+          {Campaigns.map((campaign, index) => {
+            return view === 'list' ? <CampaignCardList campaign={campaign} key={index} /> : <CampaignCardGrid campaign={campaign} key={index} />
+          })}
+        </div>
+      </div>
+
+      {/* Mobile View */}
+      <div className='lg:hidden mt-4'>
+        <div className='mt-4'>
+          {Campaigns.map((campaign, index) => {
+            return <CampaignCardMobile campaign={campaign} key={index} />
+          })}
+        </div>
       </div>
     </div>
   )
