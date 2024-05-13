@@ -13,10 +13,10 @@ export default function FinancialOverview() {
                 {linkIcon()}
             </div>
         </div>
-        <div className='flex gap-14'>
+        <div className='grid grid-cols-3'>
           {FinanceOverview.map((finance, idx) => <Finance finance={finance} key={idx} />)}
         </div>
-        <div className='flex gap-4 text-white text-[16px]'>
+        <div className='flex gap-2 text-white text-[16px]'>
           <h4 className='font-bold'>January Summary:</h4>
           <div className='flex gap-2 items-center'>
             <p>Total Fund in Escrow</p>

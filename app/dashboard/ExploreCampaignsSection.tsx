@@ -16,7 +16,7 @@ export default function ExploreCampaignsSection() {
     <div>
       <div className='hidden lg:block mt-4'>
         <ExploreHeader />
-        <div className={`mt-4 ${view === 'grid' ? 'grid grid-cols-3 gap-4' : ''}`}>
+        <div className={`mt-4 ${view === 'grid' ? 'grid grid-cols-2 xl:grid-cols-3 gap-4' : ''}`}>
           {Campaigns.map((campaign, index) => {
             return view === 'list' ? <CampaignCardList campaign={campaign} key={index} /> : <CampaignCardGrid campaign={campaign} key={index} />
           })}

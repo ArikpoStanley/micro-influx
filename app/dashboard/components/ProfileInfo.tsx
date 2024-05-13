@@ -1,6 +1,10 @@
+'use client'
+
 import { linkIcon, progressBar } from '@/app/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
+import ProgressBar from "@ramonak/react-progress-bar";
+
 
 export default function ProfileInfo() {
     return (
@@ -12,11 +16,11 @@ export default function ProfileInfo() {
 
             <div className='flex items-center gap-2 my-4'>
                 <Image src='/images/oliviaDp.png' width={56} height={56} className='rounded-lg' alt='Olivia Dp' />
-                <div className=''>
+                <div className='w-full'>
                     <h6 className='text-primary font-bold'>Olivia Jacobs Jacobs</h6>
-                    <div className='flex items-center justify-between'>
-                        {progressBar()}
-                        <p className='font-medium text-[#0D1821]'>15%</p>
+                    <div className='items-center'>
+                        <ProgressBar completed={15} animateOnRender baseBgColor='#B4DFFF' bgColor='#0D98FE'/>
+                        {/* <span className='font-medium text-[#0D1821]'>15%</span> */}
                     </div>
                 </div>
             </div>
