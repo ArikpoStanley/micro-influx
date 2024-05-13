@@ -13,6 +13,10 @@ const config: Config = {
       },
       colors: {
         primary: '#053559',
+      },
+      screens: {
+        xs: '290px',
+        miniFold: { max: '290px' },
       }
     },
   },

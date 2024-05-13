@@ -20,7 +20,7 @@ export default function DashboardHeader() {
       </header>
 
       {/* Mobile Header */}
-      <header className='pr-4'>
+      <header className='pr-1'>
         <div className='lg:hidden flex justify-between'>
           <div className='rounded-md bg-[url("/images/think.png")] bg-cover h-8 w-8'></div>
           <Logo />
