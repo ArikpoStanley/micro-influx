@@ -1,16 +1,23 @@
 import React from 'react'
 import Logo from './logo'
 import { usePathname } from 'next/navigation'
-import path from 'path';
+import AuthButton from './buttons/AuthButton';
+import { ButtonOptionProps, LinkProps } from '@/types';
 
 export default function Header() {
     const pathname = usePathname();
 
-    const links = [
+    const links: Array<LinkProps> = [
         { name: 'Home', path: '/', active: pathname === '/' },
         { name: 'How it Works', path: '/how-it-works', active: pathname === '/how-it-works' },
         {name: 'Contact Us', path: '/contact-us', active: pathname === '/contact-us'}
+    ];
+
+    const authOptions: Array<ButtonOptionProps> = [
+        {name: 'Login', path: '/login', type: 'primary'},
+        {name: 'Sign Up', path: '/signup', type: 'secondary'},
     ]
+
     return (
         <div className='flex justify-between items-center'>
             <Logo />
@@ -19,7 +26,11 @@ export default function Header() {
                     <a className={link.active ? 'text-primary font-medium' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
                 ))}
             </div>
-            <div></div>
+            <div className='flex gap-4'>
+                {authOptions.map((option, idx) => (
+                    <AuthButton options={option} key={idx} />
+                ))}
+            </div>
         </div>
     )
 }

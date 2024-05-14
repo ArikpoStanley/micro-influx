@@ -34,3 +34,15 @@ export interface CampaignProps {
     posted: string;
     bookmarked: boolean;
 }
+
+export interface LinkProps {
+    name: string;
+    path: string;
+    active: boolean;
+}
+
+export interface ButtonOptionProps {
+    name: string;
+    path: string;
+    type?: 'primary' | 'secondary';
+}
