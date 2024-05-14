@@ -21,13 +21,14 @@ export default function Header() {
     return (
         <div className='flex justify-between items-center'>
             <Logo />
-            <div className='flex gap-10'>
+            <div className='flex gap-8 xl:gap-10'>
                 {links.map((link, idx) => (
                     <a className={link.active ? 'text-primary font-medium' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
                 ))}
             </div>
             <div className='flex gap-4'>
                 {authOptions.map((option, idx) => (
+                    console.log(option.type),
                     <AuthButton options={option} key={idx} />
                 ))}
             </div>

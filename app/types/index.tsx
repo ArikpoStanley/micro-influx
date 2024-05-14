@@ -44,5 +44,5 @@ export interface LinkProps {
 export interface ButtonOptionProps {
     name: string;
     path: string;
-    type?: 'primary' | 'secondary';
+    type: 'primary' | 'secondary';
 }
