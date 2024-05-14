@@ -11,8 +11,17 @@ const config: Config = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      colors: {
+        primary: '#053559',
+      },
+      screens: {
+        xs: '290px',
+        miniFold: { max: '290px' },
+      }
     },
   },
-  plugins: [],
+  plugins: [
+    // require('tailwind-scrollbar'),
+  ],
 };
 export default config;
