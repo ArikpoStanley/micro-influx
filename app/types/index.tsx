@@ -46,3 +46,8 @@ export interface ButtonOptionProps {
     path: string;
     type: 'primary' | 'secondary';
 }
+
+export interface WhyProps {
+    title: string;
+    description: string;
+}

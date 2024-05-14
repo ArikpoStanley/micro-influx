@@ -23,7 +23,7 @@ export default function Header() {
             <Logo />
             <div className='flex gap-8 xl:gap-10'>
                 {links.map((link, idx) => (
-                    <a className={link.active ? 'text-primary font-medium' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
+                    <a className={link.active ? 'text-primary font-semibold' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
                 ))}
             </div>
             <div className='flex gap-4'>
