@@ -4,6 +4,8 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Sidebar from "./components/Sidebar";
 import { usePathname } from "next/navigation";
+import Header from "./components/Header";
+import { SidebarPages } from "./data/appData";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -18,13 +20,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const pathname = usePathname();
-  
+
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className="flex gap-5 mx-auto w-full max-w-screen lg:max-w-[1440px]">
-          {pathname === '/' ? "Header" : <Sidebar />}
-          {children}
+        <div className='mx-auto w-full max-w-screen lg:max-w-[1440px]'>
+          {SidebarPages.includes(pathname) ?
+            <div className="flex gap-5">
+              <Sidebar />
+              {children}
+            </div> :
+            <div className="py-6 px-10">
+              <Header />
+              {children}
+            </div>}
         </div>
       </body>
     </html>
