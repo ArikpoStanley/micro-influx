@@ -64,3 +64,8 @@ export interface TestimonialProps {
     rating: number;
     review: string;
 }
+
+export interface FAQProps {
+    question: string;
+    answer: string;
+}

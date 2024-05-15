@@ -1,5 +1,5 @@
 import { collaborateIcon, discoverIcon, profileIcon } from "@/helpers/svgs";
-import { ButtonOptionProps, HowProps, WhyProps } from "@/types";
+import { ButtonOptionProps, FAQProps, HowProps, WhyProps } from "@/types";
 
 export const SidebarPages: Array<string> = [
     '/dashboard',
@@ -51,3 +51,38 @@ export const SidebarPages: Array<string> = [
     path: '/signup',
     type: 'primary'
   };
+
+  export const FAQs: Array<FAQProps> = [
+    {
+      question: 'Requirements hurting should status chime existing users?',
+      answer: "Team based later keep speed bandwagon too users anomalies. Bandwagon respectively want synergize do emails alarming cadence didn't. Resources dive most hurting businesses driving intersection live. Involved an closing way meeting as weaponize only ballpark ditching. Back build blue offline intersection charts today. Social procrastinating feed exploratory hiring people principles."
+    },
+    {
+      question: 'What is Micro Influx?',
+      answer: 'Micro Influx is a platform that connects brands with influencers to create authentic and impactful collaborations.'
+    },
+    {
+      question: 'How do I get started?',
+      answer: 'Getting started on Micro Influx is easy. Simply sign up as a brand or influencer, create a profile, and start exploring opportunities.'
+    },
+    {
+      question: 'What are the benefits of using Micro Influx?',
+      answer: 'Micro Influx offers a diverse network of influencers, seamless collaboration, real results, and personalized support.'
+    },
+    {
+      question: 'How do I collaborate with influencers?',
+      answer: 'Collaborating with influencers on Micro Influx is simple. Discover opportunities, connect with influencers, and start collaborating.'
+    },
+    {
+      question: 'What type of campaigns can I create?',
+      answer: 'You can create a variety of campaigns on Micro Influx, including product reviews, sponsored posts, giveaways, and more.'
+    },
+    {
+      question: 'How can I track the performance of my campaigns?',
+      answer: 'You can track the performance of your campaigns on Micro Influx through real-time analytics and insights.'
+    },
+    {
+      question: 'What is the pricing for using Micro Influx?',
+      answer: 'Micro Influx offers flexible pricing plans for brands and influencers. Sign up to explore our pricing options.'
+    },
+  ]
