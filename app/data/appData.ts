@@ -1,4 +1,5 @@
-import { WhyProps } from "@/types";
+import { collaborateIcon, discoverIcon, profileIcon } from "@/helpers/svgs";
+import { HowProps, WhyProps } from "@/types";
 
 export const SidebarPages: Array<string> = [
     '/dashboard',
@@ -26,3 +27,21 @@ export const SidebarPages: Array<string> = [
       description: "Receive dedicated assistance from our support team. We prioritize your success, providing personalized support to ensure a smooth and rewarding journey with Micro Influx."
     },
   ]; 
+
+  export const hows: Array<HowProps> = [
+    {
+      title: 'Create Your Profile',
+      description: 'Sign up as a brand or influencer and craft a compelling profile that reflects your unique identity and offerings.',
+      icon: profileIcon()
+    },
+    {
+      title: 'Discover Opportunities',
+      description: 'Explore a myriad of campaigns or influencers that perfectly align with your objectives and brand identity.',
+      icon: discoverIcon()
+    },
+    {
+      title: 'Collaborate',
+      description: 'Connect, collaborate, and witness the impact of authentic partnerships.',
+      icon: collaborateIcon()
+    }
+  ];

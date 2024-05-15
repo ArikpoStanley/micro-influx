@@ -1,4 +1,5 @@
 import HeroSection from "./components/HeroSection";
+import HowSection from "./components/HowSection";
 import WhySection from "./components/WhySection";
 
 export default function Home() {
@@ -6,6 +7,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col gap-28">
       <HeroSection />
       <WhySection />
+      <HowSection />
     </main>
   );
 }

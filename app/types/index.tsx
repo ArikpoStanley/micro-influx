@@ -51,3 +51,9 @@ export interface WhyProps {
     title: string;
     description: string;
 }
+
+export interface HowProps {
+    title: string;
+    description: string;
+    icon: JSX.Element;
+}
