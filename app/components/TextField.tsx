@@ -26,9 +26,9 @@ export const TextField = ({
       return (
         <div onClick={toggleVisibility} className="cursor-pointer">
           {showPassword ? (
-            <HiMiniLockClosed />
+            <HiMiniLockOpen />
           ) : (
-           <HiMiniLockOpen />
+            <HiMiniLockClosed />
           )}
         </div>
       );
@@ -39,7 +39,7 @@ export const TextField = ({
   return (
     <div className="relative w-full">
       <input
-        type={type === "password" && !showPassword ? "text" : type}
+        type={type === "password" && showPassword ? "text" : type}
         className="border-[1px] border-[#BFBFBF] rounded-lg w-full py-[9px] px-[9px] font-normal text-xs"
         placeholder={placeholder}
       />
