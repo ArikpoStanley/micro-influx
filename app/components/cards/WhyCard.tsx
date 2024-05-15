@@ -4,10 +4,11 @@ import React from 'react'
 
 export default function WhyCard({why}: {why: WhyProps}) {
   return (
-    <div className='border min-h-[410px] rounded-2xl pt-12 px-8 flex flex-col gap-4'>
-        <Image src='/images/whyIcon.png' height={80} width={80} alt='Pattern design' />
-        <h5 className='text-primary font-bold text-xl'>{why.title}</h5>
-        <p className='text-[#737373]'>{why.description}</p>
+    <div className='hover:bg-primary group border min-h-[410px] rounded-2xl py-12 px-8 flex flex-col gap-4'>
+        <Image src='/images/whyIcon.png' height={80} width={80} alt='Pattern design' className='group-hover:hidden' />
+        <Image src='/images/whyIconActive.png' height={80} width={80} alt='Pattern design' className='hidden group-hover:block' />
+        <h5 className='text-primary font-bold text-xl group-hover:text-white'>{why.title}</h5>
+        <p className='text-[#737373] group-hover:text-white'>{why.description}</p>
     </div>
   )
 }
