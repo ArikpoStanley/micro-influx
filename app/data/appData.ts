@@ -1,5 +1,5 @@
 import { collaborateIcon, discoverIcon, profileIcon } from "@/helpers/svgs";
-import { HowProps, WhyProps } from "@/types";
+import { ButtonOptionProps, HowProps, WhyProps } from "@/types";
 
 export const SidebarPages: Array<string> = [
     '/dashboard',
@@ -45,3 +45,9 @@ export const SidebarPages: Array<string> = [
       icon: collaborateIcon()
     }
   ];
+
+  export const GetStartedBtnOptions: ButtonOptionProps = {
+    name: 'Get Started',
+    path: '/signup',
+    type: 'primary'
+  };

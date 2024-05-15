@@ -1,3 +1,4 @@
+import CTASection from "./components/CTASection";
 import HeroSection from "./components/HeroSection";
 import HowSection from "./components/HowSection";
 import WhySection from "./components/WhySection";
@@ -8,6 +9,7 @@ export default function Home() {
       <HeroSection />
       <WhySection />
       <HowSection />
+      <CTASection />
     </main>
   );
 }

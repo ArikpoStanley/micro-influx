@@ -14,6 +14,7 @@ const config: Config = {
       colors: {
         primary: '#053559',
         secondary: '#FF3366',
+        grayish: '#737373',
       },
       screens: {
         xs: '290px',
