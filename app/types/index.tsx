@@ -57,3 +57,10 @@ export interface HowProps {
     description: string;
     icon: JSX.Element;
 }
+
+export interface TestimonialProps {
+    name: string;
+    country: string;
+    rating: number;
+    review: string;
+}

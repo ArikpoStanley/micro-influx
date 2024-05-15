@@ -1,6 +1,6 @@
 import { title } from "process"
 import Finance from "../dashboard/components/Finance"
-import { CampaignProps, CampaignShortcutProps, FinanceProps } from "../types"
+import { CampaignProps, CampaignShortcutProps, FinanceProps, TestimonialProps } from "../types"
 
 export const CampaignShortcuts: Array<CampaignShortcutProps> = [
     { text: 'TechGuru Tech Review Series', iconPath: '/images/techGuru.png' },
@@ -58,3 +58,48 @@ export const Campaigns: Array<CampaignProps> = [
         bookmarked: true
     }
 ]
+
+export const testimonials: Array<TestimonialProps> = [
+    { 
+        name: "Michael Adebayo",
+        country: "Nigeria",
+        rating: 4,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Ajose Joshua",
+        country: "UK",
+        rating: 5,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Juliet Okafor",
+        country: "South Korea",
+        rating: 3,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Joseph Adeeyo",
+        country: "Nigeria",
+        rating: 4,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Stanley",
+        country: "Nigeria",
+        rating: 4,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Benny Uku",
+        country: "Canada",
+        rating: 4,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+    { 
+        name: "Wenceslas",
+        country: "Nigeria",
+        rating: 4,
+        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+    },
+];
