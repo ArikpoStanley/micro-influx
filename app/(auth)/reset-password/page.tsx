@@ -17,7 +17,7 @@ function page() {
         New Password
       </label>
       <div className="flex flex-col gap-[4px]">
-        <TextField placeholder="Enter Your Password" icon="eye" />
+        <TextField placeholder="Enter Your Password" icon="eye" type="password" />
         <Button label="Reset Password" />
       </div>
     </div>
