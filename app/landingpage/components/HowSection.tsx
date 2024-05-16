@@ -9,8 +9,8 @@ export default function HowSection() {
     <div className='grid grid-cols-2 items-center max-w-full'>
       <Image src="/images/howImg.png" alt="How it works" width={700} height={561} className='-ml-10' />
       <div className='max-w-[400px] mx-auto'>
-        <h3 className='text-primary font-semibold text-4xl mb-8'>How It Works</h3>
-        <div className='flex flex-col gap-8'>
+        <h3 className='text-primary font-semibold text-3xl midDesktop:text-4xl mb-8'>How It Works</h3>
+        <div className='flex flex-col gap-4 midDesktop:gap-8'>
           {hows.map((how: HowProps, index: number) => (
             <HowCard how={how} key={index} />
           ))}
