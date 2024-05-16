@@ -4,7 +4,7 @@ import React from 'react'
 
 export default function WhyCard({why}: {why: WhyProps}) {
   return (
-    <div className='hover:bg-primary group border min-h-[410px] rounded-2xl py-12 px-8 flex flex-col gap-4'>
+    <div className='hover:bg-primary group border minDesktop:min-h-[410px] rounded-2xl p-6 minDesktop:py-12 minDesktop:px-8 flex flex-col gap-4 items-center minDesktop:items-start text-center minDesktop:text-left'>
         <Image src='/images/whyIcon.png' height={80} width={80} alt='Pattern design' className='group-hover:hidden' />
         <Image src='/images/whyIconActive.png' height={80} width={80} alt='Pattern design' className='hidden group-hover:block' />
         <h5 className='text-primary font-bold text-xl group-hover:text-white'>{why.title}</h5>

@@ -8,10 +8,10 @@ import WhySection from "./components/WhySection";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col minDesktop:gap-28">
+    <main className="flex min-h-screen flex-col gap-16 minDesktop:gap-28">
       <HeroSection />
-      {/* <WhySection />
-      <HowSection />
+      <WhySection />
+      {/* <HowSection />
       <CTASection />
       <ClientsReviewSection />
       <FAQSection />
