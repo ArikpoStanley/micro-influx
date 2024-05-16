@@ -64,7 +64,7 @@ export const testimonials: Array<TestimonialProps> = [
         name: "Michael Adebayo",
         country: "Nigeria",
         rating: 4,
-        review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
+        review: "Influencers, showcase your unique style and achievements with personalized profiles that highlight your reach, engage."
     },
     { 
         name: "Ajose Joshua",

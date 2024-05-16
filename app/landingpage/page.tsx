@@ -13,9 +13,9 @@ export default function Home() {
       <WhySection />
       <HowSection />
       <CTASection />
-      {/* <ClientsReviewSection />
+      <ClientsReviewSection />
       <FAQSection />
-      <NewsletterSection /> */}
+      {/* <NewsletterSection /> */}
     </main>
   );
 }
