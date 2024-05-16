@@ -69,3 +69,9 @@ export interface FAQProps {
     question: string;
     answer: string;
 }
+
+export interface SocialIconProps {
+    name: string;
+    url: string;
+    imagePath: string;
+}

@@ -6,6 +6,7 @@ import Sidebar from "./components/Sidebar";
 import { usePathname } from "next/navigation";
 import Header from "./components/Header";
 import { SidebarPages } from "./data/appData";
+import Footer from "./components/Footer";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -33,6 +34,7 @@ export default function RootLayout({
             <div className="py-6 px-10">
               <Header />
               {children}
+              <Footer />
             </div>}
         </div>
       </body>

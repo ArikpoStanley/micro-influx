@@ -1,5 +1,5 @@
 import { collaborateIcon, discoverIcon, profileIcon } from "@/helpers/svgs";
-import { ButtonOptionProps, FAQProps, HowProps, WhyProps } from "@/types";
+import { ButtonOptionProps, FAQProps, HowProps, SocialIconProps, WhyProps } from "@/types";
 
 export const SidebarPages: Array<string> = [
     '/dashboard',
@@ -85,4 +85,11 @@ export const SidebarPages: Array<string> = [
       question: 'What is the pricing for using Micro Influx?',
       answer: 'Micro Influx offers flexible pricing plans for brands and influencers. Sign up to explore our pricing options.'
     },
+  ]
+
+  export const socialIcons: Array<SocialIconProps> = [
+    {name: 'Facebook', imagePath: '/images/facebook.png', url: 'https://www.facebook.com'},
+    {name: 'X', imagePath: '/images/X.png', url: 'https://www.x.com'},
+    {name: 'Instagram', imagePath: '/images/instagram.png', url: 'https://www.instagram.com'},
+    {name: 'LinkedIn', imagePath: '/images/linkedin.png', url: 'https://www.linkedin.com'},
   ]
