@@ -273,3 +273,20 @@ export function backArrow() {
     </svg>
   )
 }
+
+export function upArrow() {
+  return (
+    <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5.25 16.0469L12 9.29688L18.75 16.0469" stroke="#191919" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )
+}
+
+export function downArrow() {
+  return (
+    <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5.25 9.29688L12 16.0469L18.75 9.29688" stroke="#191919" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+
+  )
+}

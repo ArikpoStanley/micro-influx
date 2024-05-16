@@ -19,6 +19,9 @@ const config: Config = {
       screens: {
         xs: '290px',
         miniFold: { max: '290px' },
+        minDesktop: '900px',
+        midDesktop: '1024px',
+        maxDesktop: '1300px',
       }
     },
   },
