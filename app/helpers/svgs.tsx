@@ -290,3 +290,20 @@ export function downArrow() {
 
   )
 }
+
+export function newsLetterBottom() {
+  return (
+    <svg width="128" height="129" viewBox="0 0 128 129" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 60.6719C0 27.5348 26.8629 0.671875 60 0.671875H128V68.6719C128 101.809 101.137 128.672 68 128.672H0V60.6719Z" fill="#2EC4B6" />
+      <path d="M28 68.6719C28 46.5805 45.9086 28.6719 68 28.6719H100V60.6719C100 82.7633 82.0914 100.672 60 100.672H28V68.6719Z" fill="white" />
+    </svg>
+  )
+}
+
+export function newsLetterTop() {
+  return (
+    <svg width="128" height="129" viewBox="0 0 128 129" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 80.6719C0 36.4891 35.8172 0.671875 80 0.671875H128V48.6719C128 92.8547 92.1828 128.672 48 128.672H0V80.6719Z" fill="#FF3366" />
+    </svg>
+  )
+}

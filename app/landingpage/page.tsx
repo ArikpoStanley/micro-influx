@@ -3,6 +3,7 @@ import CTASection from "./components/CTASection";
 import FAQSection from "./components/FAQSection";
 import HeroSection from "./components/HeroSection";
 import HowSection from "./components/HowSection";
+import NewsletterSection from "./components/NewsletterSection";
 import WhySection from "./components/WhySection";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
       <CTASection />
       <ClientsReviewSection />
       <FAQSection />
+      <NewsletterSection />
     </main>
   );
 }
