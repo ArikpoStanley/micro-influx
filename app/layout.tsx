@@ -25,16 +25,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className='mx-auto w-full max-w-screen lg:max-w-[1440px]'>
+        <div className='mx-auto w-full max-w-screen minDesktop:max-w-[1440px]'>
           {SidebarPages.includes(pathname) ?
             <div className="flex gap-5">
               <Sidebar />
               {children}
             </div> :
-            <div className="py-6 px-10">
+            <div className="py-6 px-4 minDesktop:px-10">
               <Header />
               {children}
-              <Footer />
+              {/* <Footer /> */}
             </div>}
         </div>
       </body>

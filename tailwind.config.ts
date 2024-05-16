@@ -18,8 +18,7 @@ const config: Config = {
         blueish: '#E7F5FF',
       },
       screens: {
-        xs: '290px',
-        miniFold: { max: '290px' },
+        fold: '360px',
         minDesktop: '900px',
         midDesktop: '1024px',
         maxDesktop: '1300px',

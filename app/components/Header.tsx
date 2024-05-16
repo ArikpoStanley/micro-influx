@@ -3,6 +3,7 @@ import Logo from './logo'
 import { usePathname } from 'next/navigation'
 import AuthButton from './buttons/AuthButton';
 import { ButtonOptionProps, LinkProps } from '@/types';
+import { hamburgerMenu } from '@/helpers/svgs';
 
 export default function Header() {
     const pathname = usePathname();
@@ -21,16 +22,14 @@ export default function Header() {
     return (
         <div className='flex justify-between items-center'>
             <Logo />
-            <div className='flex gap-8 xl:gap-10'>
+            <button className='minDesktop:hidden'>{hamburgerMenu()}</button>
+            <div className='hidden minDesktop:flex gap-8 xl:gap-10'>
                 {links.map((link, idx) => (
                     <a className={link.active ? 'text-primary font-semibold' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
                 ))}
             </div>
-            <div className='flex gap-4'>
-                {authOptions.map((option, idx) => (
-                    console.log(option.type),
-                    <AuthButton options={option} key={idx} />
-                ))}
+            <div className='hidden minDesktop:flex gap-4'>
+                {authOptions.map((option, idx) => (<AuthButton options={option} key={idx} />))}
             </div>
         </div>
     )
