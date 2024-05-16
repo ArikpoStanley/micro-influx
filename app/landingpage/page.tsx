@@ -11,8 +11,8 @@ export default function Home() {
     <main className="flex min-h-screen flex-col gap-16 minDesktop:gap-28">
       <HeroSection />
       <WhySection />
-      {/* <HowSection />
-      <CTASection />
+      <HowSection />
+      {/* <CTASection />
       <ClientsReviewSection />
       <FAQSection />
       <NewsletterSection /> */}
