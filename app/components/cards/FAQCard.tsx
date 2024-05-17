@@ -8,9 +8,9 @@ export default function FAQCard({faq}: {faq: FAQProps}) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className={`border px-6 py-8 rounded-lg overflow-hidden transition-max-height duration-500 ease-in-out ${isOpen ? 'max-h-96 bg-[#E7F5FF] border-primary' : 'max-h-24'}`}>
+    <div className={`border px-6 py-8 rounded-lg overflow-hidden transition-max-height duration-500 ease-in-out ${isOpen ? 'max-h-[28rem] bg-[#E7F5FF] border-primary' : 'max-h-24'}`}>
         <div className='flex justify-between items-center text-primary mb-4'>
-            <h6 className='xl:text-xl font-semibold'>{faq.question}</h6>
+            <h6 className='minDesktop:text-xl font-semibold'>{faq.question}</h6>
             <button onClick={() => setIsOpen(!isOpen)}>
               {isOpen ? upArrow() : downArrow()}
             </button>
