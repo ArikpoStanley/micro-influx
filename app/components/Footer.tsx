@@ -18,24 +18,24 @@ export default function Footer() {
 
     return (
         <div className='mt-28'>
-            <div className='grid grid-cols-2 mb-12 gap-8'>
+            <div className='minDesktop:grid grid-cols-2 mb-12 gap-8'>
                 <div className='w-full'>
-                    <h3 className='text-[31px] minDesktop:text-[40px] font-bold w-fit mb-10'>Micro-Influx</h3>
+                    <h3 className='text-[31px] minDesktop:text-[40px] font-black w-fit mb-4 minDesktop:mb-10 text-primary'>Micro-Influx</h3>
                     <p className='text-grayish midDesktop:text-[20px] leading-[32px]'>Influencers, showcase your unique style and achievements with personalized profiles that highlight your reach, engage</p>
-                    <div className='flex gap-6 mt-9'>
+                    <div className='flex gap-6 my-14 minDesktop:mt-9'>
                         {socialIcons.map((icon, idx) => (<SocialIcon icon={icon} key={idx} />))}
                     </div>
                 </div>
                 <div className='w-full'>
                     <h5 className='text-2xl font-bold mb-6'>Resources</h5>
-                    <div className='flex justify-between text-grayish midDesktop:text-xl'>
-                        <a href='#'>Plugin horizontal</a>
-                        <a href='#'>Figjam align</a>
-                        <a href='#'>Prototype duplicate</a>
+                    <div className='minDesktop:flex-row flex-col flex justify-between text-grayish midDesktop:text-xl'>
+                        <a href='#'>Plugin horizontal</a><br/>
+                        <a href='#'>Figjam align</a><br/>
+                        <a href='#'>Prototype duplicate</a><br/>
                     </div>
                 </div>
             </div>
-            <div className="bg-blueish flex justify-between items-start -mx-10 p-10">
+            <div className="bg-blueish minDesktop:flex-row flex-col gap-y-10 flex justify-between items-start minDesktop:-mx-20 -mx-10 p-10">
                 <div className="">
                     <div className="flex gap-2 items-center mb-2">
                         {languageIcon()}

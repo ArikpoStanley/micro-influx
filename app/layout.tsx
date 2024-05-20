@@ -31,10 +31,10 @@ export default function RootLayout({
               <Sidebar />
               {children}
             </div> :
-            <div className="py-6 px-4 minDesktop:px-10">
+            <div className="pt-6 px-4 minDesktop:px-10">
               <Header />
               {children}
-              {/* <Footer /> */}
+              <Footer />
             </div>}
         </div>
       </body>
