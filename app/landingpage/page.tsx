@@ -15,7 +15,7 @@ export default function Home() {
       <CTASection />
       <ClientsReviewSection />
       <FAQSection />
-      {/* <NewsletterSection /> */}
+      <NewsletterSection />
     </main>
   );
 }

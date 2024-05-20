@@ -291,20 +291,30 @@ export function downArrow() {
   )
 }
 
-export function newsLetterBottom() {
-  return (
+export function newsLetterBottom(size: "large" | "small") {
+  return size === 'large' ? (
     <svg width="128" height="129" viewBox="0 0 128 129" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0 60.6719C0 27.5348 26.8629 0.671875 60 0.671875H128V68.6719C128 101.809 101.137 128.672 68 128.672H0V60.6719Z" fill="#2EC4B6" />
       <path d="M28 68.6719C28 46.5805 45.9086 28.6719 68 28.6719H100V60.6719C100 82.7633 82.0914 100.672 60 100.672H28V68.6719Z" fill="white" />
     </svg>
+  ) : (
+    <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M-0.209473 26.3076C-0.209473 11.9736 11.4106 0.353516 25.7446 0.353516H55.1592V29.7681C55.1592 44.1022 43.5392 55.7222 29.2052 55.7222H-0.209473V26.3076Z" fill="#2EC4B6" />
+      <path d="M11.9023 29.7676C11.9023 20.2115 19.649 12.4648 29.2051 12.4648H43.0472V26.307C43.0472 35.8631 35.3006 43.6097 25.7445 43.6097H11.9023V29.7676Z" fill="white" />
+    </svg>
   )
 }
 
-export function newsLetterTop() {
-  return (
+export function newsLetterTop(size: "large" | "small") {
+  return size === "large" ? (
     <svg width="128" height="129" viewBox="0 0 128 129" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0 80.6719C0 36.4891 35.8172 0.671875 80 0.671875H128V48.6719C128 92.8547 92.1828 128.672 48 128.672H0V80.6719Z" fill="#FF3366" />
     </svg>
+  ) : (
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 24C0 10.7452 10.7452 0 24 0H40V16C40 29.2548 29.2548 40 16 40H0V24Z" fill="#FF3366" />
+    </svg>
+
   )
 }
 
