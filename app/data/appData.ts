@@ -93,3 +93,14 @@ export const SidebarPages: Array<string> = [
     {name: 'Instagram', imagePath: '/images/instagram.png', url: 'https://www.instagram.com'},
     {name: 'LinkedIn', imagePath: '/images/linkedin.png', url: 'https://www.linkedin.com'},
   ]
+
+export const languages = [
+    {name: "English", active: true},
+    {name: "Espanol", active: false},
+    {name: "Italiano", active: false},
+];
+
+export const legals = [
+    {name: "Terms and Condition", path: '#'},
+    {name: "Privacy Policy", path: '#'},
+]

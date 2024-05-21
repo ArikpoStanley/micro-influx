@@ -3,19 +3,9 @@ import React from 'react'
 import SocialIcon from './socialIcon'
 import { socialIcons } from '@/data/appData'
 import { languageIcon } from '@/helpers/svgs'
+import { languages, legals } from '@/data/appData'
 
 export default function Footer() {
-    const languages = [
-        {name: "English", active: true},
-        {name: "Espanol", active: false},
-        {name: "Italiano", active: false},
-    ];
-
-    const legals = [
-        {name: "Terms and Condition", path: '#'},
-        {name: "Privacy Policy", path: '#'},
-    ]
-
     return (
         <div className='mt-28'>
             <div className='minDesktop:grid grid-cols-2 mb-12 gap-8'>
