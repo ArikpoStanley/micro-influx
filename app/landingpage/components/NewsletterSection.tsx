@@ -24,7 +24,7 @@ export default function NewsletterSection() {
         <div className='w-full h-[60px] minDesktop:hidden bg-white rounded-full py-[2px] pr-[2px]'>
             <input type="email" placeholder='Venenatis praesent lectus mauri' className='h-full w-full rounded-full pl-6 focus:outline-none text-grayish' />
         </div>
-            <div className='mx-auto w-fit -mt-4'>
+            <div className='mx-auto w-fit -mt-4 minDesktop:hidden'>
               <BigBtn options={{name: 'Subscribe', path: '/subscribe', type: 'secondary'}} />
             </div>
     </div>

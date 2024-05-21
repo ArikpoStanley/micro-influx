@@ -1,12 +1,14 @@
-import React from 'react'
+import React, { useState } from 'react'
 import Logo from './logo'
 import { usePathname } from 'next/navigation'
 import AuthButton from './buttons/AuthButton';
 import { ButtonOptionProps, LinkProps } from '@/types';
 import { hamburgerMenu } from '@/helpers/svgs';
+import MobileSideMenu from './MobileSideMenu';
 
 export default function Header() {
     const pathname = usePathname();
+    const [showMenu, setShowMenu] = useState(false);  
 
     const links: Array<LinkProps> = [
         { name: 'Home', path: '/', active: pathname === '/' },
@@ -20,9 +22,10 @@ export default function Header() {
     ]
 
     return (
-        <div className='flex justify-between items-center'>
+        <div className='flex justify-between items-center relative'>
             <Logo />
-            <button className='minDesktop:hidden'>{hamburgerMenu()}</button>
+            <button onClick={() => setShowMenu(!showMenu)} className='minDesktop:hidden'>{hamburgerMenu()}</button>
+            <MobileSideMenu links={links} setShowMenu={setShowMenu} showMenu={showMenu} />
             <div className='hidden minDesktop:flex gap-8 xl:gap-10'>
                 {links.map((link, idx) => (
                     <a className={link.active ? 'text-primary font-semibold' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
