@@ -35,7 +35,7 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-            <div className="bg-blueish minDesktop:flex-row flex-col gap-y-10 flex justify-between items-start minDesktop:-mx-20 -mx-10 p-10">
+            <div className="bg-blueish minDesktop:flex-row flex-col gap-y-10 flex justify-between items-start -mx-4 p-10">
                 <div className="">
                     <div className="flex gap-2 items-center mb-2">
                         {languageIcon()}
