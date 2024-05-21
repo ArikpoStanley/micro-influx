@@ -31,3 +31,19 @@ body {
     text-wrap: balance;
   }
 }
+
+.tabs-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.tab-content {
+  position: relative;
+  width: 200%;
+  display: flex;
+}
+
+.tab-content > div {
+  width: 50%;
+  flex-shrink: 0;
+}

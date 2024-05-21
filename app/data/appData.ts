@@ -104,3 +104,5 @@ export const legals = [
     {name: "Terms and Condition", path: '#'},
     {name: "Privacy Policy", path: '#'},
 ]
+
+export const campaignTabs: Array<string> = ['Ongoing Campaign', 'Submitted Application', 'Completed Campaigns', 'Saved']
