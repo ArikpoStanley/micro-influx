@@ -1,48 +1,49 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 
 
 interface TabProps {
     tabs: string[];
 }
 
-const Tab: React.FC<TabProps> = ({ tabs }) => {
+export default function Tab ({ tabs }: TabProps) {
     const [activeTab, setActiveTab] = useState(0);
     const [hrPosition, setHrPosition] = useState(0);
     const [hrWidth, setHrWidth] = useState(0);
-
+    const tabsContainerRef = useRef(null);
 
     const handleTabClick = (index: number) => {
         setActiveTab(index);
     };
 
     useEffect(() => {
-        const currentTab = document.querySelectorAll('.tabs-container li')[activeTab] as HTMLElement;
-
-        if (currentTab) {
-            setHrPosition(currentTab.offsetLeft);
+        // Get the active tab element and the container's scroll position
+        const tabElements = document.querySelectorAll('.tabs-container ul li');
+        const currentTab = tabElements[activeTab] as HTMLElement;
+        const container = tabsContainerRef.current! as HTMLElement;
+        if (currentTab && container) {
+            // Calculate the new position and width of the <hr> considering the scroll position
+            setHrPosition(currentTab.offsetLeft - container.scrollLeft);
             setHrWidth(currentTab.clientWidth);
         }
     }, [activeTab]);
 
-
     return (
-        <div className='tabs-container'>
-            <ul className='flex gap-14 overflow-y-auto scrollbar-none'>
+        <div className='tabs-container' ref={tabsContainerRef}>
+            <ul className='flex gap-2 minDesktop:gap-14 overflow-x-auto scrollbar-none relative'>
                 {tabs.map((tab, index) => (
                     <li
                         key={index}
-                        className={`${activeTab === index ? 'text-primary font-semibold' : 'text-grayish'} cursor-pointer py-3 px-6 flex-shrink-0 relative`}
+                        className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-white font-semibold rounded-md' : 'text-grayish'} text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 flex-shrink-0 relative`}
                         onClick={() => handleTabClick(index)}
                     >
-                        <p >{tab}</p>
+                        <p>{tab}</p>
                     </li>
                 ))}
-                <hr className={`absolute bottom-0 left-0 border-primary border-[1.5px] transition-transform duration-400 delay-100 ease-in`}
-                 style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
+                <hr className={`absolute bottom-0 left-0 border-primary border-[1.5px] transition-transform duration-400 delay-100 ease-in hidden minDesktop:block`}
+                    style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
                 />
             </ul>
         </div>
     );
-};
 
-export default Tab;
+};
