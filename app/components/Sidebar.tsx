@@ -14,16 +14,16 @@ export default function Sidebar() {
   const currentPage = usePathname().substring(1);
 
   const SidebarOptions: Record<string, SideButtonProps> = {
-    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard'},
-    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns'},
-    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages'},
-    "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history'},
-    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings'},
+    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard', path: '/dashboard'},
+    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns', path: '/campaigns'},
+    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages', path: '/messages'},
+    "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history', path: '/earning-history'},
+    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings', path: '/settings'},
   }
   return (
     <div className='hidden md:block px-4 py-10 md:p-10 shadow-md rounded-r-2xl md:rounded-none w-60 md:w-80'>
       <div>
-        <Logo />
+        <a href="/"><Logo /></a>
         <div className='flex relative mt-6'>
           <Image src='/images/Profile.png' height={48} width={48} className='rounded-[10px]' alt='User Avatar' />
           <div>

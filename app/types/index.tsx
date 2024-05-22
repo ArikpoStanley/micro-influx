@@ -4,6 +4,7 @@ export interface SideButtonProps {
     name: string;
     icon: JSX.Element;
     active: boolean;
+    path: string;
 }
 
 export interface CampaignShortcutProps {
@@ -32,4 +33,45 @@ export interface CampaignProps {
     image: string;
     posted: string;
     bookmarked: boolean;
+}
+
+export interface LinkProps {
+    name: string;
+    path: string;
+    active: boolean;
+}
+
+export interface ButtonOptionProps {
+    name: string;
+    path: string;
+    type: 'primary' | 'secondary' | 'outline';
+}
+
+export interface WhyProps {
+    title: string;
+    description: string;
+}
+
+export interface HowProps {
+    title: string;
+    description: string;
+    icon: JSX.Element;
+}
+
+export interface TestimonialProps {
+    name: string;
+    country: string;
+    rating: number;
+    review: string;
+}
+
+export interface FAQProps {
+    question: string;
+    answer: string;
+}
+
+export interface SocialIconProps {
+    name: string;
+    url: string;
+    imagePath: string;
 }

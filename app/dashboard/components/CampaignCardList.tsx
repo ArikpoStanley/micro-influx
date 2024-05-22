@@ -1,5 +1,5 @@
-import { activeBookmarkIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/app/helpers/svgs'
-import { CampaignProps } from '@/app/types'
+import { activeBookmarkIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/helpers/svgs'
+import { CampaignProps } from '@/types'
 import Image from 'next/image'
 import React from 'react'
 

@@ -1,8 +1,8 @@
-import CategoryDropdownBtn from '@/app/components/CategoryDropdownBtn'
-import { gridIcon, tilesIcon } from '@/app/helpers/svgs'
+import CategoryDropdownBtn from '@/components/CategoryDropdownBtn'
+import { gridIcon, tilesIcon } from '@/helpers/svgs'
 import React from 'react'
 import { useViewStore } from '../store/viewStore';
-import { ViewStoreType } from '@/app/types';
+import { ViewStoreType } from '@/types';
 
 export default function SearchResult() {
     const { view, setView } = useViewStore() as ViewStoreType;
