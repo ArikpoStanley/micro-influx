@@ -1,6 +1,6 @@
-import SearchBar, { SearchBarMobile } from '@/app/components/SearchBar'
-import Logo from '@/app/components/logo'
-import { messageNotificationIcon, notificationIcon } from '@/app/helpers/svgs'
+import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
+import Logo from '@/components/logo'
+import { messageNotificationIcon, notificationIcon } from '@/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
 

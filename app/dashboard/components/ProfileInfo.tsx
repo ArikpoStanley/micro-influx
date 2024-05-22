@@ -1,6 +1,6 @@
 'use client'
 
-import { linkIcon, progressBar } from '@/app/helpers/svgs'
+import { linkIcon, progressBar } from '@/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
 import ProgressBar from "@ramonak/react-progress-bar";

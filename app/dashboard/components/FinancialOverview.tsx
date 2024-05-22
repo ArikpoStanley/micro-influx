@@ -1,7 +1,7 @@
-import { dot, linkIcon } from '@/app/helpers/svgs'
+import { dot, linkIcon } from '@/helpers/svgs'
 import React from 'react'
 import Finance from './Finance'
-import { FinanceOverview } from '@/app/data/dummyDatas'
+import { FinanceOverview } from '@/data/dummyDatas'
 
 export default function FinancialOverview() {
   return (
