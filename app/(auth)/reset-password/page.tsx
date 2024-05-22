@@ -1,5 +1,5 @@
-import { Button } from "@/app/components/Button";
-import { TextField } from "@/app/components/TextField";
+import { Button } from "@/components/Button";
+import { TextField } from "@/components/TextField";
 import React from "react";
 
 function page() {

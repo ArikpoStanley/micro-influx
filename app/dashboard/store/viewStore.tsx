@@ -1,4 +1,4 @@
-import { ViewOptions } from '@/app/types'
+import { ViewOptions } from '@/types'
 import { create } from 'zustand'
 
 export const useViewStore = create((set) => ({

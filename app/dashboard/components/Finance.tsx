@@ -1,4 +1,4 @@
-import { FinanceProps } from '@/app/types'
+import { FinanceProps } from '@/types'
 import React from 'react'
 
 export default function Finance({ finance }: {finance: FinanceProps}) {

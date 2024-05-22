@@ -1,6 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
-import Logo from '@/app/components/logo'
+import Logo from '@/components/logo'
 
 export default function RootLayout({
     children,
