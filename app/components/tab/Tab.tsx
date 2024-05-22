@@ -1,3 +1,6 @@
+import CampaignTable from '@/campaigns/components/table/CampaignTable';
+import { campaignTabs } from '@/data/dummyDatas';
+import { Campaigns } from '@/data/dummyDatas';
 import React, { useEffect, useRef, useState } from 'react';
 
 
@@ -5,8 +8,8 @@ interface TabProps {
     tabs: string[];
 }
 
-export default function Tab ({ tabs }: TabProps) {
-    const [activeTab, setActiveTab] = useState(0);
+export default function Tab({ tabs }: TabProps) {
+    const [activeTab, setActiveTab] = useState<number>(0);
     const [hrPosition, setHrPosition] = useState(0);
     const [hrWidth, setHrWidth] = useState(0);
     const tabsContainerRef = useRef(null);
@@ -16,12 +19,10 @@ export default function Tab ({ tabs }: TabProps) {
     };
 
     useEffect(() => {
-        // Get the active tab element and the container's scroll position
         const tabElements = document.querySelectorAll('.tabs-container ul li');
         const currentTab = tabElements[activeTab] as HTMLElement;
         const container = tabsContainerRef.current! as HTMLElement;
         if (currentTab && container) {
-            // Calculate the new position and width of the <hr> considering the scroll position
             setHrPosition(currentTab.offsetLeft - container.scrollLeft);
             setHrWidth(currentTab.clientWidth);
         }
@@ -43,6 +44,9 @@ export default function Tab ({ tabs }: TabProps) {
                     style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
                 />
             </ul>
+            <div className='w-full mt-4'>
+                {tabs[activeTab] === 'Saved' ? <div>Coming Soon...</div> : <CampaignTable tabData={campaignTabs[tabs[activeTab]]} />}
+            </div>
         </div>
     );
 

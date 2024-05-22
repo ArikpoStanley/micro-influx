@@ -1,6 +1,6 @@
 import { title } from "process"
 import Finance from "../dashboard/components/Finance"
-import { CampaignProps, CampaignShortcutProps, FinanceProps, TestimonialProps } from "../types"
+import { CampaignProps, CampaignShortcutProps, CampaignTabProps, FinanceProps, TestimonialProps } from "../types"
 
 export const CampaignShortcuts: Array<CampaignShortcutProps> = [
     { text: 'TechGuru Tech Review Series', iconPath: '/images/techGuru.png' },
@@ -25,7 +25,11 @@ export const Campaigns: Array<CampaignProps> = [
         budget: '$1,000 - $2,000',
         image: '/images/campaign1.png',
         posted: '2 days ago',
-        bookmarked: true
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
     },
     {
         title: 'Social Rave 2.0',
@@ -35,7 +39,11 @@ export const Campaigns: Array<CampaignProps> = [
         budget: '$1,000 - $2,000',
         image: '/images/campaign2.png',
         posted: '2 days ago',
-        bookmarked: false
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
     },
     {
         title: 'Social Rave 2.0',
@@ -45,7 +53,11 @@ export const Campaigns: Array<CampaignProps> = [
         budget: '$1,000 - $2,000',
         image: '/images/campaign3.png',
         posted: '2 days ago',
-        bookmarked: false
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
     },
     {
         title: 'Social Rave 2.0',
@@ -55,51 +67,578 @@ export const Campaigns: Array<CampaignProps> = [
         budget: '$1,000 - $2,000',
         image: '/images/campaign3.png',
         posted: '2 days ago',
-        bookmarked: true
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Completed',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Ongoing',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Approved',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Rejected',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign1.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign2.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: false,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
+    },
+    {
+        title: 'Social Rave 2.0',
+        brand: 'Samsung',
+        type: 'Product Review',
+        description: 'A rhoncus pulvinar neque vitae quam id ut est varius. Ac sed enim lectus consequat ut. Commodo condimentum accumsan pharetra feugiat feugiat. Malesuada eleifend pellentesque sed mauris ultrices dolor morbi.',
+        budget: '$1,000 - $2,000',
+        image: '/images/campaign3.png',
+        posted: '2 days ago',
+        bookmarked: true,
+        date: 'Feb 25, 2024',
+        status: 'Submitted',
+        fee: '$2000',
+        revenue: '2500 EUR'
     }
 ]
 
 export const testimonials: Array<TestimonialProps> = [
-    { 
+    {
         name: "Michael Adebayo",
         country: "Nigeria",
         rating: 4,
         review: "Influencers, showcase your unique style and achievements with personalized profiles that highlight your reach, engage."
     },
-    { 
+    {
         name: "Ajose Joshua",
         country: "UK",
         rating: 5,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
-    { 
+    {
         name: "Juliet Okafor",
         country: "South Korea",
         rating: 3,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
-    { 
+    {
         name: "Joseph Adeeyo",
         country: "Nigeria",
         rating: 4,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
-    { 
+    {
         name: "Stanley",
         country: "Nigeria",
         rating: 4,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
-    { 
+    {
         name: "Benny Uku",
         country: "Canada",
         rating: 4,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
-    { 
+    {
         name: "Wenceslas",
         country: "Nigeria",
         rating: 4,
         review: "I have been using Micro-Influx for a while now and I must say it has been a great experience. The platform is user-friendly and the support team is always available to help. I highly recommend it."
     },
 ];
+
+export const campaignTabs: { [key: string]: CampaignTabProps } = {
+    "Ongoing Campaigns": {
+        headers: ["Name", "Date", "Status", "Campaign Fee"],
+        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+    },
+    "Submitted Applications": {
+        headers: ["Name", "Date", "Status", "Campaign Fee"],
+        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+    },
+    "Completed Campaigns": {
+        headers: ["Name", "Date Completed", "Status", "Revenue"],
+        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+    },
+    "Saved": {
+        headers: [],
+        data: Campaigns.slice(0, 10),
+    },
+}

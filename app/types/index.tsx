@@ -33,6 +33,10 @@ export interface CampaignProps {
     image: string;
     posted: string;
     bookmarked: boolean;
+    date: string;
+    status: string;
+    fee: string;
+    revenue: string;
 }
 
 export interface LinkProps {
@@ -74,4 +78,9 @@ export interface SocialIconProps {
     name: string;
     url: string;
     imagePath: string;
+}
+
+export interface CampaignTabProps{
+    headers: string[];
+    data: CampaignProps[];
 }
