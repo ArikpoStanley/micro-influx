@@ -8,7 +8,7 @@ export default function CampaignTable({ tabData }: { tabData: CampaignTabProps }
         <div className='w-full px-1'>
             <TableHeader headers={tabData.headers} />
             <div className=''>
-                <div className='flex justify-between text-[13px] text-grayish px-6 py-4 border-y'>
+                <div className='flex justify-between text-[13px] text-grayish px-6 py-4 border-y-[2px]'>
                     <div className='flex items-center'>
                         <Image height={64} width={64} src={tabData.data[0].image} alt={tabData.data[0].title} />
                         <p className=''>{tabData.data[0].title}</p>
