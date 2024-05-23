@@ -89,3 +89,5 @@ export interface CampaignTabDataProps{
     headers: Array<TableHeaderProps>;
     data: CampaignProps[];
 }
+
+export interface CampaignStatusProps {title: string, styles: string}

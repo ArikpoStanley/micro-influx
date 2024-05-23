@@ -1,5 +1,5 @@
 import { collaborateIcon, discoverIcon, profileIcon } from "@/helpers/svgs";
-import { ButtonOptionProps, FAQProps, HowProps, SocialIconProps, WhyProps } from "@/types";
+import { ButtonOptionProps, CampaignStatusProps, FAQProps, HowProps, SocialIconProps, WhyProps } from "@/types";
 
 export const SidebarPages: Array<string> = [
     '/dashboard',
@@ -106,3 +106,11 @@ export const legals = [
 ]
 
 export const campaignTabNames: Array<string> = ['Ongoing Campaigns', 'Submitted Applications', 'Completed Campaigns', 'Saved']
+
+export const CampaignStatuses: {[key: string]: CampaignStatusProps} = {
+  ongoing: {title: 'Ongoing Campaign', styles: 'bg-blueish text-primary'},
+  completed: {title: 'Completed', styles: 'bg-blueish text-primary'},
+  approved: {title: 'Approved Campaign', styles: 'bg-[#EAF9F8] text-[#259D92]'},
+  rejected: {title: 'Rejected Campaign', styles: 'bg-[#FFEBF0] text-[#FF2121]'},
+  submitted: {title: 'Submitted Campaign', styles: 'bg-blueish text-primary'},
+}

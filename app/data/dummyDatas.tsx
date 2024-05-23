@@ -631,11 +631,11 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
     },
     "Submitted Applications": {
         headers: [{title: "Name", key: title}, {title: "Date", key: 'date'}, {title: "Status", key: 'status'}, {title: "Campaign Fee", key: 'fee'}],
-        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+        data: Campaigns.filter(campaign => ['Submitted', 'Approved', 'Rejected'].includes(campaign.status))
     },
     "Completed Campaigns": {
         headers: [{title: "Name", key: title}, {title: "Date Completed", key: 'date'}, {title: "Status", key: 'status'}, {title: "Revenue", key: 'revenue'}],
-        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+        data: Campaigns.filter(campaign => campaign.status === 'Completed')
     },
     "Saved": {
         headers: [],
