@@ -80,7 +80,12 @@ export interface SocialIconProps {
     imagePath: string;
 }
 
-export interface CampaignTabProps{
-    headers: string[];
+export interface TableHeaderProps {
+    title: string;
+    key: string;
+}
+
+export interface CampaignTabDataProps{
+    headers: Array<TableHeaderProps>;
     data: CampaignProps[];
 }

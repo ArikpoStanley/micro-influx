@@ -1,6 +1,6 @@
 import { title } from "process"
 import Finance from "../dashboard/components/Finance"
-import { CampaignProps, CampaignShortcutProps, CampaignTabProps, FinanceProps, TestimonialProps } from "../types"
+import { CampaignProps, CampaignShortcutProps, CampaignTabDataProps, FinanceProps, TestimonialProps } from "../types"
 
 export const CampaignShortcuts: Array<CampaignShortcutProps> = [
     { text: 'TechGuru Tech Review Series', iconPath: '/images/techGuru.png' },
@@ -624,17 +624,17 @@ export const testimonials: Array<TestimonialProps> = [
     },
 ];
 
-export const campaignTabs: { [key: string]: CampaignTabProps } = {
+export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
     "Ongoing Campaigns": {
-        headers: ["Name", "Date", "Status", "Campaign Fee"],
+        headers: [{title: "Name", key: title}, {title: "Date", key: 'date'}, {title: "Status", key: 'status'}, {title: "Campaign Fee", key: 'fee'}],
         data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
     },
     "Submitted Applications": {
-        headers: ["Name", "Date", "Status", "Campaign Fee"],
+        headers: [{title: "Name", key: title}, {title: "Date", key: 'date'}, {title: "Status", key: 'status'}, {title: "Campaign Fee", key: 'fee'}],
         data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
     },
     "Completed Campaigns": {
-        headers: ["Name", "Date Completed", "Status", "Revenue"],
+        headers: [{title: "Name", key: title}, {title: "Date Completed", key: 'date'}, {title: "Status", key: 'status'}, {title: "Revenue", key: 'revenue'}],
         data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
     },
     "Saved": {

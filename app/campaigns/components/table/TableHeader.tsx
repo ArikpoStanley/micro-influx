@@ -1,9 +1,10 @@
+import { TableHeaderProps } from '@/types'
 import React from 'react'
 
-export default function TableHeader({headers}: {headers: Array<string>}) {
+export default function TableHeader({headers}: {headers: Array<TableHeaderProps>}) {
     return (
         <div className='text-primary font-medium text-left shadow py-4 px-6 flex justify-between rounded-t-2xl'>
-            {headers.map((header, index) => <p className='' key={index}>{header}</p>)}
+            {headers.map((header, index) => <p className='' key={index}>{header.title}</p>)}
         </div>
     )
 }

@@ -1,5 +1,5 @@
 import CampaignTable from '@/campaigns/components/table/CampaignTable';
-import { campaignTabs } from '@/data/dummyDatas';
+import { campaignTabsData } from '@/data/dummyDatas';
 import { Campaigns } from '@/data/dummyDatas';
 import React, { useEffect, useRef, useState } from 'react';
 
@@ -45,7 +45,7 @@ export default function Tab({ tabs }: TabProps) {
                 />
             </ul>
             <div className='w-full mt-4'>
-                {tabs[activeTab] === 'Saved' ? <div>Coming Soon...</div> : <CampaignTable tabData={campaignTabs[tabs[activeTab]]} />}
+                {tabs[activeTab] === 'Saved' ? <div>Coming Soon...</div> : <CampaignTable tabData={campaignTabsData[tabs[activeTab]]} />}
             </div>
         </div>
     );
