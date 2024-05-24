@@ -14,7 +14,7 @@ export default function ExploreCampaignsSection() {
 
   return (
     <div>
-      <div className='hidden lg:block mt-4'>
+      <div className='hidden minDesktop:block mt-4'>
         <ExploreHeader />
         <div className={`mt-4 ${view === 'grid' ? 'grid grid-cols-2 xl:grid-cols-3 gap-4' : ''}`}>
           {Campaigns.map((campaign, index) => {
@@ -24,7 +24,7 @@ export default function ExploreCampaignsSection() {
       </div>
 
       {/* Mobile View */}
-      <div className='lg:hidden mt-4'>
+      <div className='minDesktop:hidden mt-4'>
         <div className='mt-4'>
           {Campaigns.map((campaign, index) => {
             return <CampaignCardMobile campaign={campaign} key={index} />

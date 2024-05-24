@@ -1,3 +1,4 @@
+import CampaignRender from '@/campaigns/components/CampaignRender';
 import CampaignItem from '@/campaigns/components/table/CampaignItem';
 import { campaignTabsData } from '@/data/dummyDatas';
 import { Campaigns } from '@/data/dummyDatas';
@@ -25,6 +26,12 @@ export default function Tab({ tabs }: TabProps) {
         if (currentTab && container) {
             setHrPosition(currentTab.offsetLeft - container.scrollLeft);
             setHrWidth(currentTab.clientWidth);
+
+            currentTab.scrollIntoView({
+                behavior: 'smooth',
+                block: 'nearest',
+                inline: 'center'
+            });
         }
     }, [activeTab]);
 
@@ -45,7 +52,7 @@ export default function Tab({ tabs }: TabProps) {
                 />
             </ul>
             <div className='w-full mt-4'>
-                {tabs[activeTab] === 'Saved' ? <div>Coming Soon...</div> : <CampaignItem tabData={campaignTabsData[tabs[activeTab]]} />}
+                {tabs[activeTab] === 'Saved' ? <CampaignRender campaigns={campaignTabsData[tabs[activeTab]].data} /> : <CampaignItem tabData={campaignTabsData[tabs[activeTab]]} />}
             </div>
         </div>
     );
