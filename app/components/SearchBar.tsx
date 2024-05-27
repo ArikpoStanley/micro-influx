@@ -3,7 +3,7 @@ import { searchIcon } from '../helpers/svgs'
 
 export default function SearchBar() {
   return (
-    <div className='lg:flex h-11 lg:h-[50px] w-[450px] bg-[#E7F5FF] rounded-l-lg hidden'>
+    <div className='minDesktop:flex h-11 lg:h-[50px] maxDesktop:min-w-[450px] max-w-[450px] bg-[#E7F5FF] rounded-l-lg hidden'>
       <input type="search" placeholder='Search Campaigns' className='bg-[#E7F5FF] h-full w-full rounded-lg px-4' />
       <button className='bg-primary p-4 rounded-lg text-white'>{searchIcon()}</button>
     </div>
