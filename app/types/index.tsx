@@ -25,6 +25,7 @@ export type ViewStoreType = {
 };
 
 export interface CampaignProps {
+    id: number;
     title: string;
     brand: string;
     type: string;
