@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import Header from "./components/Header";
 import { SidebarPages } from "./data/appData";
 import Footer from "./components/Footer";
+import { isCampaignsPage } from "./helpers";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -26,7 +27,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={inter.className}>
         <div className='mx-auto w-full max-w-screen minDesktop:max-w-[1440px]'>
-          {SidebarPages.includes(pathname) ?
+          {SidebarPages.includes(pathname) || isCampaignsPage(pathname) ?
             <div className="flex gap-5">
               <Sidebar />
               {children}
