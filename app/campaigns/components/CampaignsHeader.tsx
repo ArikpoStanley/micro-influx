@@ -1,7 +1,5 @@
 import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
-import Logo from '@/components/logo'
 import { messageNotificationIcon, notificationIcon, plusIcon } from '@/helpers/svgs'
-import Image from 'next/image'
 import React from 'react'
 
 export default function CampaignsHeader() {

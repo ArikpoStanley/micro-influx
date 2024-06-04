@@ -274,6 +274,14 @@ export function backArrow() {
   )
 }
 
+export function tailedBackArrow() {
+  return (
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.25 25L6.25 16L15.25 7M7.5 16H25.75" stroke="#053559" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  )
+}
+
 export function upArrow() {
   return (
     <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
