@@ -7,6 +7,8 @@ interface TextFieldProps {
   type?: string;
   icon?: string;
   alignIcon?: "left" | "right";
+  width?: number;
+  height?: number;
 }
 
 export const TextField = ({
@@ -14,6 +16,8 @@ export const TextField = ({
   type,
   icon = "",
   alignIcon = "right",
+  width,
+  height
 }: TextFieldProps) => {
   const [showPassword, setShowPassword] = useState(false);
 
@@ -42,6 +46,8 @@ export const TextField = ({
         type={type === "password" && showPassword ? "text" : type}
         className="border-[1px] border-[#BFBFBF] rounded-lg w-full py-[9px] px-[9px] font-normal text-xs"
         placeholder={placeholder}
+        width={width}
+        height={height}
       />
       {icon && (
         <div
