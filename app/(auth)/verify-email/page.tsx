@@ -36,7 +36,7 @@ const Page: React.FC = () => {
                 type="text"
                 className="bg-[#FFFFFF] w-10 h-10 text-center text-xs text-[#BFBFBF] border-[1px] border-[#BFBFBF] outline-none focus:border-blue-500"
                 maxLength={1}
-                ref={(el) => (inputRefs.current[index] = el)}
+                ref={(el: HTMLInputElement | null): void => {(inputRefs.current[index] = el)}}
                 onChange={(e) => handleChange(index, e)}
                 onKeyDown={(e) => handleKeyDown(index, e)}
               />
