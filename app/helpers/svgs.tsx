@@ -415,3 +415,11 @@ export function timeIcon() {
     </svg>
   )
 }
+
+export function downloadIcon() {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4.00195 17.002V19.002C4.00195 19.5324 4.21267 20.0411 4.58774 20.4162C4.96281 20.7912 5.47152 21.002 6.00195 21.002H18.002C18.5324 21.002 19.0411 20.7912 19.4162 20.4162C19.7912 20.0411 20.002 19.5324 20.002 19.002V17.002M7.00195 11.002L12.002 16.002M12.002 16.002L17.002 11.002M12.002 16.002V4.00195" stroke="#053559" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )
+}

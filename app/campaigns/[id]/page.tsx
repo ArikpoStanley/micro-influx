@@ -12,6 +12,7 @@ import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
 import CampaignDetailPageHeader from '../components/CampaignDetailPageHeader'
 import CampaignDetailPageBody from '../components/CampaignDetailPageBody'
+import CampaignReciept from '../components/CampaignReciept'
 
 export default function CampaignDetailPage() {
   const { id } = useParams();
@@ -25,9 +26,12 @@ export default function CampaignDetailPage() {
         </div>
         <SquareButton />
       </div>
-      {campaign && <div className='shadow-lg p-6 mt-5 rounded-t-2xl'>
-        <CampaignDetailPageHeader campaign={campaign} />
-        <CampaignDetailPageBody />
+      {campaign && <div className='mt-4'>
+        <CampaignReciept campaign={campaign} />
+        <div className='shadow-lg p-6 mt-5 rounded-t-2xl'>
+          <CampaignDetailPageHeader campaign={campaign} />
+          <CampaignDetailPageBody />
+        </div>
       </div>}
     </div>
   )

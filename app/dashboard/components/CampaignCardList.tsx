@@ -1,3 +1,4 @@
+import CampaignChannels from '@/components/CampaignChannels'
 import { activeBookmarkIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/helpers/svgs'
 import { CampaignProps } from '@/types'
 import Image from 'next/image'
@@ -29,14 +30,7 @@ export default function CampaignCardList({ campaign }: { campaign: CampaignProps
             <div className="flex justify-between">
                 <div>
                     <p className='text-primary font-medium mb-1'>Channels</p>
-                    <div className="flex items-center gap-2">
-                        {instagramIcon()}
-                        {tiktokIcon()}
-                        {youtubeIcon()}
-                        {twitterIcon()}
-                        {facebookIcon()}
-                        <p className='text-[13px] text-primary'>+ 2 more</p>
-                    </div>
+                    <CampaignChannels />
                 </div>
 
                 <div className='text-primary'>
