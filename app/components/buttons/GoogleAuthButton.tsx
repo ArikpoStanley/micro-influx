@@ -1,12 +1,10 @@
 import React, { ButtonHTMLAttributes } from 'react'
 
-type GoogleAuthButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
-    text: string
-}
+type GoogleAuthButtonProps = ButtonHTMLAttributes<HTMLButtonElement> 
 
-function GoogleAuthButton({ text, ...props }: GoogleAuthButtonProps) {
+function GoogleAuthButton({ ...props }: GoogleAuthButtonProps) {
     return (
-        <button {...props}>{text}</button>
+        <button {...props}/>
     )
 }
 

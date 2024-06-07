@@ -1,7 +1,7 @@
 import React, { InputHTMLAttributes } from 'react'
 
 type InputFieldProps = InputHTMLAttributes<HTMLInputElement> & {
-  label: string
+  label?: string
 }
 
 function InputField({ label, ...props }: InputFieldProps) {
