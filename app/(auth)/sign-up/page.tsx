@@ -34,7 +34,6 @@ function page() {
           </label>
           <input type="radio" className=" accent-primary" />
         </div>
-
         <Button label="Continue" />
       </form>
       <div className="w-full text-center">
