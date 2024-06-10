@@ -1,6 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
-import Logo from '@/components/logo'
 
 export default function RootLayout({
     children,
@@ -9,11 +8,10 @@ export default function RootLayout({
 }>) {
     return (
         <main className="min-h-screen w-full justify-between grid grid-cols-2">
-            <section className="px-20 py-[56px] bg-white">
-                <Logo/>
+            <div className="px-20 py-[56px] bg-white">
                 {children}
-            </section>
-            <section className=" md:flex flex-col hidden relative">
+            </div>
+            <div className=" md:flex flex-col hidden relative">
                 <Image
                     src="/images/auth-image.png"
                     alt="Auth image"
@@ -28,7 +26,7 @@ export default function RootLayout({
                     <div>
                     </div>
                 </div>
-            </section>
+            </div>
         </main>
     );
 }

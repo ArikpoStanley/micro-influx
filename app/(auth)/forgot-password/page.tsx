@@ -1,5 +1,5 @@
-import { Button } from "@/components/Button";
-import { TextField } from "@/components/TextField";
+import { Button } from '@/components/buttons'
+import { InputField } from "@/components/inputs";
 import React from "react";
 
 function page() {
@@ -16,14 +16,9 @@ function page() {
       </header>
       <form className="space-y-[30px] mb-[20px]">
         <div className="flex flex-col gap-[4px]">
-          <label className="font-medium text-base text-[#053559]">
-            Email
-          </label>
-          <TextField
-            placeholder="Enter Your Email"
-          />
+          <InputField label="Email*" placeholder="Enter your email" />
         </div>
-        <Button label="Reset Password" />
+        <Button>Reset Password </Button>
       </form>
     </div>
   );

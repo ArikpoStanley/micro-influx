@@ -42,6 +42,9 @@ function page() {
                     <Button>Login </Button>
                 </div>
             </form>
+            <div className="w-full text-center">
+                <span className="font-normal text-base text-primary">Don&apos;t have an Account? <strong className="text-[#0D99FE] font-medium text-base cursor-pointer">Sign up</strong></span>
+            </div>
         </div>
     );
 }
