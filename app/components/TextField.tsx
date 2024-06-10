@@ -44,7 +44,7 @@ export const TextField = ({
     <div className="relative w-full">
       <input
         type={type === "password" && showPassword ? "text" : type}
-        className="border-[1px] border-[#BFBFBF] rounded-lg w-full py-[9px] px-[9px] font-normal text-xs"
+        className="border-[1px] border-[#BFBFBF] rounded-lg w-full px-3 py-[18px] font-normal text-[16px]"
         placeholder={placeholder}
         width={width}
         height={height}

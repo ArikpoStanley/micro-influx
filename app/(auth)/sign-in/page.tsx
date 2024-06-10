@@ -1,6 +1,6 @@
 import { TextField } from "@/components/TextField";
 import { Button, GoogleAuthButton } from '@/components/buttons'
-import {InputField} from '@/components/inputs'
+import { InputField } from '@/components/inputs'
 import React from "react";
 
 function page() {
@@ -23,26 +23,22 @@ function page() {
             </div>
             <form className="space-y-[30px] mb-[20px]">
                 <div className="flex flex-col gap-[4px]">
-                    <label className="font-medium text-base text-[#053559]">
-                        Email
-                    </label>
-                    <TextField
-                        placeholder="Enter Your Email"
-                    />
-                    <InputField label="Email*" placeholder="Enter your Email"/>
+                    <InputField label="Email*" placeholder="Enter your email" />
                 </div>
-                <div className="flex flex-col gap-[4px]">
+                <div className="flex flex-col gap-2">
                     <label className="font-medium text-base text-[#053559]">
-                        Password
+                        Password*
                     </label>
                     <TextField
-                        placeholder="Enter Your Password"
+                        placeholder="Enter your password"
                         icon="eye"
                         type="password"
                     />
+                    <div className="w-full flex justify-end">
+                        <p className="text-[#053559] text-base font-medium">Forgot Password?</p>
+                    </div>
                 </div>
-
-                <div>
+                <div className="mt-10">
                     <Button>Login </Button>
                 </div>
             </form>
