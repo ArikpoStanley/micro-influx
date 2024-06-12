@@ -11,7 +11,7 @@ export default function CampaignItemMobile({data, headers}: {data: CampaignProps
             <Image height={64} width={64} src={data.image} alt={data.title} />
             <div className='w-full ml-4 flex flex-col gap-[2px]'>
                 <div className='flex justify-between items-center w-full text-[10px]'>
-                    <p className={`${status.styles} bg-white font-medium`}>{status.title}</p>
+                    <a href={`campaigns/${data.id}`} className={`${status.styles} bg-white font-medium`}>{status.title}</a>
                     <p className='text-grayish'>{data.date}</p>
                 </div>
                 <p className='font-medium text-primary'>{data.title}</p>

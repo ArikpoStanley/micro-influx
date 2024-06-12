@@ -12,11 +12,6 @@ export default function CampaignsPage() {
       <div className='mt-6'>
         <Tab tabs={campaignTabNames} />
       </div>
-      <div className='hidden minDesktop:grid grid-cols-3 py-4 gap-4'>
-        {/* <FinancialOverview />
-        <ProfileInfo /> */}
-      </div>
-      {/* <ExploreCampaignsSection /> */}
     </div>
   )
 }
