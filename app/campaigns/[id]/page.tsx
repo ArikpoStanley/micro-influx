@@ -25,7 +25,7 @@ export default function CampaignDetailPage() {
            <a className='hidden minDesktop:block' href='/campaigns'>{tailedBackArrow()}</a>
           <h4 className='text-2xl font-medium text-primary hidden minDesktop:block'>{campaign?.status} Campaigns /</h4><span className='text-lg font-normal'>{campaign?.title}</span>
         </div>
-        <div className="minDesktop:hidden">{hamburgerMenu()}</div>
+        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === 'ongoing' && <div className='hidden minDesktop:block'>
           <SquareButton />
         </div>}

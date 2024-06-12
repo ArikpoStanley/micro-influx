@@ -23,13 +23,13 @@ export default function Sidebar() {
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings', path: '/settings'},
   }
   return (
-    <div className='hidden md:block px-4 py-10 md:p-10 shadow-md rounded-r-2xl md:rounded-none w-60 md:w-80'>
+    <div className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none w-60 minDesktop:w-80'>
       <div>
         <a href="/"><Logo /></a>
         <div className='flex relative mt-6'>
           <Image src='/images/Profile.png' height={48} width={48} className='rounded-[10px]' alt='User Avatar' />
           <div>
-            <h5 className='text-[#053559] text-[16px] md:text-[20px] font-bold leading-7'>
+            <h5 className='text-[#053559] text-[16px] minDesktop:text-[20px] font-bold leading-7'>
               Olivia Jacobs
             </h5>
             <p className='text-[16px] leading-7'>Lifestyle Influencer</p>
@@ -50,15 +50,15 @@ export default function Sidebar() {
       {/* Profile Information */}
       <div className='bg-[#E7F5FF] p-4 rounded-lg flex flex-col justify-center items-center gap-y-2 my-12'>
           {progressIcon()}
-          <h5 className='text-[13px] md:text-[16px] text-primary font-bold'>Profile Information</h5>
-          <p className='text-[10px] md:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
-          <button className='bg-primary py-2 text-center text-[10px] md:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
+          <h5 className='text-[13px] minDesktop:text-[16px] text-primary font-bold'>Profile Information</h5>
+          <p className='text-[10px] minDesktop:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
+          <button className='bg-primary py-2 text-center text-[10px] minDesktop:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
       </div>
 
       {/* Campaign Shortcuts */}
       <div>
         <div className='flex justify-between mb-5'>
-          <h6 className='text-[13px] md:text-[16px] font-medium'>Campaign Shortcuts</h6>
+          <h6 className='text-[13px] minDesktop:text-[16px] font-medium'>Campaign Shortcuts</h6>
           <button className='bg-[#E7F5FF] text-[10px] text-primary py-1 px-2 rounded-[4px] font-medium'>View All</button>
         </div>
         {CampaignShortcuts.map((campaign, idx) => (
