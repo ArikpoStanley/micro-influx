@@ -1,3 +1,4 @@
+import CampaignChannels from '@/components/CampaignChannels'
 import { activeBookmarkIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/helpers/svgs'
 import { CampaignProps } from '@/types'
 import Image from 'next/image'
@@ -28,14 +29,7 @@ export default function CampaignCardGrid({ campaign }: { campaign: CampaignProps
             <p className='my-3 text-[#0D1821] text-[13px] font-medium'>{campaign.description.slice(0, 100)}</p>
             <div className='mb-3'>
                 <p className='text-primary font-medium mb-1 text-[13px]'>Channels</p>
-                <div className="flex items-center gap-2">
-                    {instagramIcon()}
-                    {tiktokIcon()}
-                    {youtubeIcon()}
-                    {twitterIcon()}
-                    {facebookIcon()}
-                    <p className='text-[13px] text-primary'>+ 2 more</p>
-                </div>
+                <CampaignChannels />
             </div>
             <div className="flex justify-between">
                 <div className='text-primary'>
