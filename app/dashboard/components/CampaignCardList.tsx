@@ -5,7 +5,7 @@ import React from 'react'
 
 export default function CampaignCardList({ campaign }: { campaign: CampaignProps }) {
     return (
-        <div className='my-4 rounded-2xl shadow-md p-6'>
+        <div className='my-4 rounded-2xl shadow-md p-6 hidden minDesktop:block'>
             <div className='flex justify-between items-start'>
                 <div className='flex items-center'>
                     <Image height={64} width={64} src={campaign.image} alt={campaign.title} />
