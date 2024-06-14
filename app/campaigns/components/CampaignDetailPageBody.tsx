@@ -6,7 +6,7 @@ export default function CampaignDetailPageBody() {
     <div className='mt-4 minDesktop:mt-6 flex flex-col gap-6'>
       <div>
         <h6 className='font-bold text-primary mb-2'>Campaign Goals and Objective</h6>
-        <p className="text-[#0D1821] mb-1">Increase brand awareness and trust in TechGuru's latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.</p>
+        <p className="text-[#0D1821] mb-1">Increase brand awareness and trust in TechGuru&apos;s latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.</p>
         <p>Enim nulla cursus non mauris vulputate amet tellus amet dui. Enim vel risus vel tincidunt interdum </p>
 
         <ul className='my-8 list-disc ml-4'>
