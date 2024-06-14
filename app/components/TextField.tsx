@@ -1,6 +1,6 @@
 "use client"
 import React, { useState } from "react";
-import { HiMiniLockOpen,HiMiniLockClosed } from "react-icons/hi2";
+import { HiMiniLockOpen, HiMiniLockClosed } from "react-icons/hi2";
 
 interface TextFieldProps {
   placeholder?: string;
@@ -44,16 +44,15 @@ export const TextField = ({
     <div className="relative w-full">
       <input
         type={type === "password" && showPassword ? "text" : type}
-        className="border-[1px] border-[#BFBFBF] rounded-lg w-full px-3 py-[18px] font-normal text-[16px]"
+        className="border-[1px] border-whiteDark rounded-lg w-full px-3 py-3 font-normal text-base"
         placeholder={placeholder}
         width={width}
         height={height}
       />
       {icon && (
         <div
-          className={`absolute top-1/2 transform -translate-y-1/2 ${
-            alignIcon === "left" ? "left-[20px]" : "right-[20px]"
-          }`}
+          className={`absolute top-1/2 transform -translate-y-1/2 ${alignIcon === "left" ? "left-[20px]" : "right-[20px]"
+            }`}
         >
           {renderIcon(icon)}
         </div>
