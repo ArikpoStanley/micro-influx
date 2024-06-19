@@ -1,5 +1,4 @@
 import { ButtonOptionProps } from '@/types'
-import React from 'react'
 
 export default function EditBtn({options}: {options: ButtonOptionProps}) {
   return (

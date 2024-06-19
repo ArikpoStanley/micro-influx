@@ -1,8 +1,6 @@
 import EditBtn from '@/components/buttons/EditBtn'
-import HeaderNotifBtns, { HeaderNotifBtnsMobile } from '@/components/buttons/HeaderNotifBtns'
-import MediumBtn from '@/components/buttons/MediumBtn'
-import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
-import { editIcon, messageNotificationIcon, notificationIcon, plusIcon, verifiedIcon } from '@/helpers/svgs'
+import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
+import { announceIcon, dot, editIcon, verifiedIcon } from '@/helpers/svgs'
 import Image from 'next/image'
 
 export default function ProfileHeader() {
@@ -28,13 +26,23 @@ export default function ProfileHeader() {
                 <div className='absolute right-6 mt-6'>
                     <EditBtn options={{name: 'Edit Profile', path: '#', type: 'primary', icon: editIcon()}} />
                 </div>
-                <div>
-                    <div className='mt-[85px] ml-6 font-medium'>
+                <div className='flex justify-between items-end px-6'>
+                    <div className='mt-[85px] font-medium'>
                         <div className='flex items-center gap-2'>
-                            <h6 className='text-2xl'>Olivia Jacobs</h6>
+                            <h6 className='text-2xl'>Michael Adebayo</h6>
                             <div>{verifiedIcon()}</div>
                         </div>
-                        <p>Lifestyle Influencer</p>
+                        <div className='flex gap-4 items-center'>
+                            <p>Lifestyle Influencer</p>
+                            <div>{dot()}</div>
+                            <p>Software Engineer</p>
+                        </div>
+                    </div>
+                    <div >
+                        <div className='flex'>
+                            <div>{announceIcon()}</div>
+                            <p>63 successful campaigns</p>
+                        </div>
                     </div>
                 </div>
                  <Image height={160} width={160} src='/images/olivia-dp.png' alt='Olivia Profile display' className='rounded-full border-4 border-white absolute top-1/4 left-6' />
