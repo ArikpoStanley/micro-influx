@@ -7,6 +7,7 @@ export const SidebarPages: Array<string> = [
     '/messages',
     '/earning-history',
     '/settings',
+    '/profile'
   ] // Pages that should have a sidebar
 
   export const whys: Array<WhyProps> = [

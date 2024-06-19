@@ -50,6 +50,7 @@ export interface ButtonOptionProps {
     name: string;
     path: string;
     type: 'primary' | 'secondary' | 'outline';
+    icon?: JSX.Element;
 }
 
 export interface WhyProps {

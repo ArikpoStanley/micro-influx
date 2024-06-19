@@ -34,9 +34,9 @@ export default function Sidebar() {
             </h5>
             <p className='text-[16px] leading-7'>Lifestyle Influencer</p>
           </div>
-          <button className='absolute right-0 top-2'>
+          <a href='/profile' className='absolute right-0 top-2'>
             {dropDownIcon()}
-          </button>
+          </a>
         </div>
       </div>
 
