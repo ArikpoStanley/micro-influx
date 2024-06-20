@@ -1,6 +1,6 @@
 import EditBtn from '@/components/buttons/EditBtn'
 import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
-import { announceIcon, dot, editIcon, verifiedIcon } from '@/helpers/svgs'
+import { announceIcon, dot, editIcon, locatonIcon, verifiedIcon } from '@/helpers/svgs'
 import Image from 'next/image'
 
 export default function ProfileHeader() {
@@ -38,14 +38,21 @@ export default function ProfileHeader() {
                             <p>Software Engineer</p>
                         </div>
                     </div>
-                    <div >
+                    <div className='flex items-center gap-10 font-medium'>
                         <div className='flex'>
                             <div>{announceIcon()}</div>
-                            <p>63 successful campaigns</p>
+                            <p>63 Successful Campaigns</p>
+                        </div>
+                        <div className='flex'>
+                            <div>{locatonIcon()}</div>
+                            <p>Abuja, Nigeria</p>
                         </div>
                     </div>
                 </div>
-                 <Image height={160} width={160} src='/images/olivia-dp.png' alt='Olivia Profile display' className='rounded-full border-4 border-white absolute top-1/4 left-6' />
+                 <div className='rounded-full border-4 border-white absolute top-1/4 left-6'>
+                     <Image height={160} width={160} src='/images/olivia-dp.png' alt='Olivia Profile display' className='rounded-full relative' />
+                     <div className='w-[16px] h-[16px] border-2 border-white bg-[#29B0A4] rounded-full absolute bottom-5 right-2' />
+                 </div>
             </div>
         </div>
     )
