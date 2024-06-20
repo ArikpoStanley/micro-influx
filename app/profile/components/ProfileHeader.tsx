@@ -33,17 +33,17 @@ export default function ProfileHeader() {
                             <div>{verifiedIcon()}</div>
                         </div>
                         <div className='flex gap-4 items-center'>
-                            <p>Lifestyle Influencer</p>
+                            <p>DevHeit</p>
                             <div>{dot()}</div>
                             <p>Software Engineer</p>
                         </div>
                     </div>
                     <div className='flex items-center gap-10 font-medium'>
-                        <div className='flex'>
+                        <div className='flex gap-2'>
                             <div>{announceIcon()}</div>
                             <p>63 Successful Campaigns</p>
                         </div>
-                        <div className='flex'>
+                        <div className='flex gap-2'>
                             <div>{locatonIcon()}</div>
                             <p>Abuja, Nigeria</p>
                         </div>
