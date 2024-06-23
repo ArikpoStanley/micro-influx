@@ -4,8 +4,6 @@ interface ButttonProps {
   type?: string,
 }
 
-
-
 export const Button = ({label, type='fill'}:ButttonProps) => {
   
   const typeCss = {
@@ -18,10 +16,6 @@ export const Button = ({label, type='fill'}:ButttonProps) => {
   w-full flex justify-center gap-x-[10px] items-center px-[10px] text-xs py-[10px] rounded-lg font-normal
   ${typeCss[type as keyof typeof typeCss] ?? ''}
   `
-  
-  
-  
-  
   return (
     <button type="button" className={`${buttonCss}`}>
      {label}
