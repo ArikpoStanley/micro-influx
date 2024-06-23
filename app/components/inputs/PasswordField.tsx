@@ -17,6 +17,9 @@ function PasswordField({ inputClass, labelClass, helperText, label, hasError, ..
     const toggleVisibility = () => {
         setShowPassword((prevState) => !prevState);
     };
+    const handleBlur = () =>{
+        setShowPassword(false)
+    }
     const renderIcon = () => {
         return (
             <div onClick={toggleVisibility} className="cursor-pointer">
@@ -31,16 +34,17 @@ function PasswordField({ inputClass, labelClass, helperText, label, hasError, ..
     }; return (
         <div className='flex flex-col gap-2'>
             <label htmlFor="" className={cn('text-[#053559] font-medium text-[16px]', labelClass)}>{label}</label>
-            <div>
-
-                <input type="text" {...props} className={cn('rounded-[8px] px-3 py-3 border focus:outline-none focus:ring-[0.2px] border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker',
-                    {
-                        "border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error": hasError,
-                    },
-                    inputClass)} />
+            <div className="relative w-full">
+                <input
+                    type={showPassword ? "text" : "password"}
+                    onBlur={handleBlur}
+                    {...props} className={cn('rounded-[8px] px-3 py-3 border focus:outline-none focus:ring-[0.2px] border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker w-full',
+                        {
+                            "border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error": hasError,
+                        },
+                        inputClass)} />
                 <div
-                    className={`absolute top-1/2 transform -translate-y-1/2 right-[20px]"
-                        }`}
+                    className={`absolute top-1/2 right-5 transform -translate-y-1/2`}
                 >
                     {renderIcon()}
                 </div>

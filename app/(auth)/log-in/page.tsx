@@ -1,4 +1,4 @@
-import { SignInForm } from "@/components/forms";
+import { LogInForm } from "@/components/forms";
 import React from "react";
 
 function page() {
@@ -13,7 +13,7 @@ function page() {
                     rhoncus neque tortor euismod in sed.
                 </p>
             </header>
-            <SignInForm />
+            <LogInForm />
         </div>
     );
 }

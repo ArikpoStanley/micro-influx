@@ -25,6 +25,8 @@ function page() {
                     <GoogleAuthButton>Google Auth Button</GoogleAuthButton>
                     <Button>Blue Variant</Button>
                     <Button variant='white'>White Variant</Button>
+                    <Button variant='pink'>Pink Variant</Button>
+                    <Button variant='disabled'>Disabled</Button>
                 </div>
             </section>
 
