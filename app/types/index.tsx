@@ -25,6 +25,7 @@ export type ViewStoreType = {
 };
 
 export interface CampaignProps {
+    id: number;
     title: string;
     brand: string;
     type: string;
@@ -33,6 +34,10 @@ export interface CampaignProps {
     image: string;
     posted: string;
     bookmarked: boolean;
+    date: string;
+    status: string;
+    fee: string;
+    revenue: string;
 }
 
 export interface LinkProps {
@@ -75,3 +80,15 @@ export interface SocialIconProps {
     url: string;
     imagePath: string;
 }
+
+export interface TableHeaderProps {
+    title: string;
+    key: string;
+}
+
+export interface CampaignTabDataProps{
+    headers: Array<TableHeaderProps>;
+    data: CampaignProps[];
+}
+
+export interface CampaignStatusProps {title: string, styles: string}
