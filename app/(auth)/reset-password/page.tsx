@@ -1,5 +1,4 @@
-import { Button } from "@/components/Button";
-import { TextField } from "@/components/TextField";
+import { ResetPasswordForm } from "@/components/forms";
 import React from "react";
 
 function page() {
@@ -14,32 +13,7 @@ function page() {
           rhoncus neque tortor euismod in sed.
         </p>
       </header>
-      <form className="space-y-[30px] mb-[20px]">
-        <div className="flex flex-col gap-[4px]">
-          <label className="font-medium text-base text-[#053559]">
-            New Password
-          </label>
-          <TextField
-            placeholder="Enter Your Password"
-            icon="eye"
-            type="password"
-          />
-        </div>
-
-
-        <div className="flex flex-col gap-[4px]">
-          <label className="font-medium text-base text-[#053559]">
-            Confirm New Password
-          </label>
-          <TextField
-            placeholder="Enter Your Password"
-            icon="eye"
-            type="password"
-          />
-        </div>
-        
-        <Button label="Reset Password" />
-      </form>
+      <ResetPasswordForm/>
     </div>
   );
 }
