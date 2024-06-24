@@ -3,6 +3,7 @@
 import React from 'react'
 import { Button, SignupRadioButton } from '../buttons'
 import { CustomLink } from '../texts'
+import { ROUTES } from '@/routes'
 
 function SignupAsForm() {
     return (
@@ -18,7 +19,7 @@ function SignupAsForm() {
                 </div>
             </form>
             <div className="w-full text-center">
-                <span className="font-normal text-base text-primary">Already have an Account? <CustomLink href='/sign-in'>Log In</CustomLink></span>
+                <span className="font-normal text-base text-primary">Already have an Account? <CustomLink href={ROUTES.LOGIN}>Log In</CustomLink></span>
             </div>
         </div>
     )

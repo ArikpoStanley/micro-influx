@@ -4,6 +4,7 @@ import { Button, GoogleAuthButton } from '../buttons'
 import { InputField, PasswordField } from '../inputs'
 import { TextField } from '../TextField'
 import { CustomLink } from '../texts'
+import { ROUTES } from '@/routes'
 
 function SignInForm() {
     return (
@@ -21,7 +22,7 @@ function SignInForm() {
                 <div className="flex flex-col gap-2">
                     <PasswordField label='Password*' placeholder="Enter your password" />
                     <div className="w-full flex justify-end">
-                        <CustomLink href='/forgot-password' className="text-blueDarker">Forgot Password?</CustomLink>
+                        <CustomLink href={ROUTES.FORGOTPASSWORD} className="text-blueDarker">Forgot Password?</CustomLink>
                     </div>
                 </div>
                 <div className="mt-10">
@@ -29,7 +30,7 @@ function SignInForm() {
                 </div>
             </form>
             <div className="w-full text-center">
-                <span className="font-normal text-base text-primary">Don&apos;t have an Account? <CustomLink href='/registration'>Sign up</CustomLink></span>
+                <span className="font-normal text-base text-primary">Don&apos;t have an Account? <CustomLink href={ROUTES.REGISTATION}>Sign up</CustomLink></span>
             </div>
         </form>
     )

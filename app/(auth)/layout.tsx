@@ -7,8 +7,8 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <main className="min-h-screen w-full justify-between grid grid-cols-2">
-            <div className="px-20 py-[56px] bg-white">
+        <main className="min-h-screen w-full justify-between grid md:grid-cols-2">
+            <div className="md:px-20 px-4 py-[56px] bg-white">
                 {children}
             </div>
             <div className=" md:flex flex-col hidden relative">

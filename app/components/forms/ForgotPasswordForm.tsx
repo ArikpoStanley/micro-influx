@@ -2,6 +2,7 @@ import { Button } from '@/components/buttons'
 import React from 'react'
 import { InputField } from '@/components/inputs'
 import { CustomLink } from '@/components/texts'
+import { ROUTES } from '@/routes'
 
 function ForgotPasswordForm() {
     return (
@@ -11,7 +12,7 @@ function ForgotPasswordForm() {
             </div>
             <Button>Reset Password</Button>
             <div className='grid place-content-center mt-4'>
-                <CustomLink href='sign-in'>Back to Log In</CustomLink>
+                <CustomLink href={ROUTES.LOGIN}>Back to Log In</CustomLink>
             </div>
         </form>)
 }
