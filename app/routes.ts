@@ -3,9 +3,10 @@ export const ROUTES = {
   FORGOTPASSWORD: "/forgot-password",
   REGISTATION: "/registration",
   RESETPASSWORD: "/reset-password",
-  SIGNUP: "/sign-up",
   SUCCESS: "/success",
   VERIFYEMAIL: "/verify-email",
   VERIFIED: "/verify",
   DASHBOARD: "/dashboard",
+  SIGNUPBUSINESS: '/sign-up/business',
+  SIGNUPINFLUENCER: '/sign-up/influencer',
 };
