@@ -19,8 +19,8 @@ function SignUpForm({ company }: SignUpFormProps) {
             <div className="flex justify-center items-center my-4">
                 <p className="text-[#0D1821]">OR</p>
             </div>
-            <form className="space-y-[30px] mb-[20px] w-full">
-                <div className="flex gap-2">
+            <form className="space-y-4 mb-[20px] w-full">
+                <div className="flex md:flex-row flex-col md:gap-2 gap-4">
                     <InputField label="First Name*" placeholder="Enter your First name here" />
                     <InputField label="Last Name*" placeholder="Enter your last name here" />
                 </div>

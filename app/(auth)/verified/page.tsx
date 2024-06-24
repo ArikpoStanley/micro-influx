@@ -1,40 +1,28 @@
-import { Button } from "@/components/Button";
-import { TextField } from "@/components/TextField";
 import React from "react";
+import Image from 'next/image'
+import { Button } from "@/components/buttons";
 
 function page() {
     return (
         <div>
-            <header className="mb-[50px]">
-                <p className="text-[32px] mb-[10px] text-primary font-primary font-semibold">
-                    Log In
-                </p>
-                <p className="max-w-[391px] font-normal text-primary ">
+            <header className="mb-[50px] text-center">
+                <div className="grid place-items-center mb-6 md:mb-10">
+                    <Image
+                        src="/images/verified.png"
+                        alt="Verified image"
+                        className=""
+                        width={102}
+                        height={102}
+                    />
+                </div>
+                <p className="text-[24px] mb-[10px] text-blueDarker font-medium">
+                    Email Verification Successful                </p>
+                <p className="font-normal text-blueDarker ">
                     Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
                     rhoncus neque tortor euismod in sed.
                 </p>
             </header>
-            <form className="space-y-[30px] mb-[20px]">
-                <div className="flex flex-col gap-[4px]">
-                    <label className="font-medium text-base text-[#053559]">
-                        Email
-                    </label>
-                    <TextField
-                        placeholder="Enter Your Email"
-                    />
-                </div>
-                <div className="flex flex-col gap-[4px]">
-                    <label className="font-medium text-base text-[#053559]">
-                        Password
-                    </label>
-                    <TextField
-                        placeholder="Enter Your Password"
-                        icon="eye"
-                        type="password"
-                    />
-                </div>
-                <Button label="Proceed to Dashboard"/>
-            </form>
+            <Button>Proceed to Dashboard</Button>
         </div>
     );
 }
