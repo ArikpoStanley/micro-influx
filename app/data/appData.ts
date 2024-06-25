@@ -107,6 +107,9 @@ export const legals = [
 
 export const campaignTabNames: Array<string> = ['Ongoing Campaigns', 'Submitted Applications', 'Completed Campaigns', 'Saved']
 
+export const historyTabNames: Array<string> = ['All Campaigns', 'Pending', 'Completed']
+
+
 export const CampaignStatuses: {[key: string]: CampaignStatusProps} = {
   ongoing: {title: 'Ongoing Campaign', styles: 'bg-blueish text-[#0D98FE]'},
   completed: {title: 'Completed', styles: 'bg-blueish text-primary'},
