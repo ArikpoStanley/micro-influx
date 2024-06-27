@@ -1,26 +1,64 @@
-// 'use client'
+import React from 'react';
+import {
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend,
+} from 'chart.js';
+import { Bar } from 'react-chartjs-2';
+import { faker } from '@faker-js/faker';
 
-import React from 'react'
-import{Line, Bar}from'@ant-design/charts';
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend
+);
+
+export const options = {
+  plugins: {
+    // title: {
+    //   display: true,
+    //   text: 'Chart.js Bar Chart - Stacked',
+    // },
+  },
+  responsive: true,
+  scales: {
+    x: {
+      stacked: true,
+    },
+    y: {
+      stacked: true,
+    },
+  },
+};
+
+const labels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'June', 'July', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec'];
+
+export const data = {
+  labels,
+  datasets: [
+    {
+      label: 'Total Payout',
+      data: labels.map(() => faker.datatype.number({ min: 0, max: 1000 })),
+      backgroundColor: '#0D98FE',
+    },
+    {
+      label: 'Total Fund in Escrow',
+      data: labels.map(() => faker.datatype.number({ min: 0, max: 1000 })),
+      backgroundColor: '#0A72BF',
+    },
+  ],
+};
 
 export default function BarChart() {
-  const data =[ 
-    { year:'1991', value:3},   
-    { year:'1992', value:4},   
-    { year:'1993', value:3.5},   
-    { year:'1994', value:5},   
-    { year:'1995', value:4.9},   
-    { year:'1996', value:6},   
-    { year:'1997', value:7},   
-    { year:'1998', value:9},   
-    { year:'1999', value:13},   
-  ];
-
-  const config ={ 
-    data,
-    height:400, 
-    xField:'year', 
-    yField:'value', 
-  };
-  return<Bar{...config}/>;   
+  return (
+  <div className='w-full'>
+    <Bar options={options} data={data} />
+  </div>);
 }

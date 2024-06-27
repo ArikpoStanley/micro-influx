@@ -8,8 +8,10 @@ export default function ProfiePage() {
   return (
     <div  className='mx-4 md:mx-auto w-full py-4 minDesktop:py-10 minDesktop:px-4'>
       <ProfileHeader />
-      <div>
-        <BarChart />
+      <div className='grid grid-cols-3'>
+        <div className='col-span-2'>
+          <BarChart />
+        </div>
       </div>
     </div>
   )
