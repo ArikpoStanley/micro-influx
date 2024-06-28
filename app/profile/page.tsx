@@ -5,6 +5,7 @@ import ProfileHeader from './components/ProfileHeader'
 import BarChart from '@/components/BarChart/BarChart'
 import { dot, linkIcon } from '@/helpers/svgs'
 import FavoriteInfluencerCard from '@/components/cards/FavoriteInfluencerCard'
+import InfluencerReviewCard from '@/components/cards/InfluencerReviewCard'
 
 export default function ProfiePage() {
   return (
@@ -50,6 +51,16 @@ export default function ProfiePage() {
             </a>
           </div>
           {[0,1,2,3,4,5,6,7].map((item: number) => <FavoriteInfluencerCard key={item} />)}
+        </div>
+      </div>
+
+      {/* Influencer Review */}
+      <div className='grid grid-cols-3 gap-4'>
+        <div className='col-span-2 bg-white my-2 shadow rounded-2xl py-4 px-6'>
+          <div className='flex justify-between items-center mb-6 py-4 border-b'>
+            <h1 className='text-primary text-xl font-medium'>Influencer Review</h1>
+          </div>
+          {[0,1,2,3,4,5,6,7].map((item: number) => <InfluencerReviewCard key={item} />)}
         </div>
       </div>
     </div>
