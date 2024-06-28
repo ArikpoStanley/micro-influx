@@ -59,6 +59,27 @@ export const data = {
 export default function BarChart() {
   return (
   <div className='w-full'>
+    <div className='flex gap-16 my-2'>
+      <div>
+        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
+        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+      </div>
+
+      <div>
+        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
+        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+      </div>
+
+      <div>
+        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
+        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+      </div>
+
+      <div>
+        <p className='text-[13px] text-[#595959]'>Total Payout</p>
+        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+      </div>
+    </div>
     <Bar options={options} data={data} />
   </div>);
 }
