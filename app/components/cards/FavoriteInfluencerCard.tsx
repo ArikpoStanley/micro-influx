@@ -1,7 +1,15 @@
+import { activeBookmarkIcon } from '@/helpers/svgs'
+import { Image } from 'antd'
 import React from 'react'
 
 export default function FavoriteInfluencerCard() {
   return (
-    <div>FavoriteInfluencerCard</div>
+    <div className='flex items-center justify-between my-6'>
+      <div className='flex items-center gap-2'>
+        <Image src='/images/oliviaDp.png' height={32} width={32} alt='Influencer display' />
+        <p className='text-[#0D1821]'>Influencer’s Name</p>
+      </div>
+      <div>{activeBookmarkIcon()}</div>
+    </div>
   )
 }

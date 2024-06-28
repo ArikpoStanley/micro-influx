@@ -4,6 +4,7 @@ import React from 'react'
 import ProfileHeader from './components/ProfileHeader'
 import BarChart from '@/components/BarChart/BarChart'
 import { dot, linkIcon } from '@/helpers/svgs'
+import FavoriteInfluencerCard from '@/components/cards/FavoriteInfluencerCard'
 
 export default function ProfiePage() {
   return (
@@ -48,6 +49,7 @@ export default function ProfiePage() {
               <div>{linkIcon()}</div>
             </a>
           </div>
+          {[0,1,2,3,4,5,6,7].map((item: number) => <FavoriteInfluencerCard key={item} />)}
         </div>
       </div>
     </div>
