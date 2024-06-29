@@ -20,7 +20,7 @@ export default function ProfileHeader() {
                 </div>
             </header>
 
-            <div className='h-[301px] minDesktop:h-[324px] mt-1 minDesktop:mt-4 mb-1 minDesktop:mb-2 minDesktop:shadow p-0 minDesktop:rounded-xl relative -mx-4 minDesktop:-ml-0'>
+            <div className='h-[301px] minDesktop:h-[324px] my-1 minDesktop:mt-4 minDesktop:mb-2 minDesktop:shadow p-0 minDesktop:rounded-xl relative -mx-4 minDesktop:-ml-0'>
                 <div className='bg-[url("/images/profile-page-bg.png")] bg-cover h-[40%] minDesktop:h-1/2 m-0 minDesktop:rounded-t-xl'>
                 </div>
                 <div className='absolute right-6 -mt-12 minDesktop:mt-6'>
@@ -39,11 +39,11 @@ export default function ProfileHeader() {
                         </div>
                     </div>
                     <div className='minDesktop:flex text-[13px] minDesktop:text-base items-center gap-10 font-medium'>
-                        <div className='flex gap-2 my-1'>
+                        <div className='flex gap-2 my-2 minDesktop:my-0'>
                             <div>{announceIcon()}</div>
                             <p>63 Successful Campaigns</p>
                         </div>
-                        <div className='flex gap-2'>
+                        <div className='flex gap-2 mt-2 minDesktop:my-0'>
                             <div>{locatonIcon()}</div>
                             <p>Abuja, Nigeria</p>
                         </div>

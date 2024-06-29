@@ -10,6 +10,7 @@ import {
 } from 'chart.js';
 import { Bar } from 'react-chartjs-2';
 import { faker } from '@faker-js/faker';
+import { dot } from '@/helpers/svgs';
 
 ChartJS.register(
   CategoryScale,
@@ -59,27 +60,42 @@ export const data = {
 export default function BarChart() {
   return (
   <div className='w-full'>
-    <div className='flex gap-16 my-2'>
+    <div className='flex gap-8 minDesktop:gap-16 my-2'>
       <div>
         <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
-        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
 
       <div>
-        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
-        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
-      </div>
-
-      <div>
-        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
-        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+        <p className='text-[13px] text-[#595959]'>Funds In Escrow</p>
+        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
 
       <div>
         <p className='text-[13px] text-[#595959]'>Total Payout</p>
-        <h2 className='text-[31px] font-medium text-primary'>$628k</h2>
+        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
     </div>
     <Bar options={options} data={data} />
+    <div className='minDesktop:flex-row flex-col flex minDesktop:items-center gap-4 text-[12px] py-6 border-t mt-6 pr-4'>
+            <h6 className='text-primary font-bold'>January Summary:</h6>
+            <div className='flex items-center justify-between gap-2'>
+              <p className='text-[#595959]'>Total Payout</p>
+              <div className='hidden minDesktop:block'>{dot()}</div>
+              <p className='font-bold text-primary'>$500</p>
+            </div>
+
+            <div className='flex items-center justify-between gap-2'>
+              <p className='text-[#595959]'>Total Fund in Escrow</p>
+              <div className='hidden minDesktop:block'>{dot()}</div>
+              <p className='font-bold text-primary'>$350</p>
+            </div>
+
+            <div className='flex items-center justify-between gap-2'>
+              <p className='text-[#595959]'>Total Expenditure</p>
+              <div className='hidden minDesktop:block'>{dot()}</div>
+              <p className='font-bold text-primary'>$850</p>
+            </div>
+          </div>
   </div>);
 }
