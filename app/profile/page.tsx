@@ -14,7 +14,9 @@ export default function ProfiePage() {
         <StatSection />
         <FavouriteInfluencersSection />
       </div>
-      <InfluencerReviewSection />
+      <div className='minDesktop:grid grid-cols-3 gap-4'>
+        <InfluencerReviewSection />
+      </div>
     </div>
   )
 }

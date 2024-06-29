@@ -17,9 +17,14 @@ export default function InfluencerReviewCard() {
                 </div>
               </div>
             </div>
-            <div className='flex items-center gap-2'>
+            <div className='hidden minDesktop:flex items-center gap-2'>
                 {Array(4).fill(0).map((_, index: number) => (<div key={index}>{starFill()}</div>))}
                 {Array(1).fill(0).map((_, index: number) => (<div key={index}>{starOutline()}</div>))}
+                <p className=''>4.0</p>
+            </div>
+            <div className='flex minDesktop:hidden items-center gap-2'>
+                {Array(1).fill(0).map((_, index: number) => (<div key={index}>{starFill()}</div>))}
+                {/* {Array(1).fill(0).map((_, index: number) => (<div key={index}>{starOutline()}</div>))} */}
                 <p className=''>4.0</p>
             </div>
         </div>
