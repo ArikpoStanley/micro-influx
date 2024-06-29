@@ -62,18 +62,18 @@ export default function BarChart() {
   <div className='w-full'>
     <div className='flex gap-8 minDesktop:gap-16 my-2'>
       <div>
-        <p className='text-[13px] text-[#595959]'>Total Expenditure</p>
-        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
+        <p className='text-[11px] fold:text-[13px] text-[#595959]'>Total Expenditure</p>
+        <h2 className='text-xl fold:text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
 
       <div>
-        <p className='text-[13px] text-[#595959]'>Funds In Escrow</p>
-        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
+        <p className='text-[11px] fold:text-[13px] text-[#595959]'>Funds In Escrow</p>
+        <h2 className='text-xl fold:text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
 
       <div>
-        <p className='text-[13px] text-[#595959]'>Total Payout</p>
-        <h2 className='text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
+        <p className='text-[11px] fold:text-[13px] text-[#595959]'>Total Payout</p>
+        <h2 className='text-xl fold:text-2xl minDesktop:text-[31px] font-medium text-primary'>$628k</h2>
       </div>
     </div>
     <Bar options={options} data={data} />
