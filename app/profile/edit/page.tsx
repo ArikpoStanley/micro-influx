@@ -4,6 +4,7 @@ import React from 'react'
 import EditProfileHeader from '../components/EditProfileHeader'
 import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
 import EditProfileSideInfo from '../components/EditProfileSideInfo'
+import EditProfileForm from '@/components/Forms/EditProfileForm'
 
 export default function ProfieEditPage() {
   return (
@@ -21,11 +22,12 @@ export default function ProfieEditPage() {
           <HeaderNotifBtns />
         </div>
       </header>
-      <div className='minDesktop:grid grid-cols-5 gap-4'>
+      <div className='midDesktop:grid grid-cols-5 gap-4'>
         <EditProfileSideInfo />
         <div className='col-span-3'>
           <EditProfileHeader />
-          <div className='minDesktop:grid grid-cols-3 gap-4'>
+          <div className='mt-16 minDesktop:mt-24 minDesktop:px-6'>
+            <EditProfileForm />
           </div>
         </div>
       </div>
