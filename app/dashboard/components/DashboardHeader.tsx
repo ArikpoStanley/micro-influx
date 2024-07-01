@@ -1,4 +1,5 @@
 import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
+import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
 import Logo from '@/components/logo'
 import { messageNotificationIcon, notificationIcon } from '@/helpers/svgs'
 import Image from 'next/image'
@@ -9,14 +10,7 @@ export default function DashboardHeader() {
     <div>
       <header className='hidden lg:flex justify-between'>
         <h3 className='text-primary text-[31px] font-medium'>Dashboard</h3>
-        <div className='flex gap-6'>
-          <button>
-            {messageNotificationIcon()}
-          </button>
-          <button>
-            {notificationIcon()}
-          </button>
-        </div>
+        <HeaderNotifBtns />
       </header>
 
       {/* Mobile Header */}
