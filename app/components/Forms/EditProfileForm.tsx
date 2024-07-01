@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import FormInput from './FormInput';
 import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
+import CustomSelectLabel from './CustomSelectLabel';
 
 // 
 export default function EditProfileForm() {
@@ -16,9 +17,9 @@ export default function EditProfileForm() {
                 <FormInput {...{ label: "Company", value: "Devhiet", name: "company" }}/>
                 <FormInput {...{ label: "Position / Job Title", value: "Software Engineer", name: "role" }}/>
                 <FormSelect {...{ label: "Country", options: [
-                    { value: 'ng', label: 'Nigeria' },
-                    { value: 'uk', label: 'United Kingdom' },
-                    { value: 'esp', label: 'Spain' },
+                    { value: 'ng', label: (<CustomSelectLabel {...{label: "Nigeria", imagePath: "/images/flags/nigeria.png"}} />) },
+                    { value: 'uk', label:  (<CustomSelectLabel {...{label: "United Kingdom", imagePath: "/images/flags/uk.png"}} />) },
+                    { value: 'esp', label:  (<CustomSelectLabel {...{label: "Spain", imagePath: "/images/flags/spain.png"}} />) },
                 ]}} />
             <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Contact Information</h6>
             <FormInput {...{ label: "Email Address", value: "mikerock@email.com", name: "email" }}/>

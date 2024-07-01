@@ -3,7 +3,7 @@ import React from 'react'
 
 type option = {
     value: string | number,
-    label: string,
+    label: string | React.JSX.Element,
 }
 
 interface SelectProps {

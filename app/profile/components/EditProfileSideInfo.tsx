@@ -1,5 +1,4 @@
 import CircularProgressBar from '@/components/ProgressBars/CircularProgressBar'
-import { Progress } from 'antd'
 import React from 'react'
 
 export default function EditProfileSideInfo() {
