@@ -5,12 +5,18 @@ import EditProfileHeader from '../components/EditProfileHeader'
 import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
 import EditProfileSideInfo from '../components/EditProfileSideInfo'
 import EditProfileForm from '@/components/Forms/EditProfileForm'
+import { tailedBackArrow } from '@/helpers/svgs'
+import { useRouter } from 'next/navigation'
 
 export default function ProfieEditPage() {
+  const router = useRouter();
   return (
     <div className=' mx-4 md:mx-auto w-full py-4 minDesktop:py-10 minDesktop:px-4'>
       <header className='hidden minDesktop:flex justify-between'>
-        <h3 className='text-primary text-[31px] font-medium'>Edit Profile</h3>
+        <div className='flex gap-2'>
+          <button onClick={() => router.back()}>{tailedBackArrow()}</button >
+          <h3 className='text-primary text-[31px] font-medium'>Edit Profile</h3>
+        </div>
         <HeaderNotifBtns />
       </header>
 
