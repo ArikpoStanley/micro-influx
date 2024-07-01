@@ -4,7 +4,6 @@ import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
 
-// 
 export default function EditProfileForm() {
     return (
         <div>
