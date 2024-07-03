@@ -1,4 +1,4 @@
-import OpenMessageButton from "@/components/buttons/SquareButton";
+import OpenMessageButton from "../../components/buttons/OpenMessageBtn";
 import React from "react";
 
 const ExportButton: React.FC = () => {
