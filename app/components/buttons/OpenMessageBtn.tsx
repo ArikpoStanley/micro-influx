@@ -1,7 +1,7 @@
 import React, { ReactNode } from 'react';
 
 interface OpenMessageButtonProps {
-  children?: ReactNode;
+  children: ReactNode;
 }
 
 export default function OpenMessageButton({ children }: OpenMessageButtonProps) {

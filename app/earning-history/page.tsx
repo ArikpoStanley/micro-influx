@@ -3,7 +3,6 @@ import { useState } from "react";
 
 import React from "react";
 import { historyTabNames } from "@/data/appData";
-// import { EarningHistoryModal } from "@/components/EarningHistoryModal";
 import EarningHistoryHeader from "../earning-history/components/EarningHistoryHeader";
 import EarningTab from "./components/EarningTab";
 
