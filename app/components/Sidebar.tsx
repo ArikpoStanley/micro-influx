@@ -20,6 +20,7 @@ export default function Sidebar() {
     campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns'},
     messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages', path: '/messages'},
     "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history', path: '/earning-history'},
+     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history', path: '/transaction-history'},
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings', path: '/settings'},
   }
   return (

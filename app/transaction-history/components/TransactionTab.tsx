@@ -1,6 +1,6 @@
 import CampaignRender from "@/campaigns/components/CampaignRender";
 import CampaignItem from "@/campaigns/components/table/CampaignItem";
-import { transactionHistoryTabData } from "@/data/dummyDatas";
+import { transactionHistoryTabsData } from "@/data/dummyDatas";
 import { Campaigns } from "@/data/dummyDatas";
 import React, { useEffect, useRef, useState } from "react";
 
@@ -57,9 +57,9 @@ export default function TransactionTab({ tabs }: TabProps) {
       </ul>
       <div className="w-full mt-4">
         {tabs[activeTab] === "Saved" ? (
-          <CampaignRender campaigns={transactionHistoryTabData[tabs[activeTab]].data} />
+          <CampaignRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />
         ) : (
-          <CampaignItem tabData={transactionHistoryTabData[tabs[activeTab]]} />
+          <CampaignItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
         )}
       </div>
     </div>
