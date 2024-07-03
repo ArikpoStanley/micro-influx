@@ -1,5 +1,6 @@
 'use client'
-import { Button } from "@/components/Button";
+import { Button } from "@/components/buttons";
+import { CustomLink } from "@/components/texts";
 import React, { useRef } from "react";
 
 const Page: React.FC = () => {
@@ -36,7 +37,7 @@ const Page: React.FC = () => {
                 type="text"
                 className="bg-[#FFFFFF] w-10 h-10 text-center text-xs text-[#BFBFBF] border-[1px] border-[#BFBFBF] outline-none focus:border-blue-500"
                 maxLength={1}
-                ref={(el: HTMLInputElement | null): void => {(inputRefs.current[index] = el)}}
+                ref={(el: HTMLInputElement | null): void => { (inputRefs.current[index] = el) }}
                 onChange={(e) => handleChange(index, e)}
                 onKeyDown={(e) => handleKeyDown(index, e)}
               />
@@ -44,11 +45,11 @@ const Page: React.FC = () => {
             </React.Fragment>
           ))}
         </div>
-        <Button label="Verify" />
+        <Button>Verify</Button>
       </form>
       <div className="w-full text-center">
         <span className="font-medium text-[14px] text-primary">
-          Yet to an email? <strong className="text-[#0D99FE] cursor-pointer">Resend Email</strong>
+          Yet to an email? <CustomLink href={''} className="text-[#0D99FE] cursor-pointer">Resend Email</CustomLink>
         </span>
       </div>
     </div>

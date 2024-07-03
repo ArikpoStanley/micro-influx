@@ -2,7 +2,7 @@
 import { cashIcon, shareIcon } from '@/helpers/svgs'
 import React from 'react'
 import { CampaignProps } from '@/types'
-import SquareButton from '@/components/buttons/SquareButton'
+import SquareButton from '@/components/buttons/OpenMessageBtn'
 import CampaignStatus from '../components/CampaignStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
