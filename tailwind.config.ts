@@ -1,9 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  content: [
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./app/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
       backgroundImage: {
@@ -12,21 +10,33 @@ const config: Config = {
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
       colors: {
-        primary: '#053559',
-        secondary: '#FF3366',
-        grayish: '#737373',
-        blueish: '#E7F5FF',
+        primary: "#053559",
+        secondary: "#FF3366",
+        grayish: "#737373",
+        blueish: "#E7F5FF",
+        //***** */ correct naming convention
+        //******* */ This is preferred because the names are descriptive and they match what is on Figma
+        blueDarker: "#053559",
+        greyLight: "#E9E9E9",
+        navyBlueNormal: "#0D1821",
+        blueLight: "#E7F5FF",
+        whiteDark: "#BFBFBF",
+        error: "#FF2121",
+        pinkLight: "#FFEBF0",
+        blueNormal: '#0D98FE',
+        pinkNormal: '#FF3366',
+        pinkDark: '#cc294f'
       },
       screens: {
-        fold: '360px',
-        minDesktop: '900px',
-        midDesktop: '1024px',
-        maxDesktop: '1300px',
-      }
+        fold: "360px",
+        minDesktop: "900px",
+        midDesktop: "1024px",
+        maxDesktop: "1300px",
+        ipadMini: { min: "768px", max: "1024px" },
+        ipadAir: { min: "820px", max: "1180px" },
+      },
     },
   },
-  plugins: [
-    require('tailwind-scrollbar'),
-  ],
+  plugins: [require("tailwind-scrollbar")],
 };
 export default config;

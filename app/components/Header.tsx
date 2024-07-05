@@ -5,6 +5,7 @@ import AuthButton from './buttons/AuthButton';
 import { ButtonOptionProps, LinkProps } from '@/types';
 import { hamburgerMenu } from '@/helpers/svgs';
 import MobileSideMenu from './MobileSideMenu';
+import { ROUTES } from '@/routes';
 
 export default function Header() {
     const pathname = usePathname();
@@ -17,8 +18,8 @@ export default function Header() {
     ];
 
     const authOptions: Array<ButtonOptionProps> = [
-        {name: 'Login', path: '/login', type: 'primary'},
-        {name: 'Sign Up', path: '/signup', type: 'secondary'},
+        {name: 'Login', path: ROUTES.LOGIN, type: 'primary'},
+        {name: 'Sign Up', path: ROUTES.REGISTATION, type: 'secondary'},
     ]
 
     return (
