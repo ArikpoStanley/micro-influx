@@ -21,13 +21,13 @@ export default function CampaignDetailPage() {
     <div className='mx-4 md:mx-auto w-full py-4 minDesktop:py-10 minDesktop:px-4'>
       <div className="flex justify-between items-center">
         <div className="flex items-center gap-2">
-          <a className='minDesktop:hidden' href='/campaigns'>{tailedBackArrowSm()}</a>
-           <a className='hidden minDesktop:block' href='/campaigns'>{tailedBackArrow()}</a>
+          <a className='minDesktop:hidden' href='/campaigns/influencer'>{tailedBackArrowSm()}</a>
+           <a className='hidden minDesktop:block' href='/campaigns/influencer'>{tailedBackArrow()}</a>
           <h4 className='text-2xl font-medium text-primary hidden minDesktop:block'>{campaign?.status} Campaigns /</h4><span className='text-lg font-normal'>{campaign?.title}</span>
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === 'ongoing' && <div className='hidden minDesktop:block'>
-          <SquareButton />
+          <SquareButton text='Open Message' onClick={() => console.log("Clickity influencer")} />
         </div>}
       </div>
       {campaign && <div className='mt-4'>
