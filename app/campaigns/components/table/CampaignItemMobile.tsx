@@ -14,7 +14,7 @@ export default function CampaignItemMobile({data, headers}: {data: CampaignProps
                     <p className={`${status.styles} bg-white font-medium`}>{status.title}</p>
                     <p className='text-grayish'>{data.date}</p>
                 </div>
-                <a href={`campaigns/${data.id}`} className='font-medium text-primary'>{data.title}</a>
+                <a href={`brand/${data.id}`} className='font-medium text-primary'>{data.title}</a>
                 <p className='text-[13px] text-primary font-medium'>{data[headers[3].key as keyof CampaignProps]}</p>
             </div>
         </div>

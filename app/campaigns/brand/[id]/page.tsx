@@ -7,12 +7,12 @@ import { Campaigns } from '@/data/dummyDatas'
 import { useParams } from 'next/navigation'
 import { CampaignProps } from '@/types'
 import SquareButton from '@/components/buttons/OpenMessageBtn'
-import CampaignStatus from '../components/CampaignStatus'
+import CampaignStatus from '../../components/CampaignStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
-import CampaignDetailPageHeader from '../components/CampaignDetailPageHeader'
-import CampaignDetailPageBody from '../components/CampaignDetailPageBody'
-import CampaignReciept from '../components/CampaignReciept'
+import CampaignDetailPageHeader from '../../components/CampaignDetailPageHeader'
+import CampaignDetailPageBody from '../../components/CampaignDetailPageBody'
+import CampaignReciept from '../../components/CampaignReciept'
 
 export default function CampaignDetailPage() {
   const { id } = useParams();
