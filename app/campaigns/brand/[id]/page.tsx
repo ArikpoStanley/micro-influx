@@ -14,6 +14,7 @@ import CampaignDetailPageHeader from '../../components/CampaignDetailPageHeader'
 import CampaignDetailPageBody from '../../components/CampaignDetailPageBody'
 import CampaignReciept from '../../components/CampaignReciept'
 import BrandExploreHeader from '../components/BrandExploreHeader'
+import BrandExploreCampaignsSection from '../components/BrandExploreCampaignsSection'
 
 export default function CampaignDetailPage() {
   const { id } = useParams();
@@ -33,10 +34,10 @@ export default function CampaignDetailPage() {
       </div>
       {campaign && <div className='mt-4'>
         {campaign.status.toLowerCase() === 'completed' && <CampaignReciept campaign={campaign} />}
-        <div className='minDesktop:p-6 mt-5 rounded-t-2xl flex flex-col gap-6'>
+        <div className='mt-5 rounded-t-2xl flex flex-col gap-4'>
           <CampaignDetailPageHeader campaign={campaign} userType='brand' />
-          <BrandExploreHeader />
-          {/* <CampaignDetailPageBody /> */}
+          {/* <BrandExploreHeader /> */}
+          <BrandExploreCampaignsSection />
         </div>
       </div>}
     </div>
