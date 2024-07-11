@@ -3,13 +3,23 @@ import { gridIcon, tilesIcon } from '@/helpers/svgs'
 import React from 'react'
 import { useViewStore } from '../store/viewStore';
 import { ViewStoreType } from '@/types';
+import { SearchBar2 } from '@/components/SearchBar';
+import FilterBtn from '@/components/buttons/FilterBtn';
 
-export default function SearchResult() {
+type Props = {
+    userType?: 'brand' | 'influencer';
+}
+
+export default function SearchResult(props: Props) {
     const { view, setView } = useViewStore() as ViewStoreType;
 
     return (
         <div className='flex justify-between items-center my-4'>
-            <div>Search Results <span className='font-medium text-primary'>432 Blog Posts</span> Campaigns</div>
+           {props.userType === 'brand' ? 
+           <div className='flex items-center w-1/2'>
+               <SearchBar2 />
+               <FilterBtn />
+           </div> : <div>Search Results <span className='font-medium text-primary'>432 Blog Posts</span> Campaigns</div>}
             <div className='flex items-center gap-4'>
                 <div className='flex justify-between items-center gap-2'>
                     <p>Sort by:</p>
