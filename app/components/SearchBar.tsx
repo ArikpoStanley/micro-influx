@@ -14,7 +14,7 @@ export function SearchBar2() {
   return (
     <div className='hidden minDesktop:block relative bg-[#E7F5FF] rounded-lg h-11 mt-2 w-full'>
       <div className='text-primary absolute left-3 top-[55%] translate-y-[-50%]'>{searchIcon()}</div>
-      <input type="search" placeholder='Search Description' className='bg-[#E7F5FF] h-full w-full rounded-lg pl-9 placeholder:text-primary placeholder:text-[13px] placeholder:font-medium' />
+      <input type="search" placeholder='Search Description' className='bg-[#E7F5FF] h-full w-full rounded-lg pl-9 pr-2 placeholder:text-primary placeholder:text-[13px] placeholder:font-medium' />
     </div>
   )
 }

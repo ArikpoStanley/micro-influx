@@ -16,7 +16,7 @@ export default function SearchResult(props: Props) {
     return (
         <div className='flex justify-between items-center my-4'>
            {props.userType === 'brand' ? 
-           <div className='flex items-center w-1/2'>
+           <div className='flex items-center w-1/2 h-full gap-4'>
                <SearchBar2 />
                <FilterBtn />
            </div> : <div>Search Results <span className='font-medium text-primary'>432 Blog Posts</span> Campaigns</div>}
@@ -25,7 +25,7 @@ export default function SearchResult(props: Props) {
                     <p>Sort by:</p>
                     <CategoryDropdownBtn />
                 </div>
-                <div className='flex justify-between items-center'>
+                <div className='minDesktop:flex justify-between items-center hidden'>
                     <button onClick={() => setView('grid')} className={`p-[6px] rounded-lg ${view === 'grid' ? 'bg-[#DBF0FF]' : ''}`}>{gridIcon()}</button>
                     <button onClick={() => setView('list')} className={`p-[6px] rounded-lg ${view === 'list' ? 'bg-[#DBF0FF]' : ''}`}>{tilesIcon()}</button>
                 </div>
