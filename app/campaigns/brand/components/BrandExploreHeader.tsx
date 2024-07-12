@@ -1,9 +1,6 @@
-import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
-import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
-import Logo from '@/components/logo'
+import { SearchBarMobile } from '@/components/SearchBar'
 import SearchResult from '@/dashboard/components/SearchResult'
-import { linkIcon, messageNotificationIcon, notificationIcon } from '@/helpers/svgs'
-import Image from 'next/image'
+import { linkIcon } from '@/helpers/svgs'
 import React from 'react'
 
 export default function BrandExploreHeader() {

@@ -1,6 +1,4 @@
-import CampaignChannels from '@/components/CampaignChannels'
-import { activeBookmarkIcon, cashIcon, crownIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, linkIcon, locatonIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/helpers/svgs'
-import { CampaignProps } from '@/types'
+import { cashIcon, crownIcon, dot, linkIcon, locatonIcon } from '@/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
 
