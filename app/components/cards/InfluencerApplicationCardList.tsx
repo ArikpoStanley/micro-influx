@@ -11,9 +11,9 @@ export default function InfluencerApplicationCardList() {
                 <div className='flex items-center gap-4'>
                     <Image height={48} width={48} src='/images/oliviaDp.png' alt='Influencer DP' />
                     <div>
-                        <h5 className='text-xl font-bold text-primary'>Influencer Name</h5>
+                        <h5 className='text-xl font-bold text-primary'>Mike Rock</h5>
                         <div className='flex items-center gap-2 font-medium text-[#595959]'>
-                            <p>Niche / Category</p>
+                            <p>Guitar / Music</p>
                             <div className='text-black'>
                                 {dot()}
                             </div>

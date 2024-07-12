@@ -10,6 +10,7 @@ import CampaignCardMobile from '@/dashboard/components/CampaignCardMobile'
 import { CampaignProps, ViewStoreType } from '@/types'
 import BrandExploreHeader from './BrandExploreHeader'
 import InfluencerApplicationCardList from '@/components/cards/InfluencerApplicationCardList'
+import InfluencerApplicationCardGrid from '@/components/cards/InfluencerApplicationCardGrid'
 
 export default function BrandExploreCampaignsSection() {
   const { view } = useViewStore() as ViewStoreType;
@@ -19,9 +20,9 @@ export default function BrandExploreCampaignsSection() {
       <div className='hidden minDesktop:block mt-4'>
         {/* <ExploreHeader /> */}
         <BrandExploreHeader />
-        <div className={`mt-4 minDesktop:shadow-2xl rounded-2xl px-2 ${view === 'grid' ? 'grid grid-cols-2 xl:grid-cols-3 gap-4' : ''}`}>
+        <div className={`mt-4 rounded-2xl px-2 ${view === 'grid' ? 'grid grid-cols-2 xl:grid-cols-3 gap-4' : 'minDesktop:shadow-2xl'}`}>
           {Campaigns.map((campaign: CampaignProps, index: number) => {
-            return view === 'list' ? <InfluencerApplicationCardList /> : <CampaignCardGrid campaign={campaign} key={index} />
+            return view === 'list' ? <InfluencerApplicationCardList key={index} /> : <InfluencerApplicationCardGrid key={index} />
           })}
         </div>
       </div>
