@@ -17,7 +17,7 @@ export default function Sidebar() {
 
   const SidebarOptions: Record<string, SideButtonProps> = {
     dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard', path: '/dashboard'},
-    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns'},
+    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns/brand'},
     messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages', path: '/messages'},
     "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history', path: '/earning-history'},
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings', path: '/settings'},
@@ -34,9 +34,9 @@ export default function Sidebar() {
             </h5>
             <p className='text-[16px] leading-7'>Lifestyle Influencer</p>
           </div>
-          <button className='absolute right-0 top-2'>
+          <a href='/profile' className='absolute right-0 top-2'>
             {dropDownIcon()}
-          </button>
+          </a>
         </div>
       </div>
 

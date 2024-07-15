@@ -1,5 +1,5 @@
 export function isCampaignsPage(pathname: string) {
-  return pathname.startsWith("/campaigns");
+    return pathname.startsWith("/campaigns") || pathname.startsWith('/profile') || pathname.startsWith("/dashboard");
 }
 
 export function isAuthPage(pathname: string) {
