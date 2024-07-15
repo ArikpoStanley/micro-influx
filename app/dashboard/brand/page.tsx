@@ -1,8 +1,8 @@
 import React from 'react'
-import DashboardHeader from './components/DashboardHeader'
-import FinancialOverview from './components/FinancialOverview'
-import ProfileInfo from './components/ProfileInfo'
-import ExploreCampaignsSection from './ExploreCampaignsSection'
+import DashboardHeader from '../components/DashboardHeader'
+import FinancialOverview from '../components/FinancialOverview'
+import ProfileInfo from '../components/ProfileInfo'
+import ExploreCampaignsSection from '../ExploreCampaignsSection'
 
 export default function Dashboard() {
   return (
