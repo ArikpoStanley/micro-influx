@@ -4,7 +4,7 @@ import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
 
-export default function EditProfileForm() {
+export default function EditProfileFormInfluencer() {
     return (
         <div>
             <div className='flex flex-col gap-2'>
