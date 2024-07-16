@@ -35,7 +35,7 @@ export function SearchBarMobile() {
 
 export function SkillsSearchBar(props: Props) {
   return (
-    <div className='flex h-[50px] border rounded-l-lg'>
+    <div className='flex h-[50px] border rounded-lg'>
       <input type="search" placeholder={props.placeholder ?? 'Search Description'} className='h-full w-full rounded-lg px-4' />
       <button className='bg-primary p-4 rounded-lg text-white'>{searchIcon()}</button>
     </div>

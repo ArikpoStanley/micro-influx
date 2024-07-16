@@ -6,8 +6,11 @@ import CustomSelectLabel from './CustomSelectLabel';
 import { SkillsSearchBar } from '../SearchBar';
 import { closeMenu, xIcon } from '@/helpers/svgs';
 
+const socialPlatforms = ['Instagram', "Facebook", "TikTok", "Youtube", "LinkedIn", "X", "Snapchat", "Discord", "Twitch"]
+
 export default function EditProfileFormInfluencer() {
-    const selectedSkills = ['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling'];
+    const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
+    const [selectedPlatforms, setSelectedPlatforms] = useState(['Facebook', 'Instagram']);
     return (
         <div>
             <div className='flex flex-col gap-2'>
@@ -47,9 +50,9 @@ export default function EditProfileFormInfluencer() {
                 <p className='text-[13px] font-medium'>Selected Skills</p>
                 <div className='flex gap-2 flex-wrap'>
                     {selectedSkills.map((skill, index) => (
-                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border'>
+                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border border-primary'>
                             <p className='font-medium text-primary text-[13px]'>{skill}</p>
-                            <button className='p-1 text-[#053559]'>{xIcon()}</button>
+                            <button onClick={() => setSelectedSkills(selectedSkills.filter(item => item !== skill))} className='p-1 text-[#053559]'>{xIcon()}</button>
                         </div>
                     ))}
                 </div>
@@ -57,11 +60,17 @@ export default function EditProfileFormInfluencer() {
                 <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Active Accounts</h6>
                 <p className='text-[13px] font-medium'>Select your Active Accounts</p>
                 <div className='flex gap-2 flex-wrap'>
-                    {selectedSkills.map((skill, index) => (
-                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border'>
-                            <p className='font-medium text-primary text-[13px]'>{skill}</p>
-                            <button className='p-1 text-[#053559]'>{xIcon()}</button>
-                        </div>
+                    {socialPlatforms.map((platform, index) => (
+                        <button onClick={() => {
+                            if (selectedPlatforms.includes(platform)) {
+                                setSelectedPlatforms(selectedPlatforms.filter(item => item !== platform));
+                            } else {
+                                setSelectedPlatforms([...selectedPlatforms, platform]);
+                            }
+                        }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
+                            <img src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1 text-[#053559]' />
+                            <p className='font-medium text-primary text-[13px]'>{platform}</p>
+                        </button>
                     ))}
                 </div>
             </div>
@@ -71,7 +80,7 @@ export default function EditProfileFormInfluencer() {
                 <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => console.log("Gigiddy") }} />
             </div>
 
-            
+
         </div>
     )
 }
