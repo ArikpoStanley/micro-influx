@@ -3,8 +3,11 @@ import FormInput from './FormInput';
 import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
+import { SkillsSearchBar } from '../SearchBar';
+import { closeMenu, xIcon } from '@/helpers/svgs';
 
 export default function EditProfileFormInfluencer() {
+    const selectedSkills = ['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling'];
     return (
         <div>
             <div className='flex flex-col gap-2'>
@@ -27,8 +30,7 @@ export default function EditProfileFormInfluencer() {
                     <p className='font-medium text-primary mb-2'>Bio</p>
                     <p className='text-[13px] px-3 py-4 border rounded-lg'>Venenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. Venenati</p>
                 </div>
-                {/* <FormInput {...{ label: "Company", value: "Devhiet", name: "company" }}/>
-                <FormInput {...{ label: "Position / Job Title", value: "Software Engineer", name: "role" }}/> */}
+
                 <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Account Details</h6>
                 <FormInput {...{ label: "Account Name", value: "mikerock@email.com", name: "email" }} />
                 <FormInput {...{ label: "Account Number", value: "+234 5852145", name: "tel" }} />
@@ -39,11 +41,37 @@ export default function EditProfileFormInfluencer() {
                         { value: 'uba', label: (<CustomSelectLabel {...{ label: "UBA", imagePath: "/images/banks/uba.png" }} />) },
                     ]
                 }} />
+
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Skills</h6>
+                <SkillsSearchBar placeholder='Enter preferred skill' />
+                <p className='text-[13px] font-medium'>Selected Skills</p>
+                <div className='flex gap-2 flex-wrap'>
+                    {selectedSkills.map((skill, index) => (
+                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border'>
+                            <p className='font-medium text-primary text-[13px]'>{skill}</p>
+                            <button className='p-1 text-[#053559]'>{xIcon()}</button>
+                        </div>
+                    ))}
+                </div>
+
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Active Accounts</h6>
+                <p className='text-[13px] font-medium'>Select your Active Accounts</p>
+                <div className='flex gap-2 flex-wrap'>
+                    {selectedSkills.map((skill, index) => (
+                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border'>
+                            <p className='font-medium text-primary text-[13px]'>{skill}</p>
+                            <button className='p-1 text-[#053559]'>{xIcon()}</button>
+                        </div>
+                    ))}
+                </div>
             </div>
+
             <div className='mt-6 minDesktop:mt-10 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
                 <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log("Gigiddy") }} />
                 <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => console.log("Gigiddy") }} />
             </div>
+
+            
         </div>
     )
 }

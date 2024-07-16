@@ -493,3 +493,11 @@ export function crownIcon() {
 
   )
 }
+
+export function xIcon() {
+  return (
+    <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.50586 11.9946L8.00119 8.49924L11.4965 11.9946M11.4965 5.00391L8.00053 8.49924L4.50586 5.00391" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  );
+}
