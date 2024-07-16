@@ -17,7 +17,7 @@ export default function FormSelect(props: SelectProps) {
             <p className='font-medium text-primary mb-2'>{props.label}</p>
             {/* <Select className='h-[50px] border-primary w-full' name={props.name} placeholder={props.placeholder} /> */}
             <Select
-                defaultValue="ng"
+                defaultValue={props.options[0].value}
                 style={{ borderColor: "#053559 !important"}}
                 //   onChange={handleChange}
                 options={props.options}
