@@ -24,7 +24,7 @@ export default function ProfileHeader() {
                 <div className='bg-[url("/images/profile-page-bg.png")] bg-cover h-[40%] minDesktop:h-1/2 m-0 minDesktop:rounded-t-xl'>
                 </div>
                 <div className='absolute right-6 -mt-12 minDesktop:mt-6'>
-                    <EditBtn options={{name: 'Edit Profile', path: '#', type: 'primary', icon: editIcon()}} />
+                    <EditBtn options={{name: 'Edit Profile', path: '/profile/edit', type: 'primary', icon: editIcon()}} />
                 </div>
                 <div className='minDesktop:flex justify-between items-end px-6'>
                     <div className='mt-16 minDesktop:mt-[85px] font-medium'>
