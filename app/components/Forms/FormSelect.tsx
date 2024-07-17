@@ -9,6 +9,7 @@ type option = {
 interface SelectProps {
     options: option[];
     label: string;
+    placeholder?: string;
 }
 
 export default function FormSelect(props: SelectProps) {
@@ -20,6 +21,7 @@ export default function FormSelect(props: SelectProps) {
                 defaultValue={props.options[0].value}
                 style={{ borderColor: "#053559 !important"}}
                 //   onChange={handleChange}
+                placeholder={props.placeholder ?? ''}
                 options={props.options}
                 className='h-[50px] border-primary text-primary w-full'
             />
