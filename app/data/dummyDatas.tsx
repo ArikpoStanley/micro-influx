@@ -657,7 +657,7 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
 export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
     "All Campaigns": {
         headers: [{ title: "Campaign Title", key: title }, { title: "Date", key: 'date' }, { title: "Status", key: 'status' }, { title: "Amount", key: 'fee' }],
-        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+        data: Campaigns.filter(campaign => campaign.status === 'Completed')
     },
     "Pending": {
         headers: [{ title: "Campaign Title", key: title }, { title: "Date", key: 'date' }, { title: "Status", key: 'status' }, { title: "Amount", key: 'fee' }],

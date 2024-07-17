@@ -1,5 +1,5 @@
-import CampaignRender from "@/campaigns/components/CampaignRender";
-import CampaignItem from "@/campaigns/components/table/CampaignItem";
+import EarningsRender from "../../earning-history/components/EarningsRender";
+import EarningsItem from "../../earning-history/components/table/EarningsItem";
 import { historyTabsData } from "@/data/dummyDatas";
 import { Campaigns } from "@/data/dummyDatas";
 import React, { useEffect, useRef, useState } from "react";
@@ -56,10 +56,16 @@ export default function EarningTab({ tabs }: TabProps) {
         />
       </ul>
       <div className="w-full mt-4">
+        <div className="hidden minDesktop:grid grid-cols-5 gap-2 justify-between items-center text-[13px] px-6 py-4 border-t-[0.2px] border-b-[2px]">
+          <div className="font-normal text-base leading-6 col-span-2">Campaign Title</div>
+          <div className="font-normal text-base leading-6">Date</div>
+          <div className="font-normal text-base leading-6">Status</div>
+          <div className="font-normal text-base leading-6">Amount</div>
+        </div>
         {tabs[activeTab] === "Saved" ? (
-          <CampaignRender campaigns={historyTabsData[tabs[activeTab]].data} />
+          <EarningsRender campaigns={historyTabsData[tabs[activeTab]].data} />
         ) : (
-          <CampaignItem tabData={historyTabsData[tabs[activeTab]]} />
+          <EarningsItem tabData={historyTabsData[tabs[activeTab]]} />
         )}
       </div>
     </div>

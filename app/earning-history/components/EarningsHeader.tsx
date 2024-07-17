@@ -9,7 +9,7 @@ import {
 import React from "react";
 import ExportButton from "./ExportButton";
 
-export default function EarningHistoryHeader() {
+export default function EarningsHeader() {
   return (
     <div>
       <header className="hidden minDesktop:flex justify-between">

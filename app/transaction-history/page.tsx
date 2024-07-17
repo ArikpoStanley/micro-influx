@@ -4,7 +4,7 @@ import { useState } from "react";
 import React from "react";
 import { transactionHistoryTabNames } from "@/data/appData";
 // import { EarningHistoryModal } from "@/components/EarningHistoryModal";
-import TransactionHistoryHeader from "../transaction-history/components/TransactionHistoryHeader";
+import TransactionHistoryHeader from "./components/TransactionsHeader";
 import TransactionTab from "./components/TransactionTab";
 
 

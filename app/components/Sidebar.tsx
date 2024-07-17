@@ -9,7 +9,7 @@ import SideBarBtn from './SideBarBtn'
 import { SideButtonProps } from '../types'
 import { CampaignShortcuts } from '../data/dummyDatas'
 import CampaignShortcut from './CampaignShortcut'
-import { isCampaignsPage } from '@/helpers'
+import { isCampaignsPage, isEarningsPage } from '@/helpers'
 
 export default function Sidebar() {
   const pathName = usePathname();
@@ -19,8 +19,8 @@ export default function Sidebar() {
     dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard', path: '/dashboard'},
     campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns'},
     messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages', path: '/messages'},
-    "earning-history": {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history', path: '/earning-history'},
-     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history', path: '/transaction-history'},
+    earnings: {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isEarningsPage(pathName) , path: '/earning-history'},
+     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history' , path: '/transaction-history'},
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage === 'settings', path: '/settings'},
   }
   return (

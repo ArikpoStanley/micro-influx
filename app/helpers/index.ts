@@ -2,6 +2,10 @@ export function isCampaignsPage(pathname: string) {
   return pathname.startsWith("/campaigns");
 }
 
+export function isEarningsPage(pathname: string) {
+  return pathname.startsWith("/earning-history");
+}
+
 export function isAuthPage(pathname: string) {
   const authPages = [
     "/log-in",
@@ -14,6 +18,7 @@ export function isAuthPage(pathname: string) {
     "/reset-password",
     "/sign-up/business",
     "/sign-up/influencer",
+    
   ];
   return authPages.includes(pathname);
 }
