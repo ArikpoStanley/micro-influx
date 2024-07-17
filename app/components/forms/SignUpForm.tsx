@@ -19,7 +19,7 @@ function SignUpForm({ company }: SignUpFormProps) {
             <div className="flex justify-center items-center my-4">
                 <p className="text-[#0D1821]">OR</p>
             </div>
-            <form className="space-y-4 mb-[20px] w-full">
+            <div className="space-y-4 mb-[20px] w-full">
                 <div className="flex md:flex-row flex-col md:gap-2 gap-4">
                     <InputField label="First Name*" placeholder="Enter your First name here" />
                     <InputField label="Last Name*" placeholder="Enter your last name here" />
@@ -38,7 +38,7 @@ function SignUpForm({ company }: SignUpFormProps) {
                 <div className="mt-10">
                     <Button>Sign Up </Button>
                 </div>
-            </form>
+            </div>
             <div className="w-full text-center">
                 <span className="font-normal text-base text-primary">Already have an Account? <CustomLink href={ROUTES.LOGIN}>Log In</CustomLink></span>
             </div>
