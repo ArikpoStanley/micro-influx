@@ -23,9 +23,9 @@ export default function EditProfileFormInfluencer() {
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState(['Facebook', 'Instagram']);
     const [demographics, setDemographics] = useState([
-        { label: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
-        { label: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
-        { label: 'Spain', audience: 25, imagePath: "/images/flags/spain.png" },
+        { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
+        { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
+        { label: 'Spain', audience: 1, imagePath: "/images/flags/spain.png" },
     ]);
 
     return (
