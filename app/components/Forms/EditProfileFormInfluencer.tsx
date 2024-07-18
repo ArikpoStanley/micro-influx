@@ -93,7 +93,7 @@ export default function EditProfileFormInfluencer() {
 
                 <div>{selectedPlatforms.map((platform, index) => {
                     return (
-                        <div key={index} className='mt-6'>
+                        <div key={index} className='mt-6 border-b pb-3'>
                             <div className='flex items-center gap-2'>
                                 <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false}/>
                                 <p className='font-semibold text-primary text-[20px]'>{platform}</p>

@@ -1,7 +1,7 @@
 import { deleteIcon, dot, downArrow } from '@/helpers/svgs';
 import { Checkbox, Image, Menu, Popover, Slider } from 'antd';
 import CustomSelectLabel from './CustomSelectLabel';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 type Props = {
     label: string;
@@ -15,6 +15,9 @@ type Props = {
 
 export default function CheckboxList(props: Props) {
     const [selectedItems, setSelectedItems] = useState<Record<string, any>[]>([]);
+    const [rerender, setRerender] = useState(false);
+
+    useEffect(() => { }, [rerender]);
 
     return (
         <div>
@@ -22,7 +25,7 @@ export default function CheckboxList(props: Props) {
                 {props.options.map((option, index) => <Menu.Item key={index}>
                     <div className='flex justify-between gap-8'>
                         <CustomSelectLabel {...{ label: option.label, imagePath: option.imagePath }} />
-                        <Checkbox value={option} onChange={(e) => {
+                        <Checkbox checked={selectedItems.includes(option)} value={option} onChange={(e) => {
                             const checked = e.target.checked;
                             if (checked) {
                                 if (!selectedItems.includes(option)) {
@@ -35,12 +38,6 @@ export default function CheckboxList(props: Props) {
                         }} />
                     </div>
                 </Menu.Item>)}
-                {/* <Menu.Item>
-                <div className='flex justify-between'>
-                    <CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />
-                    <Checkbox />
-                </div>
-            </Menu.Item> */}
             </Menu>} title={props.itemTitle} trigger="click" placement='bottom'>
                 <button className='flex items-center justify-between border rounded-lg w-full p-4 text-sm font-medium text-primary mt-4'>
                     <p className=''>{props.label}</p>
@@ -52,23 +49,26 @@ export default function CheckboxList(props: Props) {
             <div className='mt-4'>
                 {selectedItems.length > 0 && <p className='text-navyBlueNormal font-medium mb-4'>Selected {props.itemTitle}</p>}
                 {selectedItems.map((item: any, index) => {
-                return (
-                    <div key={index}>
-                        <div className='flex items-center justify-between mb-4'>
-                            <div className='flex items-center gap-3 text-primary'>
-                                <Image src={item.imagePath} alt={item.label} width={24} preview={false} />
-                                <p>{item.label}</p>
-                                <div>{dot()}</div>
-                                <p>{item.audience}</p>
+                    return (
+                        <div key={index}>
+                            <div className='flex items-center justify-between mb-4'>
+                                <div className='flex items-center gap-3 text-primary'>
+                                    <Image src={item.imagePath} alt={item.label} width={24} preview={false} />
+                                    <p>{item.label}</p>
+                                    <div>{dot()}</div>
+                                    <p>{item.audience}%</p>
+                                </div>
+                                <button onClick={() => setSelectedItems(selectedItems.filter((itms) => itms !== item))}>
+                                    {deleteIcon()}
+                                </button>
                             </div>
-                            <div>{deleteIcon()}</div>
+                            <Slider defaultValue={item.audience} onChange={(value) => {
+                                item.audience = value;
+                                setRerender(!rerender);
+                            }} />
                         </div>
-                        <Slider defaultValue={item.audience} onChange={(value) => {
-                            item.audience = value;
-                            console.log(selectedItems);
-                        }} />
-                    </div>
-                )})}
+                    )
+                })}
             </div>
         </div>
     )
