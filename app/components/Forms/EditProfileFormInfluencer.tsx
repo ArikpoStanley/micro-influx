@@ -5,7 +5,7 @@ import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
 import { SkillsSearchBar } from '../SearchBar';
 import { closeMenu, downArrow, dropDownIcon, xIcon } from '@/helpers/svgs';
-import { Button, Checkbox, Dropdown, Input, Menu, MenuProps, Space } from 'antd';
+import { Button, Checkbox, Dropdown, Image, Input, Menu, MenuProps, Space } from 'antd';
 import CustomCheckbox from './Checkbox';
 import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import CheckboxList from './CheckboxList';
@@ -26,11 +26,6 @@ export default function EditProfileFormInfluencer() {
         { label: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
         { label: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
         { label: 'Spain', audience: 25, imagePath: "/images/flags/spain.png" },
-    ]);
-
-    const [selectedDemographics, setSelectedDemographics] = useState([
-        // { country: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
-        // { country: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
     ]);
 
     return (
@@ -90,7 +85,7 @@ export default function EditProfileFormInfluencer() {
                                 setSelectedPlatforms([...selectedPlatforms, platform]);
                             }
                         }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
-                            <img src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' />
+                            <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false}/>
                             <p className='font-medium text-primary text-[13px]'>{platform}</p>
                         </button>
                     ))}
@@ -100,7 +95,7 @@ export default function EditProfileFormInfluencer() {
                     return (
                         <div key={index} className='mt-6'>
                             <div className='flex items-center gap-2'>
-                                <img src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' />
+                                <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false}/>
                                 <p className='font-semibold text-primary text-[20px]'>{platform}</p>
                             </div>
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
@@ -110,21 +105,7 @@ export default function EditProfileFormInfluencer() {
                                 <FormInput {...{ label: "", value: "mikerock@email.com", name: "email", placeholder: `No. of Followers` }} />
 
                             </div>
-                            {/* <Dropdown overlay={menu} className='w-full'> */}
-                            <CheckboxList options={demographics} label='Select Audience&apos;s Demographics' selectedItems={selectedDemographics} setSelecteditems={setSelectedDemographics} />
-                            <div>{selectedDemographics.map((demographic, index) =>
-                            (
-                                <div key={index}>
-                                    <h1>{demographic.label}</h1>
-                                    <p>Progress one thousand percent</p>
-                                </div>
-                            ))}
-                            </div>
-                            {/* </Dropdown> */}
-                            {/* <button className='flex items-center justify-between border rounded-lg w-full p-4 text-sm font-medium text-grayish mt-4'>
-                                <p>Select Audience&apos;s Demographics</p>
-                                <div>{downArrow()}</div>
-                            </button> */}
+                            <CheckboxList options={demographics} label='Select Audience&apos;s Demographics' itemTitle='Countries' />
                         </div>
                     );
                 })}</div>
