@@ -22,11 +22,11 @@ const socialPlatforms = ['Instagram', "Facebook", "TikTok", "Youtube", "LinkedIn
 export default function EditProfileFormInfluencer() {
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState(['Facebook', 'Instagram']);
-    const [demographics, setDemographics] = useState([
+    const demographics = [
         { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
         { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
         { label: 'Spain', audience: 1, imagePath: "/images/flags/spain.png" },
-    ]);
+    ];
 
     return (
         <div>
