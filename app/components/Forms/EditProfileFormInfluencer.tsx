@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import FormInput from './FormInput';
 import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
@@ -23,14 +23,14 @@ export default function EditProfileFormInfluencer() {
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState(['Facebook', 'Instagram']);
     const [demographics, setDemographics] = useState([
-        { country: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
-        { country: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
-        { country: 'Spain', audience: 25, imagePath: "/images/flags/spain.png" },
+        { label: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
+        { label: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
+        { label: 'Spain', audience: 25, imagePath: "/images/flags/spain.png" },
     ]);
 
-     const [selectedDemographics, setSelectedDemographics] = useState([
-        { country: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
-        { country: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
+    const [selectedDemographics, setSelectedDemographics] = useState([
+        // { country: 'Nigeria', audience: 75, imagePath: '/images/flags/nigeria.png' },
+        // { country: 'United Kingdom', audience: 25, imagePath: '/images/flags/uk.png' },
     ]);
 
     return (
@@ -111,7 +111,15 @@ export default function EditProfileFormInfluencer() {
 
                             </div>
                             {/* <Dropdown overlay={menu} className='w-full'> */}
-                            <CheckboxList />
+                            <CheckboxList options={demographics} label='Select Audience&apos;s Demographics' selectedItems={selectedDemographics} setSelecteditems={setSelectedDemographics} />
+                            <div>{selectedDemographics.map((demographic, index) =>
+                            (
+                                <div key={index}>
+                                    <h1>{demographic.label}</h1>
+                                    <p>Progress one thousand percent</p>
+                                </div>
+                            ))}
+                            </div>
                             {/* </Dropdown> */}
                             {/* <button className='flex items-center justify-between border rounded-lg w-full p-4 text-sm font-medium text-grayish mt-4'>
                                 <p>Select Audience&apos;s Demographics</p>
@@ -131,15 +139,3 @@ export default function EditProfileFormInfluencer() {
         </div>
     )
 }
-
-
-const menu = (
-    <Menu>
-        <Menu.Item>
-            <Checkbox>User1</Checkbox>
-        </Menu.Item>
-        <Menu.Item>
-            <Checkbox>User2</Checkbox>
-        </Menu.Item>
-    </Menu>
-);
