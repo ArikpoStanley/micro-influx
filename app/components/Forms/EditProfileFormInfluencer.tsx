@@ -4,14 +4,23 @@ import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
 import { SkillsSearchBar } from '../SearchBar';
-import { closeMenu, downArrow, dropDownIcon, xIcon } from '@/helpers/svgs';
+import { closeMenu, downArrow, dropDownIcon, plusIcon, xIcon } from '@/helpers/svgs';
 import { Button, Checkbox, Dropdown, Image, Input, Menu, MenuProps, Space } from 'antd';
 import CustomCheckbox from './Checkbox';
 import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import CheckboxList from './CheckboxList';
 
-const socialPlatforms = ['Instagram', "Facebook", "TikTok", "Youtube", "LinkedIn", "X", "Snapchat", "Discord", "Twitch"]
-
+const socialPlatforms = [
+  { name: 'Instagram', rates: [] },
+  { name: 'Facebook', rates: [] },
+  { name: 'TikTok', rates: [] },
+  { name: 'Youtube', rates: [] },
+  { name: 'LinkedIn', rates: [] },
+  { name: 'X', rates: [] },
+  { name: 'Snapchat', rates: [] },
+  { name: 'Discord', rates: [] },
+  { name: 'Twitch', rates: [] }
+];
 
 // const menuProps = {
 //   items,
@@ -21,7 +30,7 @@ const socialPlatforms = ['Instagram', "Facebook", "TikTok", "Youtube", "LinkedIn
 
 export default function EditProfileFormInfluencer() {
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
-    const [selectedPlatforms, setSelectedPlatforms] = useState(['Facebook', 'Instagram']);
+    const [selectedPlatforms, setSelectedPlatforms] = useState([{name: 'Facebook', rates: []}, {name: 'Instagram', rates: []}]);
     const demographics = [
         { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
         { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
@@ -87,8 +96,8 @@ export default function EditProfileFormInfluencer() {
                                 setSelectedPlatforms([...selectedPlatforms, platform]);
                             }
                         }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
-                            <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false} />
-                            <p className='font-medium text-primary text-[13px]'>{platform}</p>
+                            <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                            <p className='font-medium text-primary text-[13px]'>{platform.name}</p>
                         </button>
                     ))}
                 </div>
@@ -97,8 +106,8 @@ export default function EditProfileFormInfluencer() {
                     return (
                         <div key={index} className='mt-6 border-b pb-3'>
                             <div className='flex items-center gap-2'>
-                                <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false} />
-                                <p className='font-semibold text-primary text-[20px]'>{platform}</p>
+                                <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                                <p className='font-semibold text-primary text-[20px]'>{platform.name}</p>
                             </div>
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
                                 <div className='col-span-2'>
@@ -112,7 +121,10 @@ export default function EditProfileFormInfluencer() {
                     );
                 })}</div>
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Previous Collaborations</h6>
+                <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
+                    <h6 className='text-2xl font-medium'>Previous Collaborations</h6>
+                    <p>{previousCollaborations.length} link(s) added</p>
+                </div>
                 <FormInput {...{
                     label: "", value: currentCollaboration.title, name: "title", placeholder: "Collaboration Title", onChange(e) {
                         setCurrentCollaboration({ ...currentCollaboration, title: e.target.value });
@@ -136,6 +148,43 @@ export default function EditProfileFormInfluencer() {
                     setCurrentCollaboration({ title: '', link: '' });
                 }} className='bg-primary text-white py-2 rounded-lg mt-2'>Save Collaboration</button>
             </div>
+
+            <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
+                    <h6 className='text-2xl font-medium'>Rate Card</h6>
+                    <p>{selectedPlatforms.length} account(s) selected</p>
+            </div>
+            <div className='flex gap-2 flex-wrap'>
+                    {socialPlatforms.map((platform, index) => (
+                        <button onClick={() => {
+                            if (selectedPlatforms.includes(platform)) {
+                                setSelectedPlatforms(selectedPlatforms.filter(item => item !== platform));
+                            } else {
+                                setSelectedPlatforms([...selectedPlatforms, platform]);
+                            }
+                        }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
+                            <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                            <p className='font-medium text-primary text-[13px]'>{platform.name}</p>
+                        </button>
+                    ))}
+                </div>
+
+                <div>{selectedPlatforms.map((platform, index) => {
+                    return (
+                        <div key={index} className='mt-6 border-b pb-3'>
+                            <div className='flex items-center justify-between'>
+                                <div className='flex items-center gap-2'>
+                                    <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                                    <p className='font-semibold text-primary text-[20px]'>{platform.name}</p>
+                                </div>
+                                <div className='text-white bg-primary p-1 rounded'>{plusIcon()}</div>
+                            </div>
+                            <div className=''>
+                                <FormInput {...{ label: "", value: "mikerock@email.com", name: "link", placeholder: `Enter your ${platform} Profile URL here` }} />
+                                <FormInput {...{ label: "", value: "mikerock@email.com", name: "email", placeholder: `No. of Followers` }} />
+                            </div>
+                        </div>
+                    );
+                })}</div>
 
             <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
                 <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log("Gigiddy") }} />
