@@ -30,7 +30,7 @@ const socialPlatforms = [
 
 export default function EditProfileFormInfluencer() {
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
-    const [selectedPlatforms, setSelectedPlatforms] = useState([{name: 'Facebook', rates: []}, {name: 'Instagram', rates: []}]);
+    const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
     const demographics = [
         { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
         { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
@@ -111,7 +111,7 @@ export default function EditProfileFormInfluencer() {
                             </div>
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
                                 <div className='col-span-2'>
-                                    <FormInput {...{ label: "", value: "mikerock@email.com", name: "link", placeholder: `Enter your ${platform} Profile URL here` }} />
+                                    <FormInput {...{ label: "", value: "mikerock@email.com", name: "link", placeholder: `Enter your ${platform.name} Profile URL here` }} />
                                 </div>
                                 <FormInput {...{ label: "", value: "mikerock@email.com", name: "email", placeholder: `No. of Followers` }} />
 
@@ -179,8 +179,13 @@ export default function EditProfileFormInfluencer() {
                                 <div className='text-white bg-primary p-1 rounded'>{plusIcon()}</div>
                             </div>
                             <div className=''>
-                                <FormInput {...{ label: "", value: "mikerock@email.com", name: "link", placeholder: `Enter your ${platform} Profile URL here` }} />
-                                <FormInput {...{ label: "", value: "mikerock@email.com", name: "email", placeholder: `No. of Followers` }} />
+                                {platform.rates.map((rate: any, index: number) => {
+                                    return (
+                                        <FormInput key={index} {...{ label: "", value: rate ?? '', name: "rate", placeholder: `Task Description {$750}` }} />
+                                    )
+                                })}
+                                
+                                <FormInput {...{ label: "", value: "", name: "rate", placeholder: `Task Description {$750}` }} />
                             </div>
                         </div>
                     );
