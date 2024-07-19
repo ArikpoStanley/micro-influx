@@ -2,9 +2,14 @@ import React from 'react'
 interface ButttonProps {
   label: string;
   type?: string,
+  onClick?: () => void;
 }
 
-export const Button = ({label, type='fill'}:ButttonProps) => {
+export const Button = ({label, onClick, type='fill'}:ButttonProps) => {
+
+
+
+  
   
   const typeCss = {
     fill: 'bg-primary text-white',
@@ -17,7 +22,7 @@ export const Button = ({label, type='fill'}:ButttonProps) => {
   ${typeCss[type as keyof typeof typeCss] ?? ''}
   `
   return (
-    <button type="button" className={`${buttonCss}`}>
+    <button type="button" className={`${buttonCss}`} onClick={onClick}>
      {label}
     </button>
   )

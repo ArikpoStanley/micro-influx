@@ -1,10 +1,11 @@
 // src/components/Modal.tsx
+'use client'
 import React, { ReactNode, useEffect } from 'react';
 import ReactDOM from 'react-dom';
 
 interface ModalProps {
-    isOpen: boolean;
-    onClose: () => void;
+    isOpen?: boolean;
+    onClose?: () => void;
     children: ReactNode;
 }
 
