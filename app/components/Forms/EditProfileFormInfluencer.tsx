@@ -27,6 +27,8 @@ export default function EditProfileFormInfluencer() {
         { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
         { label: 'Spain', audience: 1, imagePath: "/images/flags/spain.png" },
     ];
+    const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
+    const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
 
     return (
         <div>
@@ -51,7 +53,7 @@ export default function EditProfileFormInfluencer() {
                     <p className='text-[13px] px-3 py-4 border rounded-lg'>Venenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. Venenati</p>
                 </div>
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Account Details</h6>
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
                 <FormInput {...{ label: "Account Name", value: "mikerock@email.com", name: "email" }} />
                 <FormInput {...{ label: "Account Number", value: "+234 5852145", name: "tel" }} />
                 <FormSelect {...{
@@ -62,7 +64,7 @@ export default function EditProfileFormInfluencer() {
                     ]
                 }} />
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Skills</h6>
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Skills</h6>
                 <SkillsSearchBar placeholder='Enter preferred skill' />
                 <p className='text-[13px] font-medium'>Selected Skills</p>
                 <div className='flex gap-2 flex-wrap'>
@@ -74,7 +76,7 @@ export default function EditProfileFormInfluencer() {
                     ))}
                 </div>
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-10 mb-2'>Active Accounts</h6>
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Active Accounts</h6>
                 <p className='text-[13px] font-medium'>Select your Active Accounts</p>
                 <div className='flex gap-2 flex-wrap'>
                     {socialPlatforms.map((platform, index) => (
@@ -85,7 +87,7 @@ export default function EditProfileFormInfluencer() {
                                 setSelectedPlatforms([...selectedPlatforms, platform]);
                             }
                         }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
-                            <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false}/>
+                            <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false} />
                             <p className='font-medium text-primary text-[13px]'>{platform}</p>
                         </button>
                     ))}
@@ -95,7 +97,7 @@ export default function EditProfileFormInfluencer() {
                     return (
                         <div key={index} className='mt-6 border-b pb-3'>
                             <div className='flex items-center gap-2'>
-                                <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false}/>
+                                <Image src={`/images/socials/${platform}.png`} alt={platform + ' logo'} className='p-1' preview={false} />
                                 <p className='font-semibold text-primary text-[20px]'>{platform}</p>
                             </div>
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
@@ -109,9 +111,33 @@ export default function EditProfileFormInfluencer() {
                         </div>
                     );
                 })}</div>
+
+                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Previous Collaborations</h6>
+                <FormInput {...{
+                    label: "", value: currentCollaboration.title, name: "title", placeholder: "Collaboration Title", onChange(e) {
+                        setCurrentCollaboration({ ...currentCollaboration, title: e.target.value });
+                    },
+                }} />
+                <FormInput {...{
+                    label: "", value: currentCollaboration.link, name: "link", placeholder: "Collaboration Link", onChange(e) {
+                        setCurrentCollaboration({ ...currentCollaboration, link: e.target.value });
+                    },
+                }} />
+                <div className='flex gap-2 flex-wrap'>
+                    {previousCollaborations.map((collaboration, index) => (
+                        <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border border-primary'>
+                            <p className='font-medium text-primary text-[13px]'>{collaboration.title}</p>
+                            <button onClick={() => setPreviousCollaborations(previousCollaborations.filter(item => item !== collaboration))} className='p-1 text-[#053559]'>{xIcon()}</button>
+                        </div>
+                    ))}
+                </div>
+                <button onClick={() => {
+                    setPreviousCollaborations([...previousCollaborations, currentCollaboration]);
+                    setCurrentCollaboration({ title: '', link: '' });
+                }} className='bg-primary text-white py-2 rounded-lg mt-2'>Save Collaboration</button>
             </div>
 
-            <div className='mt-6 minDesktop:mt-10 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
+            <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
                 <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log("Gigiddy") }} />
                 <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => console.log("Gigiddy") }} />
             </div>
