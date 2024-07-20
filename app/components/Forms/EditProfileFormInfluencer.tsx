@@ -37,6 +37,7 @@ export default function EditProfileFormInfluencer() {
         country: '',
         bio: '',
     })
+    console.log(personalInformation);
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
     const demographics = [
@@ -79,12 +80,16 @@ export default function EditProfileFormInfluencer() {
                             onChange: (e => setPersonalInformation({ ...personalInformation, influencerCategory: e.target.value, }))
                         }}
                     />
-                    <FormSelect {...{
-                        label: "Country", options: [
-                            { value: 'ng', label: (<CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />) },
-                            { value: 'uk', label: (<CustomSelectLabel {...{ label: "United Kingdom", imagePath: "/images/flags/uk.png" }} />) },
-                            { value: 'esp', label: (<CustomSelectLabel {...{ label: "Spain", imagePath: "/images/flags/spain.png" }} />) },
-                        ]
+                    <FormSelect {
+                        ...{
+                            label: "Country",
+                            options: [
+                                { value: 'ng', label: (<CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />) },
+                                { value: 'uk', label: (<CustomSelectLabel {...{ label: "United Kingdom", imagePath: "/images/flags/uk.png" }} />) },
+                                { value: 'esp', label: (<CustomSelectLabel {...{ label: "Spain", imagePath: "/images/flags/spain.png" }} />) },
+                            ],
+                            placeholder: 'Select Country',
+                            onChange: (value => setPersonalInformation({ ...personalInformation, country: value, }))
                     }} />
                 </div>
                 <FormTextArea {
@@ -93,6 +98,7 @@ export default function EditProfileFormInfluencer() {
                         name: 'bio',
                         value: personalInformation.bio,
                         rows: 4,
+                        placeholder: 'Tell us about yourself',
                         onChange: (e => setPersonalInformation({ ...personalInformation, bio: e.target.value, }))
                     }}
                 />
