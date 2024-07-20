@@ -9,6 +9,7 @@ import { Button, Checkbox, Dropdown, Image, Input, Menu, MenuProps, Space } from
 import CustomCheckbox from './Checkbox';
 import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import CheckboxList from './CheckboxList';
+import FormTextArea from './FormTextArea';
 
 const socialPlatforms = [
     { name: 'Instagram', rates: [] },
@@ -29,6 +30,13 @@ const socialPlatforms = [
 
 
 export default function EditProfileFormInfluencer() {
+    const [ personalInformation, setPersonalInformation ] = useState({
+        firstName: '',
+        lastName: '',
+        influencerCategory: '',
+        country: '',
+        bio: '',
+    })
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
     const demographics = [
@@ -45,11 +53,32 @@ export default function EditProfileFormInfluencer() {
             <div className='flex flex-col gap-2'>
                 <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
-                    <FormInput {...{ label: "First Name", value: "Michael", name: "firstName" }} />
-                    <FormInput {...{ label: "Last Name", value: "Adebayo", name: "lastName" }} />
+                    <FormInput {
+                        ...{ 
+                            label: "First Name",
+                            value: personalInformation.firstName,
+                            name: "firstName",
+                            onChange: (e => setPersonalInformation({ ...personalInformation, firstName: e.target.value, }))
+                        }}
+                    />
+                    <FormInput {
+                        ...{ 
+                            label: "Last Name",
+                            value: personalInformation.lastName,
+                            name: "lastName",
+                            onChange: (e => setPersonalInformation({ ...personalInformation, lastName: e.target.value, }))
+                        }}
+                    />
                 </div>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
-                    <FormInput {...{ label: "First Name", value: "Michael", name: "firstName" }} />
+                    <FormInput {
+                        ...{ 
+                            label: "influencerCategory",
+                            value: personalInformation.influencerCategory,
+                            name: "influencerCategory",
+                            onChange: (e => setPersonalInformation({ ...personalInformation, influencerCategory: e.target.value, }))
+                        }}
+                    />
                     <FormSelect {...{
                         label: "Country", options: [
                             { value: 'ng', label: (<CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />) },
@@ -58,10 +87,19 @@ export default function EditProfileFormInfluencer() {
                         ]
                     }} />
                 </div>
-                <div>
+                <FormTextArea {
+                    ...{
+                        label: "My Bio",
+                        name: 'bio',
+                        value: personalInformation.bio,
+                        rows: 4,
+                        onChange: (e => setPersonalInformation({ ...personalInformation, bio: e.target.value, }))
+                    }}
+                />
+                {/* <div>
                     <p className='font-medium text-primary mb-2'>Bio</p>
                     <p className='text-[13px] px-3 py-4 border rounded-lg'>Venenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. Venenati</p>
-                </div>
+                </div> */}
 
                 <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
                 <FormInput {...{ label: "Account Name", value: "mikerock@email.com", name: "email" }} />
