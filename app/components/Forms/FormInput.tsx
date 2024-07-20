@@ -5,7 +5,7 @@ interface InputProps {
     name: string;
     value: string | number;
     placeholder?: string;
-    label: string;
+    label?: string;
     onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
 

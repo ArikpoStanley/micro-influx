@@ -12,15 +12,15 @@ import CheckboxList from './CheckboxList';
 import FormTextArea from './FormTextArea';
 
 const socialPlatforms = [
-    { name: 'Instagram', rates: [] },
-    { name: 'Facebook', rates: [] },
-    { name: 'TikTok', rates: [] },
-    { name: 'Youtube', rates: [] },
-    { name: 'LinkedIn', rates: [] },
-    { name: 'X', rates: [] },
-    { name: 'Snapchat', rates: [] },
-    { name: 'Discord', rates: [] },
-    { name: 'Twitch', rates: [] }
+    { name: 'Instagram', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'Facebook', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'TikTok', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'Youtube', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'LinkedIn', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'X', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'Snapchat', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'Discord', rates: [], profile: '', noOfFollowers: 0 },
+    { name: 'Twitch', rates: [], profile: '', noOfFollowers: 0 }
 ];
 
 // const menuProps = {
@@ -42,7 +42,6 @@ export default function EditProfileFormInfluencer() {
         accountNumber: '',
         bankName: '',
     });
-    console.log(accountDetails);
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
     const demographics = [
@@ -53,7 +52,8 @@ export default function EditProfileFormInfluencer() {
     const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
     const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
     const [newRate, setNewRate] = useState<any>({name: '', rate: ''});
-
+    
+    console.log(selectedPlatforms);
     return (
         <div>
             <div className='flex flex-col gap-2'>
@@ -177,9 +177,29 @@ export default function EditProfileFormInfluencer() {
                             </div>
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
                                 <div className='col-span-2'>
-                                    <FormInput {...{ label: "", value: "mikerock@email.com", name: "link", placeholder: `Enter your ${platform.name} Profile URL here` }} />
+                                    <FormInput {
+                                        ...{ 
+                                            value: platform.profile,
+                                            name: "link",
+                                            placeholder: `Enter your ${platform.name} Profile URL here` ,
+                                            onChange: (e => {
+                                                platform.profile = e.target.value;
+                                                setSelectedPlatforms([...selectedPlatforms]);
+                                            })
+                                        }}
+                                    />
                                 </div>
-                                <FormInput {...{ label: "", value: "mikerock@email.com", name: "email", placeholder: `No. of Followers` }} />
+                                <FormInput {
+                                    ...{ 
+                                        value: platform.noOfFollowers,
+                                        name: "noOfFollowers",
+                                        placeholder: `No. of Followers` ,
+                                        onChange: (e => {
+                                            platform.noOfFollowers = e.target.value;
+                                            setSelectedPlatforms([...selectedPlatforms]);
+                                        })
+                                    }}
+                                />
 
                             </div>
                             <CheckboxList options={demographics} label='Select Audience&apos;s Demographics' itemTitle='Countries' />
