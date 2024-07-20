@@ -36,8 +36,13 @@ export default function EditProfileFormInfluencer() {
         influencerCategory: '',
         country: '',
         bio: '',
-    })
-    console.log(personalInformation);
+    });
+    const [ accountDetails, setAccountDetails ] = useState({
+        accountName: '',
+        accountNumber: '',
+        bankName: '',
+    });
+    console.log(accountDetails);
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
     const demographics = [
@@ -108,15 +113,31 @@ export default function EditProfileFormInfluencer() {
                 </div> */}
 
                 <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
-                <FormInput {...{ label: "Account Name", value: "mikerock@email.com", name: "email" }} />
-                <FormInput {...{ label: "Account Number", value: "+234 5852145", name: "tel" }} />
-                <FormSelect {...{
-                    label: "Bank Name", options: [
-                        { value: 'gtb bank', label: (<CustomSelectLabel {...{ label: "Guaranty Trust Bank", imagePath: "/images/banks/gtb.png" }} />) },
-                        { value: 'zenith bank', label: (<CustomSelectLabel {...{ label: "Zenith Bank", imagePath: "/images/banks/zenith.png" }} />) },
-                        { value: 'uba', label: (<CustomSelectLabel {...{ label: "UBA", imagePath: "/images/banks/uba.png" }} />) },
-                    ]
-                }} />
+                <FormInput {
+                    ...{ 
+                            label: "Account Name",
+                            value: accountDetails.accountName,
+                            name: "accountName",
+                            onChange: (e => setAccountDetails({ ...accountDetails, accountName: e.target.value, }))
+                    }} />
+                <FormInput {
+                    ...{ 
+                            label: "Account Number",
+                            value: accountDetails.accountNumber,
+                            name: "accountNumber",
+                            onChange: (e => setAccountDetails({ ...accountDetails, accountNumber: e.target.value, }))
+                    }} />
+                <FormSelect {
+                        ...{
+                            label: "Bank Name",
+                            options: [
+                                { value: 'gtb bank', label: (<CustomSelectLabel {...{ label: "Guaranty Trust Bank", imagePath: "/images/banks/gtb.png" }} />) },
+                                { value: 'zenith bank', label: (<CustomSelectLabel {...{ label: "Zenith Bank", imagePath: "/images/banks/zenith.png" }} />) },
+                                { value: 'uba', label: (<CustomSelectLabel {...{ label: "UBA", imagePath: "/images/banks/uba.png" }} />) },
+                            ],
+                            placeholder: 'Select Bank',
+                            onChange: (value => setAccountDetails({ ...accountDetails, bankName: value, }))
+                    }} />
 
                 <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Skills</h6>
                 <SkillsSearchBar placeholder='Enter preferred skill' />
