@@ -11,15 +11,15 @@ import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import CheckboxList from './CheckboxList';
 
 const socialPlatforms = [
-  { name: 'Instagram', rates: [] },
-  { name: 'Facebook', rates: [] },
-  { name: 'TikTok', rates: [] },
-  { name: 'Youtube', rates: [] },
-  { name: 'LinkedIn', rates: [] },
-  { name: 'X', rates: [] },
-  { name: 'Snapchat', rates: [] },
-  { name: 'Discord', rates: [] },
-  { name: 'Twitch', rates: [] }
+    { name: 'Instagram', rates: [] },
+    { name: 'Facebook', rates: [] },
+    { name: 'TikTok', rates: [] },
+    { name: 'Youtube', rates: [] },
+    { name: 'LinkedIn', rates: [] },
+    { name: 'X', rates: [] },
+    { name: 'Snapchat', rates: [] },
+    { name: 'Discord', rates: [] },
+    { name: 'Twitch', rates: [] }
 ];
 
 // const menuProps = {
@@ -38,6 +38,7 @@ export default function EditProfileFormInfluencer() {
     ];
     const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
     const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
+    const [newRate, setNewRate] = useState<any>({name: '', rate: ''});
 
     return (
         <div>
@@ -150,46 +151,59 @@ export default function EditProfileFormInfluencer() {
             </div>
 
             <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
-                    <h6 className='text-2xl font-medium'>Rate Card</h6>
-                    <p>{selectedPlatforms.length} account(s) selected</p>
+                <h6 className='text-2xl font-medium'>Rate Card</h6>
+                <p>{selectedPlatforms.length} account(s) selected</p>
             </div>
             <div className='flex gap-2 flex-wrap'>
-                    {socialPlatforms.map((platform, index) => (
-                        <button onClick={() => {
-                            if (selectedPlatforms.includes(platform)) {
-                                setSelectedPlatforms(selectedPlatforms.filter(item => item !== platform));
-                            } else {
-                                setSelectedPlatforms([...selectedPlatforms, platform]);
-                            }
-                        }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
-                            <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
-                            <p className='font-medium text-primary text-[13px]'>{platform.name}</p>
-                        </button>
-                    ))}
-                </div>
+                {socialPlatforms.map((platform, index) => (
+                    <button onClick={() => {
+                        if (selectedPlatforms.includes(platform)) {
+                            setSelectedPlatforms(selectedPlatforms.filter(item => item !== platform));
+                        } else {
+                            setSelectedPlatforms([...selectedPlatforms, platform]);
+                        }
+                    }} key={index} className={`flex items-center gap-2 rounded-lg px-2 py-1 border ${selectedPlatforms.includes(platform) ? 'bg-[#DBF0FF] border-primary' : ''}`}>
+                        <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                        <p className='font-medium text-primary text-[13px]'>{platform.name}</p>
+                    </button>
+                ))}
+            </div>
 
-                <div>{selectedPlatforms.map((platform, index) => {
-                    return (
-                        <div key={index} className='mt-6 border-b pb-3'>
-                            <div className='flex items-center justify-between'>
-                                <div className='flex items-center gap-2'>
-                                    <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
-                                    <p className='font-semibold text-primary text-[20px]'>{platform.name}</p>
-                                </div>
-                                <div className='text-white bg-primary p-1 rounded'>{plusIcon()}</div>
+            <div>{selectedPlatforms.map((platform: any, index: number) => {
+                return (
+                    <div key={index} className='mt-6 border-b pb-3'>
+                        <div className='flex items-center justify-between'>
+                            <div className='flex items-center gap-2'>
+                                <Image src={`/images/socials/${platform.name}.png`} alt={platform.name + ' logo'} className='p-1' preview={false} />
+                                <p className='font-semibold text-primary text-[20px]'>{platform.name}</p>
                             </div>
-                            <div className=''>
-                                {platform.rates.map((rate: any, index: number) => {
-                                    return (
-                                        <FormInput key={index} {...{ label: "", value: rate ?? '', name: "rate", placeholder: `Task Description {$750}` }} />
-                                    )
-                                })}
-                                
-                                <FormInput {...{ label: "", value: "", name: "rate", placeholder: `Task Description {$750}` }} />
-                            </div>
+                            <button
+                                onClick={() => {
+                                    if (newRate.rate.length > 0) {
+                                        platform.rates.push(newRate.rate);
+                                        setNewRate({name: platform.name, rate: ''});
+                                    }
+                                }}
+                                className='text-white bg-primary p-1 rounded'>{plusIcon()}</button>
                         </div>
-                    );
-                })}</div>
+                        <div className=''>
+                            {platform.rates.map((rate: any, index: number) => {
+                                return (
+                                    <div className='border border-primary rounded-lg p-3 text-primary mt-3' key={index}>{rate}</div>
+                                )
+                            })}
+
+                            <FormInput {
+                                ...{ label: "",
+                                value: newRate.name === platform.name ? newRate.rate : '',
+                                name: "rate",
+                                placeholder: `Task Description {$750}`,
+                                onChange: (e => setNewRate({name: platform.name, rate: e.target.value})) }
+                            } />
+                        </div>
+                    </div>
+                );
+            })}</div>
 
             <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
                 <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log("Gigiddy") }} />
