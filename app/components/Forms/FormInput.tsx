@@ -6,7 +6,7 @@ interface InputProps {
     value: string | number;
     placeholder?: string;
     label?: string;
-    onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
+    onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
 
 export default function FormInput(props: InputProps) {

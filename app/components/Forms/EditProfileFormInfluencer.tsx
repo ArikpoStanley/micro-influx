@@ -48,8 +48,7 @@ export default function EditProfileFormInfluencer() {
     const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
     const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
     const [newRate, setNewRate] = useState<any>({name: '', rate: ''});
-    
-    console.log(selectedDemographics);
+
     return (
         <div>
             <div className='flex flex-col gap-2'>
