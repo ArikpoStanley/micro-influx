@@ -1,7 +1,26 @@
 import CircularProgressBar from '@/components/ProgressBars/CircularProgressBar'
 import React from 'react'
 
-export default function EditProfileSideInfo() {
+type Props = {
+  userType: 'brand' | 'influencer';
+};
+
+const sideOptions = {
+  brand: [
+    'Personal Information',
+    'Contact Information',
+  ],
+  influencer: [
+    'Personal Information',
+    'Account Details',
+    'Skills',
+    'Active Accounts',
+    'Previous Collaboration',
+    'Rate Card',
+  ],
+}
+
+export default function EditProfileSideInfo(props: Props) {
   return (
     <div className="hidden midDesktop:block col-span-2 my-1 midDesktop:mt-4">
           <div className="flex items-center gap-4 bg-[#E7F5FF] px-4 rounded-2xl p-6 mb-6">
@@ -11,12 +30,11 @@ export default function EditProfileSideInfo() {
               <p className='text-[13px] font-medium'>New Message: Message Content...New Message: Message</p>
             </div>
           </div>
-          <div className='font-medium text-[#0D1821] py-6 px-4 border-b'>
-            <p>Personal Information</p>
+          {sideOptions[props.userType].map((option, index) => (
+            <div key={index} className='font-medium text-[#0D1821] py-6 px-4 border-b'>
+              <p>{option}</p>
           </div>
-          <div className='font-medium text-[#0D1821] py-6 px-4 border-b'>
-            <p>Contact Information</p>
-          </div>
+          ))}
         </div>
   )
 }
