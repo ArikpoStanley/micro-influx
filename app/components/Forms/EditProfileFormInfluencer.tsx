@@ -53,7 +53,7 @@ export default function EditProfileFormInfluencer() {
     return (
         <div>
             <div className='flex flex-col gap-2'>
-                <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
+                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mb-2'>Personal Information</h6>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
                     <FormInput {
                         ...{ 
@@ -108,7 +108,7 @@ export default function EditProfileFormInfluencer() {
                     <p className='text-[13px] px-3 py-4 border rounded-lg'>Venenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. Venenati</p>
                 </div> */}
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
+                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
                 <FormInput {
                     ...{ 
                             label: "Account Name",
@@ -135,7 +135,7 @@ export default function EditProfileFormInfluencer() {
                             onChange: (value => setAccountDetails({ ...accountDetails, bankName: value, }))
                     }} />
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Skills</h6>
+                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Skills</h6>
                 <SkillsSearchBar placeholder='Enter preferred skill' />
                 <p className='text-[13px] font-medium'>Selected Skills</p>
                 <div className='flex gap-2 flex-wrap'>
@@ -147,7 +147,7 @@ export default function EditProfileFormInfluencer() {
                     ))}
                 </div>
 
-                <h6 className='text-primary text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Active Accounts</h6>
+                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Active Accounts</h6>
                 <p className='text-[13px] font-medium'>Select your Active Accounts</p>
                 <div className='flex gap-2 flex-wrap'>
                     {socialPlatforms.map((platform, index) => (
@@ -210,19 +210,24 @@ export default function EditProfileFormInfluencer() {
                 })}</div>
 
                 <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
-                    <h6 className='text-2xl font-medium'>Previous Collaborations</h6>
+                    <h6 className='text-base text-fold:xl minDesktop:text-2xl font-medium'>Previous Collaborations</h6>
                     <p>{previousCollaborations.length} link(s) added</p>
                 </div>
-                <FormInput {...{
-                    label: "", value: currentCollaboration.title, name: "title", placeholder: "Collaboration Title", onChange(e) {
-                        setCurrentCollaboration({ ...currentCollaboration, title: e.target.value });
-                    },
+                <FormInput {
+                    ...{
+                        value: currentCollaboration.title,
+                        name: "title",
+                        placeholder: "Collaboration Title",
+                        onChange: (e => setCurrentCollaboration({ ...currentCollaboration, title: e.target.value })),
                 }} />
-                <FormInput {...{
-                    label: "", value: currentCollaboration.link, name: "link", placeholder: "Collaboration Link", onChange(e) {
-                        setCurrentCollaboration({ ...currentCollaboration, link: e.target.value });
-                    },
-                }} />
+                <FormInput {
+                    ...{
+                        value: currentCollaboration.link,
+                        name: "link",
+                        placeholder: "Collaboration Link",
+                        onChange: (e => setCurrentCollaboration({ ...currentCollaboration, link: e.target.value })),
+                    }}
+                />
                 <div className='flex gap-2 flex-wrap'>
                     {previousCollaborations.map((collaboration, index) => (
                         <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border border-primary'>
@@ -238,7 +243,7 @@ export default function EditProfileFormInfluencer() {
             </div>
 
             <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
-                <h6 className='text-2xl font-medium'>Rate Card</h6>
+                <h6 className='text-base text-fold:xl minDesktop:text-2xl font-medium'>Rate Card</h6>
                 <p>{selectedPlatforms.length} account(s) selected</p>
             </div>
             <div className='flex gap-2 flex-wrap'>
@@ -281,11 +286,12 @@ export default function EditProfileFormInfluencer() {
                             })}
 
                             <FormInput {
-                                ...{ label: "",
-                                value: newRate.name === platform.name ? newRate.rate : '',
-                                name: "rate",
-                                placeholder: `Task Description {$750}`,
-                                onChange: (e => setNewRate({name: platform.name, rate: e.target.value})) }
+                                ...{
+                                    value: newRate.name === platform.name ? newRate.rate : '',
+                                    name: "rate",
+                                    placeholder: `Task Description {$750}`,
+                                    onChange: (e => setNewRate({name: platform.name, rate: e.target.value}))
+                                }
                             } />
                         </div>
                     </div>
@@ -293,7 +299,14 @@ export default function EditProfileFormInfluencer() {
             })}</div>
 
             <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
-                <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log("Gigiddy") }} />
+                <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log({
+                        ...personalInformation,
+                        ...accountDetails,
+                        skills: selectedSkills,
+                        socialAccounts: selectedPlatforms,
+                        audienceDemographics: selectedDemographics,
+                        previousCollaborations,
+                }) }} />
                 <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => console.log("Gigiddy") }} />
             </div>
 
