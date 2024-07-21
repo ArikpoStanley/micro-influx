@@ -9,12 +9,12 @@ type Props = {
     // imagePath?: string;
     // showMenu: boolean;
     options: Record<string, any>[];
-    // selectedItems: Record<string, any>[];
-    // setSelecteditems: any;
+    selectedItems: Record<string, any>[];
+    setSelectedItems: React.Dispatch<React.SetStateAction<Record<string, any>[]>>;
 }
 
 export default function CheckboxList(props: Props) {
-    const [selectedItems, setSelectedItems] = useState<Record<string, any>[]>([]);
+    // const [selectedItems, setSelectedItems] = useState<Record<string, any>[]>([]);
     const [rerender, setRerender] = useState(false);
 
     useEffect(() => { }, [rerender]);
@@ -25,16 +25,16 @@ export default function CheckboxList(props: Props) {
                 {props.options.map((option, index) => <Menu.Item key={index}>
                     <div className='flex justify-between gap-8'>
                         <CustomSelectLabel {...{ label: option.label, imagePath: option.imagePath }} />
-                        <Checkbox checked={selectedItems.includes(option)} value={option} onChange={(e) => {
+                        <Checkbox checked={props.selectedItems.includes(option)} value={option} onChange={(e) => {
                             const checked = e.target.checked;
                             if (checked) {
-                                if (!selectedItems.includes(option)) {
-                                    setSelectedItems([...selectedItems, option]);
+                                if (!props.selectedItems.includes(option)) {
+                                    props.setSelectedItems([...props.selectedItems, option]);
                                 }
                             } else {
-                                setSelectedItems(selectedItems.filter((item: Record<string, any>) => item !== option));
+                                props.setSelectedItems(props.selectedItems.filter((item: Record<string, any>) => item !== option));
                             }
-                            console.log(selectedItems);
+                            // console.log(props.selectedItems);
                         }} />
                     </div>
                 </Menu.Item>)}
@@ -47,8 +47,8 @@ export default function CheckboxList(props: Props) {
             </Popover>
 
             <div className='mt-4'>
-                {selectedItems.length > 0 && <p className='text-navyBlueNormal font-medium mb-4'>Selected {props.itemTitle}</p>}
-                {selectedItems.map((item: any, index) => {
+                {props.selectedItems.length > 0 && <p className='text-navyBlueNormal font-medium mb-4'>Selected {props.itemTitle}</p>}
+                {props.selectedItems.map((item: any, index) => {
                     return (
                         <div key={index}>
                             <div className='flex items-center justify-between mb-4'>
@@ -58,7 +58,7 @@ export default function CheckboxList(props: Props) {
                                     <div>{dot()}</div>
                                     <p>{item.audience}%</p>
                                 </div>
-                                <button onClick={() => setSelectedItems(selectedItems.filter((itms) => itms !== item))}>
+                                <button onClick={() => props.setSelectedItems(props.selectedItems.filter((itms) => itms !== item))}>
                                     {deleteIcon()}
                                 </button>
                             </div>
@@ -73,21 +73,3 @@ export default function CheckboxList(props: Props) {
         </div>
     )
 }
-
-
-const menu = (
-    <Menu>
-        {<Menu.Item>
-            <div className='flex justify-between'>
-                <CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />
-                <Checkbox />
-            </div>
-        </Menu.Item>}
-        {/* <Menu.Item>
-            <div className='flex justify-between'>
-                <CustomSelectLabel {...{ label: "Nigeria", imagePath: "/images/flags/nigeria.png" }} />
-                <Checkbox />
-            </div>
-        </Menu.Item> */}
-    </Menu>
-);

@@ -12,22 +12,22 @@ import CheckboxList from './CheckboxList';
 import FormTextArea from './FormTextArea';
 
 const socialPlatforms = [
-    { name: 'Instagram', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'Facebook', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'TikTok', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'Youtube', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'LinkedIn', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'X', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'Snapchat', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'Discord', rates: [], profile: '', noOfFollowers: 0 },
-    { name: 'Twitch', rates: [], profile: '', noOfFollowers: 0 }
+    { name: 'Instagram', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'Facebook', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'TikTok', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'Youtube', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'LinkedIn', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'X', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'Snapchat', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'Discord', rates: [], profile: '', noOfFollowers: '' },
+    { name: 'Twitch', rates: [], profile: '', noOfFollowers: '' }
 ];
 
-// const menuProps = {
-//   items,
-// //   onClick: handleMenuClick,
-// };
-
+const demographics = [
+    { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
+    { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
+    { label: 'Spain', audience: 1, imagePath: "/images/flags/spain.png" },
+];
 
 export default function EditProfileFormInfluencer() {
     const [ personalInformation, setPersonalInformation ] = useState({
@@ -44,16 +44,12 @@ export default function EditProfileFormInfluencer() {
     });
     const [selectedSkills, setSelectedSkills] = useState(['Photography', 'Videography', 'Live Stream', 'Podcasting', 'Storytelling']);
     const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
-    const demographics = [
-        { label: 'Nigeria', audience: 1, imagePath: '/images/flags/nigeria.png' },
-        { label: 'United Kingdom', audience: 1, imagePath: '/images/flags/uk.png' },
-        { label: 'Spain', audience: 1, imagePath: "/images/flags/spain.png" },
-    ];
+    const [selectedDemographics, setSelectedDemographics] = useState<Record<string, any>[]>([]);
     const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
     const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
     const [newRate, setNewRate] = useState<any>({name: '', rate: ''});
     
-    console.log(selectedPlatforms);
+    console.log(selectedDemographics);
     return (
         <div>
             <div className='flex flex-col gap-2'>
@@ -202,7 +198,13 @@ export default function EditProfileFormInfluencer() {
                                 />
 
                             </div>
-                            <CheckboxList options={demographics} label='Select Audience&apos;s Demographics' itemTitle='Countries' />
+                            <CheckboxList
+                                options={demographics}
+                                label='Select Audience&apos;s Demographics'
+                                itemTitle='Countries'
+                                selectedItems={selectedDemographics}
+                                setSelectedItems={setSelectedDemographics}
+                            />
                         </div>
                     );
                 })}</div>
