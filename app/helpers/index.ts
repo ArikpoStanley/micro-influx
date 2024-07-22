@@ -1,3 +1,7 @@
+export function isRequiredPage(pathname: string, interestedPage: string) {
+  return pathname.startsWith(interestedPage);
+}
+
 export const authPages = [
   "/log-in",
   "/sign-up",
