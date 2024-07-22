@@ -6,6 +6,7 @@ export const SidebarPages: Array<string> = [
     '/campaigns',
     '/messages',
     '/earning-history',
+    '/transaction-history',
     '/settings',
     '/profile'
   ] // Pages that should have a sidebar
@@ -107,6 +108,11 @@ export const legals = [
 ]
 
 export const campaignTabNames: Array<string> = ['Ongoing Campaigns', 'Submitted Applications', 'Completed Campaigns', 'Saved']
+
+export const historyTabNames: Array<string> = ['All Campaigns', 'Pending', 'Completed']
+ 
+export const transactionHistoryTabNames: Array<string> = ['All Campaigns', 'Pending', 'Completed']
+
 
 export const CampaignStatuses: {[key: string]: CampaignStatusProps} = {
   ongoing: {title: 'Ongoing Campaign', styles: 'bg-blueish text-[#0D98FE]'},

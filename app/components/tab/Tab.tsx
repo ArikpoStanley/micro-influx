@@ -43,7 +43,7 @@ export default function Tab({ tabs }: TabProps) {
                         key={index}
                         className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-white font-semibold rounded-md' : 'text-grayish'} text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 flex-shrink-0 relative`}
                         onClick={() => handleTabClick(index)}
-                    >
+                    > 
                         <p>{tab}</p>
                     </li>
                 ))}
