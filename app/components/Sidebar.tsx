@@ -17,7 +17,7 @@ export default function Sidebar() {
 
   const SidebarOptions: Record<string, SideButtonProps> = {
     dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage === 'dashboard', path: '/dashboard'},
-    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns'},
+    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage === 'campaigns' || isCampaignsPage(pathName), path: '/campaigns/brand'},
     messages: {name: 'Messages', icon: messagesIcon(), active: currentPage === 'messages', path: '/messages'},
     earnings: {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isEarningsPage(pathName) , path: '/earning-history'},
      transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history' , path: '/transaction-history'},

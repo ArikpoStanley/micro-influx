@@ -5,6 +5,13 @@ export function isCampaignsPage(pathname: string) {
 export function isEarningsPage(pathname: string) {
   return pathname.startsWith("/earning-history");
 }
+export function isDashboardPage(pathname: string) {
+  return pathname.startsWith("/dashboard");
+}
+
+export function isProfilePage(pathname: string) {
+  return pathname.startsWith("/profile");
+}
 
 export function isAuthPage(pathname: string) {
   const authPages = [

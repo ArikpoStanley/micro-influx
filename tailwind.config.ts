@@ -29,8 +29,8 @@ const config: Config = {
       },
       screens: {
         fold: "360px",
-        minDesktop: "900px",
-        midDesktop: "1024px",
+        minDesktop: "1050px",
+        midDesktop: "1100px",
         maxDesktop: "1300px",
         ipadMini: { min: "768px", max: "1024px" },
         ipadAir: { min: "820px", max: "1180px" },

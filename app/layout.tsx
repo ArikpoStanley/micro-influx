@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import Header from "./components/Header";
 import { SidebarPages } from "./data/appData";
 import Footer from "./components/Footer";
-import { isCampaignsPage, isAuthPage , isEarningsPage} from "./helpers";
+import { isCampaignsPage, isAuthPage, isDashboardPage, isProfilePage, isEarningsPage } from "./helpers";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -26,7 +26,7 @@ export default function RootLayout({
             <div className="auth-layout">
               {children}
             </div> :
-            SidebarPages.includes(pathname) || isCampaignsPage(pathname) ||isEarningsPage(pathname)  ?
+            SidebarPages.includes(pathname) || isCampaignsPage(pathname) ||isEarningsPage(pathname) || isDashboardPage(pathname) || isProfilePage(pathname) ?
               <div className="flex gap-5">
                 <Sidebar />
                 {children}

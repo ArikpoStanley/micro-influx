@@ -7,21 +7,21 @@ import { ROUTES } from '@/routes'
 
 function SignupAsForm() {
     return (
-        <div>
+        <form>
             <p className='text-[#053559]'>
                 Sign Up as a:
             </p>
-            <form className="space-y-[30px] mb-[20px]">
+            <div className="space-y-[30px] mb-[20px]">
                 <SignupRadioButton title="Influencer" description='Shine in the spotlight and showcase your talents.' />
                 <SignupRadioButton title="Brand" description='Unlock a world of opportunities to expand your reach and elevate your presence.' />
                 <div>
                     <Button>Continue</Button>
                 </div>
-            </form>
+            </div>
             <div className="w-full text-center">
                 <span className="font-normal text-base text-primary">Already have an Account? <CustomLink href={ROUTES.LOGIN}>Log In</CustomLink></span>
             </div>
-        </div>
+        </form>
     )
 }
 

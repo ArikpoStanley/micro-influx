@@ -15,7 +15,7 @@ function SignInForm() {
             <div className="flex justify-center items-center my-4">
                 <p className="text-[#0D1821]">OR</p>
             </div>
-            <form className="space-y-[30px] mb-[20px]">
+            <div className="space-y-[30px] mb-[20px]">
                 <div className="flex flex-col gap-[4px]">
                     <InputField label="Email*" placeholder="Enter your email" />
                 </div>
@@ -28,7 +28,7 @@ function SignInForm() {
                 <div className="mt-10">
                     <Button>Login </Button>
                 </div>
-            </form>
+            </div>
             <div className="w-full text-center">
                 <span className="font-normal text-base text-primary">Don&apos;t have an Account? <CustomLink href={ROUTES.REGISTATION}>Sign up</CustomLink></span>
             </div>

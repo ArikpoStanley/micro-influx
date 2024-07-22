@@ -1,7 +1,7 @@
 'use client'
 
 import React from 'react'
-import CampaignsHeader from './components/CampaignsHeader'
+import CampaignsHeader from '../components/CampaignsHeader'
 import Tab from '@/components/tab/Tab'
 import { campaignTabNames } from '@/data/appData'
 
