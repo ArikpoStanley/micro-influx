@@ -5,9 +5,9 @@ import "./globals.css";
 import Sidebar from "./components/Sidebar";
 import { usePathname } from "next/navigation";
 import Header from "./components/Header";
-import { SidebarPages } from "./data/appData";
 import Footer from "./components/Footer";
-import { isCampaignsPage, isAuthPage, isDashboardPage, isProfilePage, isEarningsPage } from "./helpers";
+import { isAuthPage } from "./helpers";
+import useShowSidebar from "./hooks/useShowSidebar";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -17,6 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const pathname = usePathname();
+  const showSidebar = useShowSidebar();
 
   return (
     <html lang="en">
@@ -26,7 +27,7 @@ export default function RootLayout({
             <div className="auth-layout">
               {children}
             </div> :
-            SidebarPages.includes(pathname) || isCampaignsPage(pathname) ||isEarningsPage(pathname) || isDashboardPage(pathname) || isProfilePage(pathname) ?
+            showSidebar ?
               <div className="flex gap-5">
                 <Sidebar />
                 {children}
