@@ -5,6 +5,10 @@ import { Button } from "@/components/Button";
 
 import { CampaignReportsModal } from "./CampaignReportsModal";
 import { CampaignReportsPreview } from "./CampaignReportsPreview";
+import ChatList from "./components/ChatList";
+import Chat from "./components/Chat";
+import ProfileHeader from "@/profile/components/ProfileHeader";
+import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
 const Page = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -27,8 +31,30 @@ const Page = () => {
   };
 
   return (
-    <div>
-      <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>
+    <main className='mx-4 md:mx-auto w-full py-4 minDesktop:py-10 minDesktop:px-4'>
+      <header className='hidden minDesktop:flex justify-between'>
+        <h3 className='text-primary text-[31px] font-medium'>Chats</h3>
+        <HeaderNotifBtns />
+      </header>
+
+      {/* Mobile Header */}
+      <header className='pr-1'>
+        <div className='minDesktop:hidden flex justify-between'>
+          <div className='rounded-md bg-[url("/images/think.png")] bg-cover h-8 w-8'></div>
+          <h3 className='text-primary font-medium'>Chats</h3>
+          <HeaderNotifBtns />
+        </div>
+      </header>
+
+      <div className="grid grid-cols-3 gap-1 w-full shadow-lg py-5 px-4 rounded-xl min-h-full">
+        <div className="col-span-1">
+          <ChatList />
+        </div>
+        <div className="col-span-2">
+          <Chat />
+        </div>
+      </div>
+      {/* <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>
         <div className="flex flex-col gap-1">
           <div className="font-normal text-xs text-[#595959] leading-5 mb-4">
             Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
@@ -250,8 +276,8 @@ const Page = () => {
         </div>
       </CampaignReportsPreview>
 
-      <Button label="for preview" onClick={openPreview} />
-    </div>
+      <Button label="for preview" onClick={openPreview} /> */}
+    </main>
   );
 };
 
