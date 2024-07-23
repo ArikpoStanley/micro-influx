@@ -2,6 +2,10 @@ import React from 'react'
 
 export default function Chat() {
   return (
-    <div className='px-6'>Chat</div>
+    <div className='px-6'>
+        <div className='py-5 border-b -mx-7 px-6'>
+            Chat Header
+        </div>
+    </div>
   )
 }
