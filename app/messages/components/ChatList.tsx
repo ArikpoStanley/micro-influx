@@ -34,7 +34,7 @@ const chats = [{
     ]
 },
 {
-    campaignTitle: "Discovering Ancient Ruins",
+    campaignTitle: "Discover Ancient Ruins",
     image: '/images/campaign3.png',
     lastUpdated: '3 days ago',
     messages: [
@@ -49,8 +49,8 @@ const chats = [{
     ]
 },
 {
-    campaignTitle: "Building a Lunar Base",
-    image: '/images/campaign4.png',
+    campaignTitle: "Build a Lunar Base",
+    image: '/images/campaign1.png',
     lastUpdated: '5 days ago',
     messages: [
         {
@@ -58,7 +58,7 @@ const chats = [{
             message: 'Hey team, I have an exciting idea. Let\'s start planning to build a lunar base!'
         },
         {
-            sender: 'Buzz Aldrin',
+            sender: 'Aldrin',
             message: 'That sounds amazing! Count me in. Let\'s make it happen.'
         }
     ]

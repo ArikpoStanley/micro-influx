@@ -95,13 +95,13 @@ export interface CampaignTabDataProps{
 export interface CampaignStatusProps {title: string, styles: string}
 
 export type Message = {
-    sender: String,
-    message: String,
+    sender: string,
+    message: string,
 }
 
 export type Chat = {
-    campaignTitle: String,
-    image: String,
-    lastUpdated: String,
+    campaignTitle: string,
+    image: string,
+    lastUpdated: string,
     messages: Message[],
 }
