@@ -25,7 +25,8 @@ const config: Config = {
         pinkLight: "#FFEBF0",
         blueNormal: '#0D98FE',
         pinkNormal: '#FF3366',
-        pinkDark: '#cc294f'
+        pinkDark: '#cc294f',
+        lightBlue: '#DBF0FF'
       },
       screens: {
         fold: "360px",
