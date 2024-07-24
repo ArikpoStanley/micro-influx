@@ -1,18 +1,24 @@
-import { Button } from '@/components/Button'
-import React from 'react'
 
+import React from "react";
+import ChatHeaderCard from "./chatHeaderCard";
 
 export default function Chat() {
+  const chatHeaderData = {
+    campaignTitle: "Campaign Title",
+    brandName: "Brand Name",
+    image: "/images/campaign1.png",
+  };
+
   return (
-    <div className='px-6'>
-        <div className='py-5 border-b -mx-7 px-6'>
-            Chat Header
-            <Button
-                label="Submit Report"
-                type="fill"
-                onClick={() => console.log("Button clicked!")}
-              />
-        </div>
+    <div className="px-6">
+      <div className="pb-1 border-b -mx-7 px-6 ">
+  
+          
+          <ChatHeaderCard data={chatHeaderData}/>
+          
+          
+      
+      </div>
     </div>
-  )
+  );
 }
