@@ -27,7 +27,9 @@ export default function CampaignDetailPage() {
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === 'ongoing' && <div className='hidden minDesktop:block'>
-          <SquareButton text='Open Message' onClick={() => console.log("Clickity influencer")} />
+          <SquareButton text='Open Message' onClick={() => {
+            //TODO: implement this method
+          }} />
         </div>}
       </div>
       {campaign && <div className='mt-4'>

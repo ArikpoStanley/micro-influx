@@ -12,6 +12,7 @@ export default function CampaignCardList({ campaign }: { campaign: CampaignProps
                     <Image height={64} width={64} src={campaign.image} alt={campaign.title} />
                     <div>
                         <h5 className='text-xl font-bold text-primary'>{campaign.title}</h5>
+                        
                         <div className='flex items-center gap-2 font-medium text-[#595959]'>
                             <p>{campaign.brand}</p>
                             <div className='text-black'>
