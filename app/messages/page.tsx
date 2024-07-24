@@ -63,7 +63,9 @@ const Page = () => {
               <Button
                 label="Submit Report"
                 type="fill"
-                onClick={() => console.log("Button clicked!")}
+                onClick={() => {
+                  //TODO: implement this method
+                }}
               />
             </div>
           </div>
@@ -243,7 +245,10 @@ const Page = () => {
               <Button
                 label="Submit Report"
                 type="fill"
-                onClick={() => console.log("Button clicked!")}
+                onClick={() => {
+                  //TODO: implement this method
+                }
+                }
               />
             </div>
           </div>

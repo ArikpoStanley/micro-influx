@@ -14,7 +14,9 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
             <div className=''>
                 {userType === 'brand' ? <div className='flex justify-between items-center'>
                     <div className='w-fit'>
-                        <SquareButton text='Open Campaign' onClick={() => console.log("Opening campaign...")} userType={userType} />
+                        <SquareButton text='Open Campaign' onClick={() => {
+                            //TODO: implement this method
+                        }} userType={userType} />
                     </div>
                     <button className='text-[10px] minDesktop:text-[13px] flex items-center gap-1'>Show More Details <span>{downArrowIcon()}</span></button>
                 </div> : <div className='flex justify-between items-center'>
@@ -50,7 +52,9 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
                 <CampaignDetailsItems userType={userType} campaign={campaign} />
             </div>
             <div className='mt-4 minDesktop:hidden'>
-                <SquareButton text='Start Campaign' userType={userType} onClick={() => console.log("Clickity brand")} />
+                <SquareButton text='Start Campaign' userType={userType} onClick={() => {
+                    //TODO: implement this method
+                }} />
             </div>
         </div>
     )
