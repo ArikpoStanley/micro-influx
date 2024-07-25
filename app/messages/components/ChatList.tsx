@@ -167,7 +167,7 @@ export default function ChatListComponent() {
 
     return (
         <div className='border-r'>
-            <div className='py-3 border-b -ml-4 px-4 relative items-center'>
+            <div className='py-3 border-b relative items-center'>
                 <div className='hidden minDesktop:block relative rounded-lg w-full pr-4'>
                     <div className='text-primary absolute left-4 top-[55%] translate-y-[-58%] z-50'>{searchIcon()}</div>
                     <input type="search" placeholder='Search...' className='bg-lightBlue py-2 pl-10 pr-3 rounded-md w-full relative placeholder:text-primary' />
