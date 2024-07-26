@@ -1,5 +1,5 @@
 import React from "react";
-import ChatHeaderCard from "@/messages/components/chatHeaderCard";
+import ChatHeaderCard from "@/messages/components/ChatHeaderCard";
 import "react-chat-elements/dist/main.css";
 import { MessageBox } from "react-chat-elements";
 import ChatMessage from "./ChatMessage";
