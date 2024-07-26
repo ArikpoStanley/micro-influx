@@ -20,7 +20,7 @@ const Page: React.FC = () => {
   };
 
   return (
-    <div>
+    <>
       <header className="mb-[50px]">
         <p className="text-[32px] mb-[10px] text-primary font-primary font-semibold">
           Verify Email
@@ -52,7 +52,7 @@ const Page: React.FC = () => {
           Yet to an email? <CustomLink href={''} className="text-[#0D99FE] cursor-pointer">Resend Email</CustomLink>
         </span>
       </div>
-    </div>
+    </>
   );
 };
 

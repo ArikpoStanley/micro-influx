@@ -1,5 +1,5 @@
-import CampaignRender from '@/campaigns/components/CampaignRender';
-import CampaignItem from '@/campaigns/components/table/CampaignItem';
+import CampaignRender from '@/(influx)/campaigns/components/CampaignRender';
+import CampaignItem from '@/(influx)/campaigns/components/table/CampaignItem';
 import { campaignTabsData } from '@/data/dummyDatas';
 import { Campaigns } from '@/data/dummyDatas';
 import React, { useEffect, useRef, useState } from 'react';

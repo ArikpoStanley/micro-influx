@@ -1,10 +1,10 @@
-import { SignupAsForm } from '@/components/forms'
+import { SignupAsForm } from '@/components/Forms'
 import React from "react";
 import Logo from '@/components/logo'
 
 function page() {
   return (
-    <div>
+    <>
       <header className="mb-[50px]">
         <Logo />
         <p className="max-w-[391px] font-normal text-primary ">
@@ -13,7 +13,7 @@ function page() {
         </p>
       </header>
       <SignupAsForm />
-    </div >
+    </ >
   );
 }
 
