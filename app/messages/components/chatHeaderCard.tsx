@@ -29,7 +29,7 @@ export default function ChatHeaderCard({ data }: ChatHeaderProps) {
       </div>
 
       <div className="w-36">
-            <Button label="submit report" />
+            <Button label="Submit Report" />
           </div>
     </div>
   );

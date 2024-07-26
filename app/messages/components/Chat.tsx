@@ -1,5 +1,5 @@
 import React from "react";
-import ChatHeaderCard from "@/messages/components/ChatHeaderCard";
+import ChatHeaderCard from "@/messages/components/chatHeaderCard";
 import "react-chat-elements/dist/main.css";
 import { MessageBox } from "react-chat-elements";
 import ChatMessage from "./ChatMessage";
@@ -89,10 +89,10 @@ export default function Chat() {
 
   return (
     <div>
-      <div className="pb-1 border-b bg-[#FFFFFF]/[0.4] rounded-tr-lg px-6">
+      <div className="pb-1 border-b bg-white rounded-tr-lg py-4 px-6">
         <ChatHeaderCard data={chatHeaderData} />
       </div>
-      <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat">
+      <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat bg-[#f2f2f2]">
         {/* Align messages to the left */}
         {/* <ChatMessage chatData={sampleChatData} />
         <ChatDay day={sampleDate} />

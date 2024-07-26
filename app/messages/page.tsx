@@ -31,7 +31,7 @@ const Page = () => {
   };
 
   return (
-    <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 bg-greyLight max-h-screen'>
+    <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 bg-greyLight h-screen'>
       <header className='hidden minDesktop:flex justify-between'>
         <h3 className='text-primary text-[31px] font-medium'>Chats</h3>
         <HeaderNotifBtns />
