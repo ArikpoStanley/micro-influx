@@ -28,7 +28,7 @@ export default function RootLayout({
               {children}
             </div> :
             showSidebar ?
-              <div className="flex gap-5">
+              <div className="flex">
                 <Sidebar />
                 {children}
               </div> :
