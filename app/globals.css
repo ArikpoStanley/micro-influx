@@ -61,6 +61,13 @@
 }
 
 
-.message-box .rce-mbox {
-  background-color: red;
+.chats  .rce-mbox {
+  background-color: #E7F5FF;
 }
+
+
+.user  .rce-mbox {
+  background-color: #FFFFFF;
+}
+
+.chats.rce-container-mbox {overflow-x: auto;}
