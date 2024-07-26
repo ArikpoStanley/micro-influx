@@ -17,7 +17,7 @@ const messageBoxProps: any = {
   avatar: false,
   replyButton: true,
   removeButton: true,
-  className: "border-red-300 text-blueDarker p-4 rounded-md chats  ", // Tailwind classes for styling
+  className: "border-red-300 text-blueDarker p-4 rounded-md overflow-x-unset chats", // Tailwind classes for styling
 };
 
 const userBoxProps: any = {
@@ -33,7 +33,7 @@ const userBoxProps: any = {
   avatar: false,
   replyButton: true,
   removeButton: true,
-  className: "border-red-300 text-whiteDarker p-4 rounded-md user  ", // Tailwind classes for styling
+  className: "border-red-300 text-whiteDarker p-4 rounded-md overflow-x-unset user", // Tailwind classes for styling
 };
 
 const fileMessageBoxProps: any = {
@@ -55,7 +55,7 @@ const fileMessageBoxProps: any = {
   avatar: false,
   replyButton: true,
   removeButton: true,
-  className: "border-red-300 text-blueDarker p-4 rounded-md file", // Tailwind classes for styling
+  className: "rounded-md overflow-x-unset file", // Tailwind classes for styling
 };
 
 const photoMessageBoxProps: any = {
@@ -72,7 +72,7 @@ const photoMessageBoxProps: any = {
   avatar: false,
   replyButton: true,
   removeButton: true,
-  className: "border-red-300 text-blueDarker p-4 rounded-md photo", // Tailwind classes for styling
+  className: "rounded-md overflow-x-unset", // Tailwind classes for styling
 };
 
 export default function Chat() {
@@ -100,7 +100,7 @@ export default function Chat() {
       <div className="pb-1 border-b bg-[#FFFFFF]/[0.4] rounded-tr-lg px-6">
         <ChatHeaderCard data={chatHeaderData} />
       </div>
-      <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat ">
+      <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat">
         {/* Align messages to the left */}
         {/* <ChatMessage chatData={sampleChatData} />
         <ChatDay day={sampleDate} />

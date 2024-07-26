@@ -70,4 +70,11 @@
   background-color: #FFFFFF;
 }
 
-.chats.rce-container-mbox {overflow-x: auto;}
+.chats.rce-container-mbox {
+  overflow-x: unset;
+}
+
+
+.overflow-x-unset.rce-container-mbox {
+  overflow-x: unset;
+}
