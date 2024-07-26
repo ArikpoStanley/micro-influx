@@ -166,14 +166,14 @@ export default function ChatListComponent() {
     }));
 
     return (
-        <div className='border-r'>
-            <div className='py-3 border-b relative items-center'>
-                <div className='hidden minDesktop:block relative rounded-lg w-full pr-4'>
+        <div className='border-lightGrey border-r rounded-tl-lg rounded-bl-lg h-full bg-white'>
+            <div className='py-5 border-b px-4 relative items-center'>
+                <div className='hidden minDesktop:block relative rounded-lg w-full'>
                     <div className='text-primary absolute left-4 top-[55%] translate-y-[-58%] z-50'>{searchIcon()}</div>
                     <input type="search" placeholder='Search...' className='bg-lightBlue py-2 pl-10 pr-3 rounded-md w-full relative placeholder:text-primary' />
                 </div>
             </div>
-            <div className='-ml-4'>
+            <div className='max-h-[70vh] overflow-y-auto chat'>
                 <div className='flex px-4 pt-4 items-center text-primary gap-2'>
                     <div>{pinIcon()}</div>
                     <p className='text-[12px]'>Pinned</p>

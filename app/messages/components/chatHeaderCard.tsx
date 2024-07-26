@@ -12,7 +12,7 @@ interface ChatHeaderProps {
 
 export default function ChatHeaderCard({ data }: ChatHeaderProps) {
   return (
-    <div className="cursor-pointer flex items-center justify-between pr-4">
+    <div className="cursor-pointer flex items-center justify-between pr-4 ">
       <div className="flex items-center gap-2">
         <Image
           src={data.image}
@@ -29,7 +29,7 @@ export default function ChatHeaderCard({ data }: ChatHeaderProps) {
       </div>
 
       <div className="w-36">
-            <Button label="submit report" />
+            <Button label="Submit Report" />
           </div>
     </div>
   );

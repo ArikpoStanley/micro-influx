@@ -31,7 +31,7 @@ const Page = () => {
   };
 
   return (
-    <main className='mx-4 md:mx-auto w-full py-4 minDesktop:py-10 minDesktop:px-4 max-h-screen'>
+    <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 bg-greyLight h-screen'>
       <header className='hidden minDesktop:flex justify-between'>
         <h3 className='text-primary text-[31px] font-medium'>Chats</h3>
         <HeaderNotifBtns />
@@ -46,11 +46,11 @@ const Page = () => {
         </div>
       </header>
 
-      <div className="grid grid-cols-3 gap-1 w-full shadow-lg py-5 px-4 rounded-xl">
+      <div className="grid grid-cols-3 w-full shadow-lg rounded-xl min-h-[88vh]">
         <div className="col-span-1">
           <ChatList />
         </div>
-        <div className="col-span-2">
+        <div className="col-span-2 bg-transparent h-full">
           <Chat />
         </div>
       </div>
