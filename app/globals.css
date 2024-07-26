@@ -3,6 +3,20 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  body {
+    font-family: var(--font-sf-pro);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-neue);
+  }
+}
+
 
 .sfPro-display {
   font-family: "SF Pro Display", sans-serif;

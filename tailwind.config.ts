@@ -35,6 +35,10 @@ const config: Config = {
         ipadMini: { min: "768px", max: "1024px" },
         ipadAir: { min: "820px", max: "1180px" },
       },
+      fontFamily: {
+        sf: ['var(--font-sf-pro)'],
+        neue: ['var(--font-neue)'],
+      }
     },
   },
   plugins: [require("tailwind-scrollbar")],
