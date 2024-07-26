@@ -78,3 +78,7 @@
 .overflow-x-unset.rce-container-mbox {
   overflow-x: unset;
 }
+
+.photo  .rce-mbox {
+  background-color: #E7F5FF;
+}

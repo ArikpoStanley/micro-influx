@@ -15,8 +15,6 @@ const messageBoxProps: any = {
   notch: false,
   focus: false,
   avatar: false,
-  replyButton: true,
-  removeButton: true,
   className: "border-red-300 text-blueDarker p-4 rounded-md overflow-x-unset chats", // Tailwind classes for styling
 };
 
@@ -31,8 +29,6 @@ const userBoxProps: any = {
   notch: false,
   focus: false,
   avatar: false,
-  replyButton: true,
-  removeButton: true,
   className: "border-red-300 text-whiteDarker p-4 rounded-md overflow-x-unset user", // Tailwind classes for styling
 };
 
@@ -53,8 +49,6 @@ const fileMessageBoxProps: any = {
   notch: false,
   focus: false,
   avatar: false,
-  replyButton: true,
-  removeButton: true,
   className: "rounded-md overflow-x-unset file", // Tailwind classes for styling
 };
 
@@ -70,9 +64,7 @@ const photoMessageBoxProps: any = {
   notch: false,
   focus: false,
   avatar: false,
-  replyButton: true,
-  removeButton: true,
-  className: "rounded-md overflow-x-unset", // Tailwind classes for styling
+  className: "rounded-md overflow-x-unset photo", // Tailwind classes for styling
 };
 
 export default function Chat() {
