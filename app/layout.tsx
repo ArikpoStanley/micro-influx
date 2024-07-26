@@ -25,7 +25,8 @@ const sfPro = LocalFont({
     },
   ],
   variable: '--font-sf-pro',
-  fallback: ['system-ui']
+  fallback: ['system-ui'],
+  preload: true,
 })
 const neue = LocalFont({
   src: [
@@ -51,7 +52,8 @@ const neue = LocalFont({
     },
   ],
   variable: '--font-neue',
-  fallback: ['system-ui']
+  fallback: ['system-ui'],
+  preload: true,
 })
 export default function RootLayout({
   children,
