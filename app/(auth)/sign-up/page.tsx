@@ -7,7 +7,7 @@ function page() {
     <div>
       <header className="mb-[50px]">
         
-        <p className="max-w-[391px] font-normal text-primary ">
+        <p className="max-w-[391px] font-normal text-primary">
           Join us today! Brands, amplify your reach; Influencers, showcase your
           talents. Sign up now and tailor your experience with us!
         </p>
