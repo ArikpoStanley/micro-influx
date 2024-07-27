@@ -82,3 +82,8 @@
 .photo  .rce-mbox {
   background-color: #E7F5FF;
 }
+
+.chat-list .rce-citem-body--bottom-status span {
+    background-color:#053559;
+    border-radius: 4px;
+}
