@@ -28,9 +28,9 @@ export default function RootLayout({
               {children}
             </div> :
             showSidebar ?
-              <div className="flex">
+              <div className="flex justify-evenly">
                 <Sidebar />
-                {children}
+                <div className="overflow-y-auto max-h-screen chat scrollbar-none">{children}</div>
               </div> :
               <div className="pt-1 minDesktop:pt-6 px-4 minDesktop:px-10">
                 <Header />
