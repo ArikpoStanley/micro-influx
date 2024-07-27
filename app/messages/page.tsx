@@ -50,7 +50,7 @@ const Page = () => {
         <div className="col-span-1">
           <ChatList />
         </div>
-        <div className="col-span-2 bg-transparent h-full">
+        <div className={`col-span-2 bg-transparent h-full`}>
           <Chat />
         </div>
       </div>
