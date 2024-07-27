@@ -46,15 +46,15 @@ const Page = () => {
         </div>
       </header>
 
-      <div className="grid grid-cols-3 w-full shadow-lg rounded-xl h-full">
-        <div className="col-span-1">
+      <div className="minDesktop:grid grid-cols-3 w-full shadow-lg rounded-xl h-full">
+        <div className={`col-span-1 ${activeChat ? 'hidden minDesktop:block' : 'block'}`}>
           <ChatList {...{ activeChat, setActiveChat }} />
         </div>
         {!activeChat ?
-          <div className="font-medium bg-blueLight px-10 py-2 text-primary h-fit m-auto w-fit col-span-2 rounded-[20px]">
+          <div className="hidden minDesktop:block font-medium bg-blueLight px-10 py-2 text-primary h-fit m-auto w-fit col-span-2 rounded-[20px]">
             Select a chat to start messaging
           </div> :
-          <div className={`col-span-2 bg-transparent h-full`}>
+          <div className={`col-span-2 bg-transparent h-full ${activeChat ? 'block' : 'hidden minDesktop:block'}`}>
             <Chat />
           </div>}
       </div>
