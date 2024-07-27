@@ -67,7 +67,11 @@ const photoMessageBoxProps: any = {
   className: "rounded-md overflow-x-unset photo", // Tailwind classes for styling
 };
 
-export default function Chat() {
+type Props = {
+  setActiveChat: any;
+}
+
+export default function Chat(props: Props) {
   const chatHeaderData = {
     campaignTitle: "Campaign Title",
     brandName: "Brand Name",
@@ -89,8 +93,8 @@ export default function Chat() {
 
   return (
     <div>
-      <div className="pb-1 border-b bg-white rounded-tr-lg py-4 px-6">
-        <ChatHeaderCard data={chatHeaderData} />
+      <div className="pb-1 border-b bg-white rounded-tr-lg py-4 minDesktop:px-6">
+        <ChatHeaderCard data={chatHeaderData} setActiveChat={props.setActiveChat} />
       </div>
       <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat bg-[#f2f2f2]">
         {/* Align messages to the left */}

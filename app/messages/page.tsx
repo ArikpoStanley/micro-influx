@@ -30,6 +30,8 @@ const Page = () => {
     setIsPreviewOpen(false);
   };
 
+  console.log(activeChat);
+
   return (
     <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 h-screen'>
       <header className='hidden minDesktop:flex justify-between'>
@@ -55,7 +57,7 @@ const Page = () => {
             Select a chat to start messaging
           </div> :
           <div className={`col-span-2 bg-transparent h-full ${activeChat ? 'block' : 'hidden minDesktop:block'}`}>
-            <Chat />
+            <Chat { ...{ setActiveChat } } />
           </div>}
       </div>
       {/* <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>
