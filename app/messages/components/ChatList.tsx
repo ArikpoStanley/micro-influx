@@ -6,12 +6,12 @@ import 'react-chat-elements/dist/main.css'
 import { chats } from '@/data/dummyDatas'
 
 type Props = {
-    currentChat: any,
-    setCurrentChat: any,
+    activeChat: any,
+    setActiveChat: any,
 }
 
 
-export default function ChatListComponent() {
+export default function ChatListComponent(props: Props) {
     const chatListData = chats.map((chat, index) => ({
         id: index + 1,
         avatar: chat.image,
@@ -51,7 +51,9 @@ export default function ChatListComponent() {
                     className='chat-list'
                     id={1}
                     lazyLoadingImage=""
-                    dataSource={pinnedChatList} />
+                    dataSource={pinnedChatList}
+                    onClick={(chat) => props.setActiveChat(chat)}
+                />
 
                 <div className='flex px-4 pb-1 mt-6 items-center text-primary gap-2'>
                     <div>{chatMessageIcon()}</div>
@@ -61,7 +63,9 @@ export default function ChatListComponent() {
                     className='chat-list'
                     id={1}
                     lazyLoadingImage=""
-                    dataSource={chatListData} />
+                    dataSource={chatListData}
+                    onClick={(chat) => props.setActiveChat(chat)}
+                />
             </div>
         </div>
     )

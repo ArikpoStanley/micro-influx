@@ -7,12 +7,12 @@ import { CampaignReportsModal } from "./CampaignReportsModal";
 import { CampaignReportsPreview } from "./CampaignReportsPreview";
 import ChatList from "./components/ChatList";
 import Chat from "./components/Chat";
-import ProfileHeader from "@/profile/components/ProfileHeader";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
 const Page = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
+  const [activeChat, setActiveChat] = useState(null);
 
   const openModal = () => {
     setIsModalOpen(true);
@@ -48,11 +48,15 @@ const Page = () => {
 
       <div className="grid grid-cols-3 w-full shadow-lg rounded-xl h-full">
         <div className="col-span-1">
-          <ChatList />
+          <ChatList {...{ activeChat, setActiveChat }} />
         </div>
-        <div className={`col-span-2 bg-transparent h-full`}>
-          <Chat />
-        </div>
+        {!activeChat ?
+          <div className="font-medium bg-blueLight px-10 py-2 text-primary h-fit m-auto w-fit col-span-2 rounded-[20px]">
+            Select a chat to start messaging
+          </div> :
+          <div className={`col-span-2 bg-transparent h-full`}>
+            <Chat />
+          </div>}
       </div>
       {/* <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>
         <div className="flex flex-col gap-1">
