@@ -1,4 +1,4 @@
-import { SignupAsForm } from '@/components/Forms'
+import { SignupAsForm } from '@/components/forms'
 import React from "react";
 import Logo from '@/components/logo'
 

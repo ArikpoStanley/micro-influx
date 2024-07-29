@@ -1,4 +1,4 @@
-import { SignUpForm } from '@/components/Forms'
+import { SignUpForm } from '@/components/forms'
 import React from "react";
 
 function page() {
