@@ -22,7 +22,7 @@ export default function SearchResult(props: Props) {
            </div> : <div>Search Results <span className='font-medium text-primary'>432 Blog Posts</span> Campaigns</div>}
             <div className='flex items-center gap-4'>
                 <div className='flex justify-between items-center gap-2'>
-                    <p>Sort by:</p>
+                    <p className='text-[13px] fold:text-base'>Sort by:</p>
                     <CategoryDropdownBtn />
                 </div>
                 <div className='minDesktop:flex justify-between items-center hidden'>
