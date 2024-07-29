@@ -4,7 +4,7 @@ import { Button } from "@/components/buttons";
 
 function page() {
     return (
-        <div>
+        <>
             <header className="mb-[50px] text-center">
                 <div className="grid place-items-center mb-6 md:mb-10">
                     <Image
@@ -23,7 +23,7 @@ function page() {
                 </p>
             </header>
             <Button>Proceed to Dashboard</Button>
-        </div>
+        </>
     );
 }
 

@@ -1,9 +1,9 @@
-import { LogInForm } from "@/components/forms";
+import { LogInForm } from "@/components/Forms";
 import React from "react";
 
 function page() {
     return (
-        <div>
+        <>
             <header className="mb-[50px]">
                 <p className="text-[32px] mb-[10px] text-primary font-primary font-semibold">
                     Log In
@@ -14,7 +14,7 @@ function page() {
                 </p>
             </header>
             <LogInForm />
-        </div>
+        </>
     );
 }
 
