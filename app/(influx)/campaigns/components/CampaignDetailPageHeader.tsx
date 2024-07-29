@@ -2,7 +2,7 @@
 import { cashIcon, downArrow, downArrowIcon, shareIcon } from '@/helpers/svgs'
 import React from 'react'
 import { CampaignProps } from '@/types'
-import SquareButton from '@/components/buttons/OpenMessageBtn'
+import SquareButton, { OpenMessageButton } from '@/components/buttons/OpenMessageBtn'
 import CampaignStatus from '../components/CampaignStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
@@ -14,9 +14,10 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
             <div className=''>
                 {userType === 'brand' ? <div className='flex justify-between items-center'>
                     <div className='w-fit'>
-                        <SquareButton text='Open Campaign' onClick={() => {
+                        <OpenMessageButton>Open Campaign</OpenMessageButton>
+                        {/* <SquareButton text='Open Campaign' onClick={() => {
                             //TODO: implement this method
-                        }} userType={userType} />
+                        }} userType={userType} /> */}
                     </div>
                     <button className='text-[10px] minDesktop:text-[13px] flex items-center gap-1'>Show More Details <span>{downArrowIcon()}</span></button>
                 </div> : <div className='flex justify-between items-center'>
@@ -33,12 +34,12 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
                         <div className='hidden minDesktop:block'>
                             <ShareCampaignBtn userType={userType} />
                         </div>
-                        <div className='text-primary minDesktop:hidden'>{shareIcon()}</div>
+                        <div className='text-white minDesktop:hidden'>{shareIcon()}</div>
                     </div>
-                    <div className="minDesktop:flex gap-10 mt-4">
+                    <div className="minDesktop:flex gap-10 mt-2">
                         <div className={`flex gap-2 items-center ${userType === 'brand' ? 'text-white' : 'text-grayish'}`}>
                             <div>{cashIcon()}</div>
-                            <h6 className='font-bold minDesktop:text-xl'>{campaign.fee}</h6>
+                            <h6 className='font-bold minDesktop:text-xl text-[13px]'>{campaign.fee}</h6>
                             <p className='text-[10px]'>(+including product samples).</p>
                         </div>
 

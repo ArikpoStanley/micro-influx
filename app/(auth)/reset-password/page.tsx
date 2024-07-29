@@ -1,4 +1,4 @@
-import { ResetPasswordForm } from "@/components/Forms";
+import { ResetPasswordForm } from '@/components/forms';
 import React from "react";
 
 function page() {

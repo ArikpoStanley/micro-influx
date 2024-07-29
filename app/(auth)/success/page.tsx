@@ -1,6 +1,6 @@
 import React from "react";
 import Image from 'next/image'
-import { SuccessForm } from "@/components/Forms";
+import { SuccessForm } from '@/components/forms';
 
 function page() {
     return (
