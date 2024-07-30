@@ -72,3 +72,11 @@
   border-radius: 8px;
   background-clip: padding-box;
 }
+
+.ant-select-selector {
+    border-color: #053559 !important;
+}
+
+.ant-select-arrow {
+    color: #053559 !important;
+}
