@@ -47,7 +47,7 @@ export default function CheckboxList(props: Props) {
             </Popover>
 
             <div className='mt-4'>
-                {props.selectedItems.length > 0 && <p className='text-primary-700 font-medium mb-4'>Selected {props.itemTitle}</p>}
+                {props.selectedItems.length > 0 && <p className='text-navyBlueNormal font-medium mb-4'>Selected {props.itemTitle}</p>}
                 {props.selectedItems.map((item: any, index) => {
                     return (
                         <div key={index}>
