@@ -3,7 +3,7 @@
 import { linkIcon, progressBar } from '@/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
-import ProgressBar from "@ramonak/react-progress-bar";
+import { Progress } from "antd";
 
 
 export default function ProfileInfo() {
@@ -19,8 +19,7 @@ export default function ProfileInfo() {
                 <div className='w-full'>
                     <h6 className='text-primary font-bold'>Olivia Jacobs Jacobs</h6>
                     <div className='items-center'>
-                        <ProgressBar completed={15} animateOnRender baseBgColor='#B4DFFF' bgColor='#0D98FE'/>
-                        {/* <span className='font-medium text-[#0D1821]'>15%</span> */}
+                        <Progress percent={15} status="active" strokeColor='#0D98FE' trailColor='#B4DFFF' />
                     </div>
                 </div>
             </div>
