@@ -12,7 +12,7 @@ function SignupRadioButton({ title, description, name }: SignupRadioButtonProps)
         <div>
         <input id={title} type="radio" className="hidden peer" name={name} />
         <label htmlFor={title} className="flex flex-col gap-[4px] hover:cursor-pointer m-0">
-            <div className=" flex items-center gap-8 border-[1px] rounded-lg h-28 p-4">
+            <div className="flex items-center gap-8 rounded-lg h-28 p-4 radio-border">
                 <div className='w-[32px] h-[32px] border-primary border-[2px] rounded-full flex-shrink-0 flex items-center justify-center overflow-hidden'>
                     <span className="w-[20px] h-[20px] rounded-full bg-primary block radio-indicator"></span>
                 </div>
