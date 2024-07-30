@@ -80,3 +80,15 @@
 .ant-select-arrow {
     color: #053559 !important;
 }
+
+/* radio indicator */
+input:checked~label .radio-indicator {
+  opacity: 1;
+  transform: translateY(0);
+}
+input~label .radio-indicator {
+  opacity: 0;
+  transform: translateY(10%);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+/* radio indicator */
