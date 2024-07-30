@@ -9,7 +9,7 @@ import CampaignItemMobile from './CampaignItemMobile'
 export default function CampaignItem({ tabData }: { tabData: CampaignTabDataProps }) {
     return (
         <div className='w-full px-1'>
-             
+             <TableHeader headers={tabData.headers} />
             <div className=''>
                 {tabData.data.map((data: CampaignProps, index: number) => {
                     return (
