@@ -55,9 +55,10 @@ const Page = () => {
         {!activeChat ?
           <div className="hidden minDesktop:block font-medium bg-blueLight px-10 py-2 text-primary h-fit m-auto w-fit col-span-2 rounded-[20px]">
             Select a chat to start messaging
-          </div> :
+          </div>
+          :
           <div className={`col-span-2 bg-transparent h-full ${activeChat ? 'block' : 'hidden minDesktop:block'}`}>
-            <Chat { ...{ setActiveChat } } />
+            <Chat {...{ setActiveChat }} />
           </div>}
       </div>
       {/* <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>

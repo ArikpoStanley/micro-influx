@@ -1,10 +1,14 @@
-import React from "react";
+import React, { useState } from "react";
 import ChatHeaderCard from "@/messages/components/chatHeaderCard";
 import "react-chat-elements/dist/main.css";
 import { MessageBox } from "react-chat-elements";
 import ChatMessage from "./ChatMessage";
 import ChatDay from "./ChatDay";
 import UserChatMessage from "./UserChatMessage";
+
+import ReactQuill from 'react-quill';
+import 'react-quill/dist/quill.snow.css';
+
 
 const messageBoxProps: any = {
   id: "1",
@@ -90,6 +94,7 @@ export default function Chat(props: Props) {
   };
 
   const sampleDate = new Date();
+  const [value, setValue] = useState('');
 
   return (
     <div>
@@ -124,7 +129,8 @@ export default function Chat(props: Props) {
         <MessageBox {...messageBoxProps} />
         <MessageBox {...fileMessageBoxProps} />
         <MessageBox {...photoMessageBoxProps} />
-      </div>
+        <ReactQuill theme="snow" value={value} onChange={setValue} placeholder="Send a message" className="w-[500px] h-[100px] rounded-[20px] mx-10" />
+        </div>
     </div>
   );
 }
