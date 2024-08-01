@@ -38,7 +38,7 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
                     </div>
                     <div className="minDesktop:flex gap-10 mt-2">
                         <div className={`flex gap-2 items-center ${userType === 'brand' ? 'text-white' : 'text-grayish'}`}>
-                            <div>{cashIcon()}</div>
+                            <div className='ipadMiniAbove:w-6 w-3'>{cashIcon()}</div>
                             <h6 className='font-bold minDesktop:text-xl text-[13px]'>{campaign.fee}</h6>
                             <p className='text-[10px]'>(+including product samples).</p>
                         </div>
