@@ -15,15 +15,15 @@ export default function CampaignReciept({ campaign }: { campaign: CampaignProps 
 
             <div className='flex flex-col gap-4 text-[11px] fold:text-[13px] minDesktop:text-xl py-5 border-b border-[#0A72BF]'>
                 <div className='flex gap-2'>
-                    <p>Transaction ID:</p>
+                    <p className='minDesktop:text-lg'>Transaction ID:</p>
                     <p className='font-bold'>GhJkLmNpQrStUvWxYzAbCdEf</p>
                 </div>
                 <div className='flex gap-2'>
-                    <p>Transaction Method:</p>
+                    <p className='minDesktop:text-lg'>Transaction Method:</p>
                     <p className='font-bold'>Escrow</p>
                 </div>
                 <div className='flex gap-2'>
-                    <p>Transaction Date:</p>
+                    <p className='minDesktop:text-lg'>Transaction Date:</p>
                     <p className='font-bold'>12th August, 2024</p>
                 </div>
             </div>

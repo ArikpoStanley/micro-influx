@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function CampaignDetailPageBody() {
   return (
-    <div className='mt-4 minDesktop:mt-6 flex flex-col gap-6'>
+    <div className='mt-4 minDesktop:mt-6 flex flex-col gap-6 px-2 minDesktop:px-0'>
       <div>
         <h6 className='font-bold text-primary mb-2'>Campaign Goals and Objective</h6>
         <p className="text-[#0D1821] mb-1">Increase brand awareness and trust in TechGuru&apos;s latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.</p>
