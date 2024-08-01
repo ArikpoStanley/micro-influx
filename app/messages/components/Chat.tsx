@@ -5,9 +5,8 @@ import { MessageBox } from "react-chat-elements";
 import ChatMessage from "./ChatMessage";
 import ChatDay from "./ChatDay";
 import UserChatMessage from "./UserChatMessage";
+import { RichTextEditor, PasswordField } from "@/components/inputs";
 
-import ReactQuill from 'react-quill';
-import 'react-quill/dist/quill.snow.css';
 
 
 const messageBoxProps: any = {
@@ -94,7 +93,6 @@ export default function Chat(props: Props) {
   };
 
   const sampleDate = new Date();
-  const [value, setValue] = useState('');
 
   return (
     <div>
@@ -129,8 +127,10 @@ export default function Chat(props: Props) {
         <MessageBox {...messageBoxProps} />
         <MessageBox {...fileMessageBoxProps} />
         <MessageBox {...photoMessageBoxProps} />
-        <ReactQuill theme="snow" value={value} onChange={setValue} placeholder="Send a message" className="w-[500px] h-[100px] rounded-[20px] mx-10" />
+        <div className="mt-10 bg-cyan-700 w-full">
+          <RichTextEditor />
         </div>
+      </div>
     </div>
   );
 }
