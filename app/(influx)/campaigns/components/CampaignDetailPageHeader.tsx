@@ -14,7 +14,7 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
             <div className=''>
                 {userType === 'brand' ? <div className='flex justify-between items-center'>
                     <div className='w-fit'>
-                        <OpenMessageButton>Open Campaign</OpenMessageButton>
+                        <OpenMessageButton>Open Message</OpenMessageButton>
                         {/* <SquareButton text='Open Campaign' onClick={() => {
                             //TODO: implement this method
                         }} userType={userType} /> */}
@@ -53,9 +53,7 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
                 <CampaignDetailsItems userType={userType} campaign={campaign} />
             </div>
             <div className='mt-4 minDesktop:hidden'>
-                <SquareButton text='Start Campaign' userType={userType} onClick={() => {
-                    //TODO: implement this method
-                }} />
+                <OpenMessageButton>Open Message</OpenMessageButton>
             </div>
         </div>
     )
