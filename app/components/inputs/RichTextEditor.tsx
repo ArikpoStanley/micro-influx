@@ -6,10 +6,13 @@ import 'react-quill/dist/quill.snow.css';
 
 function RichTextEditor() {
     const [value, setValue] = useState('');
+    const modules = {
+        toolbar: [
+            ['bold', 'italic', 'underline', 'strike', 'link', { 'list': 'bullet' }],
+        ],
+    }
     return (
-        <div>
-            <ReactQuill value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-blueDarker placeholder:text-whiteDark rounded bg-white" />
-        </div>
+        <ReactQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-primary placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
     )
 }
 

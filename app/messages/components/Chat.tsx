@@ -13,7 +13,7 @@ const messageBoxProps: any = {
   id: "1",
   position: "left",
   type: "text",
-  title: "Message Box Title",
+  title: "Precious",
   text: "Here is a text type message box",
   notch: false,
   focus: false,
@@ -25,7 +25,7 @@ const userBoxProps: any = {
   id: "1",
   position: "right",
   type: "text",
-  title: "Message Box Title",
+  title: "Temidayo",
   text: "Here is a text type message box",
   status: "read",
   date: new Date(),
@@ -38,7 +38,7 @@ const userBoxProps: any = {
 const fileMessageBoxProps: any = {
   position: "right",
   type: "file",
-  title: "Esra",
+  title: "Victory",
   date: new Date(),
   status: "read",
   text: "Sample PDF",
@@ -58,7 +58,7 @@ const fileMessageBoxProps: any = {
 const photoMessageBoxProps: any = {
   position: "left",
   type: "photo",
-  title: "Kursat",
+  title: "Tunere",
   date: new Date(),
   status: "sent",
   data: {
@@ -95,42 +95,21 @@ export default function Chat(props: Props) {
   const sampleDate = new Date();
 
   return (
-    <div>
+    <div className="">
       <div className="pb-1 border-b bg-white rounded-tr-lg py-4 minDesktop:px-6">
         <ChatHeaderCard data={chatHeaderData} setActiveChat={props.setActiveChat} />
       </div>
-      <div className="flex flex-col space-y-2 px-4 max-h-[70vh] overflow-y-auto chat bg-[#f2f2f2]">
-        {/* Align messages to the left */}
-        {/* <ChatMessage chatData={sampleChatData} />
-        <ChatDay day={sampleDate} />
-        <UserChatMessage userMessageData={messageData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatDay day={sampleDate} />
-        <UserChatMessage userMessageData={messageData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatDay day={sampleDate} />
-        <UserChatMessage userMessageData={messageData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatDay day={sampleDate} />
-        <UserChatMessage userMessageData={messageData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatMessage chatData={sampleChatData} />
-        <ChatDay day={sampleDate} />
-        <UserChatMessage userMessageData={messageData} />
-        <ChatMessage chatData={sampleChatData} /> */}
+      <div className="flex flex-col space-y-2 px-4 py-2 max-h-[65vh] overflow-y-auto chat bg-[#f2f2f2]">
         <MessageBox {...messageBoxProps} />
         <ChatDay day={sampleDate} />
         <MessageBox {...userBoxProps} />
         <MessageBox {...messageBoxProps} />
         <MessageBox {...fileMessageBoxProps} />
         <MessageBox {...photoMessageBoxProps} />
-        <div className="mt-10 bg-cyan-700 w-full">
+      </div>
+        <div className="w-full px-5 py-3 shadow-lg rounded-br-xl bg-white">
           <RichTextEditor />
         </div>
-      </div>
     </div>
   );
 }

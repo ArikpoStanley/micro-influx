@@ -87,3 +87,13 @@
     background-color:#053559;
     border-radius: 4px;
 }
+
+
+.text-editor .ql-toolbar.ql-snow{
+  order: 1;
+  border: none;
+}
+
+.text-editor .ql-container.ql-snow{
+  border: none;
+}
