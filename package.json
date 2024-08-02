@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@ant-design/charts": "^2.1.1",
-    "@ramonak/react-progress-bar": "^5.2.0",
     "antd": "^5.18.0",
     "chart.js": "^4.4.3",
     "clsx": "^2.1.1",

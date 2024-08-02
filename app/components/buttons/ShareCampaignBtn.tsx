@@ -8,7 +8,7 @@ type Props = {
 export default function ShareCampaignBtn(props: Props) {
   return (
     <button className={`${props.userType === 'brand' ? 'bg-white text-primary' : 'bg-primary text-white'} text-[10px] flex items-center gap-1 px-3 py-2 rounded-md font-medium`}>
-        <p>ShareCampaignBtn</p>
+        <p>Share Campaign Link</p>
         <div>{shareIcon()}</div>
     </button>
   )

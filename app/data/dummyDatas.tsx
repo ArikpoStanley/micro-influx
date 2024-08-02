@@ -1,5 +1,5 @@
 import { title } from "process"
-import Finance from "../dashboard/components/Finance"
+import Finance from "@/(influx)/dashboard/components/Finance"
 import { CampaignProps, CampaignShortcutProps, CampaignTabDataProps, FinanceProps, TestimonialProps } from "../types"
 
 export const CampaignShortcuts: Array<CampaignShortcutProps> = [
