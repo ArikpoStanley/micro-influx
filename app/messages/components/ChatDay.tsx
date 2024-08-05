@@ -1,3 +1,5 @@
+import { formatDate } from "@/helpers/dates";
+
 interface DayProps {
   day: number | Date;
 }
@@ -16,16 +18,4 @@ export default function ChatDay({ day }: DayProps) {
       </div>
     </div>
   );
-}
-
-function formatDate(date: number | Date): string {
-  const today = new Date();
-  const givenDate = new Date(date);
-
-  const isToday =
-    today.getFullYear() === givenDate.getFullYear() &&
-    today.getMonth() === givenDate.getMonth() &&
-    today.getDate() === givenDate.getDate();
-
-  return isToday ? "Today" : givenDate.toLocaleDateString();
 }

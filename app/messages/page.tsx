@@ -30,7 +30,6 @@ const Page = () => {
     setIsPreviewOpen(false);
   };
 
-  console.log(activeChat);
 
   return (
     <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 h-screen'>

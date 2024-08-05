@@ -1,8 +1,11 @@
+"use client"
+import dynamic from 'next/dynamic';
 import React, { useState } from 'react'
 import ReactQuill from 'react-quill';
 import 'react-quill/dist/quill.snow.css';
-
-
+const DynamicQuill = dynamic(
+    ()=> import('react-quill')
+)
 
 function RichTextEditor() {
     const [value, setValue] = useState('');
@@ -12,7 +15,7 @@ function RichTextEditor() {
         ],
     }
     return (
-        <ReactQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-primary placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
+        <DynamicQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-primary placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
     )
 }
 
