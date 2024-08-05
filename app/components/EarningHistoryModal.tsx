@@ -226,9 +226,9 @@ export const EarningHistoryModal: React.FC<ModalProps> = ({ isOpen, onClose, chi
 //               <path
 //                 d="M1.66797 9.83463V11.168C1.66797 11.5216 1.80844 11.8607 2.05849 12.1108C2.30854 12.3608 2.64768 12.5013 3.0013 12.5013H11.0013C11.3549 12.5013 11.6941 12.3608 11.9441 12.1108C12.1942 11.8607 12.3346 11.5216 12.3346 11.168V9.83463M3.66797 5.83464L7.0013 9.16797M7.0013 9.16797L10.3346 5.83464M7.0013 9.16797V1.16797"
 //                 stroke="white"
-//                 stroke-width="1.5"
-//                 stroke-linecap="round"
-//                 stroke-linejoin="round"
+//                 strokeWidth="1.5"
+//                 strokeLinecap="round"
+//                 strokeLinejoin="round"
 //               />
 //             </svg>
 //             <div>Download Transaction Receipt</div>
