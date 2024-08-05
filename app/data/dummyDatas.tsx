@@ -674,15 +674,15 @@ export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
 
 
 export const transactionHistoryTabsData: { [key: string]: CampaignTabDataProps } = {
-    "All Campaigns": {
+    "All Transactions": {
         headers: [{ title: "Campaign Title", key: title }, { title: "Date", key: 'date' }, { title: "Status", key: 'status' }, { title: "Amount", key: 'fee' }],
-        data: Campaigns.filter(campaign => campaign.status === 'Ongoing')
+        data: Campaigns.filter(campaign => campaign.status === 'Completed')
     },
-    "Pending": {
+    "Upcoming Payments": {
         headers: [{ title: "Campaign Title", key: title }, { title: "Date", key: 'date' }, { title: "Status", key: 'status' }, { title: "Amount", key: 'fee' }],
         data: Campaigns.filter(campaign => ['Submitted', 'Approved', 'Rejected'].includes(campaign.status))
     },
-    "Completed": {
+    "Completed Transactions": {
         headers: [{ title: "Campaign Title", key: title }, { title: "Date", key: 'date' }, { title: "Status", key: 'status' }, { title: "Amount", key: 'revenue' }],
         data: Campaigns.filter(campaign => campaign.status === 'Completed')
     },
