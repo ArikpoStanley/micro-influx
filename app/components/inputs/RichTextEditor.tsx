@@ -11,7 +11,7 @@ function RichTextEditor() {
     const [value, setValue] = useState('');
     const modules = {
         toolbar: [
-            ['bold', 'italic', 'underline', 'strike', 'link', { 'list': 'bullet' }],
+            ['bold', 'italic', 'underline', 'strike', 'link', 'image', 'video', { 'list': 'bullet' }],
         ],
     }
     return (
