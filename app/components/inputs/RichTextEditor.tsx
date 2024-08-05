@@ -8,7 +8,7 @@ function RichTextEditor() {
     const [value, setValue] = useState('');
     return (
         <div>
-            <ReactQuill value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-blueDarker placeholder:text-whiteDark rounded bg-white" />
+            <ReactQuill value={value} onChange={setValue} placeholder="Send a message" className="w-full  placeholder:text-whiteDark rounded bg-white" />
         </div>
     )
 }
