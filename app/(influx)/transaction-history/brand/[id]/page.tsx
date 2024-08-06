@@ -13,10 +13,26 @@ import BrandDetailPageHeader from '../components/BrandDetailPageHeader'
 import BrandDetailPageBody from '../components/BrandDetailPageBody'
 import BrandReciept from '../components/BrandReceipt'
 import BrandDetailCard from '../components/BrandDetailCard'
+import BrandDetailCardHeader from '../components/BrandDetailCardHeader'
 
 export default function BrandDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find((campaign: CampaignProps) => campaign.id === +id);
+
+  const chatHeaderData = {
+    influencerName: "Influencer's Name",
+    niche: "Niche / Category",
+    image: "/images/campaign1.png",
+    price: "$3,500"
+  };
+
+
+  const brandfooterData = {
+    influencer: "Hired Influencers",
+    influencerNumber: "3 Influencers"
+  };
+
+
   return (
     <>
       <div className="flex justify-between items-center">
@@ -37,7 +53,21 @@ export default function BrandDetailPage() {
           <BrandDetailPageBody />
         </div>
       </div>}
-      <BrandDetailCard/>
+      <div className='flex flex-col gap-8'>
+        <div className='mt-4'>
+      <BrandDetailCardHeader data={brandfooterData}/>
+      </div>
+        <div>
+      <BrandDetailCard data={chatHeaderData}/>
+      </div>
+      <div>
+      <BrandDetailCard data={chatHeaderData}/>
+      </div>
+      <div>
+      <BrandDetailCard data={chatHeaderData}/>
+      </div>
+
+      </div>
     </>
   )
 }

@@ -21,6 +21,7 @@ const config: Config = {
         navyBlueNormal: "#0D1821",
         blueLight: "#E7F5FF",
         whiteDark: "#BFBFBF",
+        whiteDarker: "#595959",
         error: "#FF2121",
         pinkLight: "#FFEBF0",
         blueNormal: '#0D98FE',
