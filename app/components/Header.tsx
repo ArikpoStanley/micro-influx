@@ -1,3 +1,4 @@
+'use client'
 import React, { useState } from 'react'
 import Logo from './logo'
 import { usePathname } from 'next/navigation'

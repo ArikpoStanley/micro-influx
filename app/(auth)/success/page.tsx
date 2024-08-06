@@ -1,10 +1,10 @@
 import React from "react";
 import Image from 'next/image'
-import { SuccessForm } from "@/components/forms";
+import { SuccessForm } from '@/components/forms';
 
 function page() {
     return (
-        <div>
+        <>
             <header className="mb-[50px] text-center">
                 <div className="grid place-items-center">
                     <Image
@@ -24,7 +24,7 @@ function page() {
                 </p>
             </header>
             <SuccessForm />
-        </div>
+        </>
     );
 }
 

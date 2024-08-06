@@ -24,7 +24,7 @@ export default function Sidebar() {
     settings: {name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings'},
   }
   return (
-    <div className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
+    <aside className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
       <div>
         <a href="/"><Logo /></a>
         <div className='flex relative mt-6'>
@@ -66,6 +66,6 @@ export default function Sidebar() {
           <CampaignShortcut campaign={campaign} key={idx}/>
         ))}
       </div>
-    </div>
+    </aside>
   )
 }

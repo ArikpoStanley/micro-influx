@@ -34,9 +34,14 @@ const config: Config = {
         minDesktop: "1050px",
         midDesktop: "1100px",
         maxDesktop: "1300px",
+        ipadMiniAbove: '760px',
         ipadMini: { min: "768px", max: "1024px" },
         ipadAir: { min: "820px", max: "1180px" },
       },
+      fontFamily: {
+        sf: ['var(--font-sf-pro)'],
+        neue: ['var(--font-neue)'],
+      }
     },
   },
   plugins: [require("tailwind-scrollbar")],

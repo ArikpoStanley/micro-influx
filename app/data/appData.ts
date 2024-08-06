@@ -111,7 +111,7 @@ export const campaignTabNames: Array<string> = ['Ongoing Campaigns', 'Submitted 
 
 export const historyTabNames: Array<string> = ['All Campaigns', 'Pending', 'Completed']
  
-export const transactionHistoryTabNames: Array<string> = ['All Campaigns', 'Pending', 'Completed']
+export const transactionHistoryTabNames: Array<string> = ['All Transactions', 'Upcoming Payments', 'Completed Transactions']
 
 
 export const CampaignStatuses: {[key: string]: CampaignStatusProps} = {
