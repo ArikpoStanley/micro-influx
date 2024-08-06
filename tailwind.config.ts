@@ -18,14 +18,16 @@ const config: Config = {
         //******* */ This is preferred because the names are descriptive and they match what is on Figma
         blueDarker: "#053559",
         greyLight: "#E9E9E9",
+        lightGrey: "#B9B9B9",
         navyBlueNormal: "#0D1821",
         blueLight: "#E7F5FF",
         whiteDark: "#BFBFBF",
         error: "#FF2121",
         pinkLight: "#FFEBF0",
-        blueNormal: '#0D98FE',
-        pinkNormal: '#FF3366',
-        pinkDark: '#cc294f'
+        blueNormal: "#0D98FE",
+        pinkNormal: "#FF3366",
+        pinkDark: "#cc294f",
+        lightBlue: "#DBF0FF",
       },
       screens: {
         fold: "360px",
