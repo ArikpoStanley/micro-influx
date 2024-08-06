@@ -14,7 +14,7 @@ import TransactionsDetailPageHeader from '@/(influx)/transaction-history/compone
 import TransactionsDetailPageBody from '@/(influx)/transaction-history/components/TransactionsDetailPageBody'
 import TransactionsReciept from '@/(influx)/transaction-history/components/TransactionsReceipt'
 
-export default function CampaignDetailPage() {
+export default function TransactionDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find((campaign: CampaignProps) => campaign.id === +id);
   return (

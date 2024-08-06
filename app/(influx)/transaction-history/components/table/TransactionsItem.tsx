@@ -6,7 +6,7 @@ import { headers } from 'next/headers'
 import TableColumn from './TableColumn'
 import TransactionsItemMobile from '@/(influx)/transaction-history/components/table/TransactionsItemMobile'
 
-export default function TranactionsItem({ tabData }: { tabData: CampaignTabDataProps }) {
+export default function TransactionsItem({ tabData }: { tabData: CampaignTabDataProps }) {
     return (
         <div className='w-full px-1'>
              

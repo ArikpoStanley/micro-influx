@@ -14,7 +14,7 @@ import EarningsDetailPageHeader from '../components/EarningsDetailPageHeader'
 import EarningsDetailPageBody from '../components/EarningsDetailPageBody'
 import EarningsReciept from '../components/EarningsReceipt'
 
-export default function CampaignDetailPage() {
+export default function EarningsDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find((campaign: CampaignProps) => campaign.id === +id);
   return (
