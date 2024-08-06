@@ -5,8 +5,8 @@ import { Button } from "@/components/Button";
 
 import { CampaignReportsModal } from "./CampaignReportsModal";
 import { CampaignReportsPreview } from "./CampaignReportsPreview";
-import ChatList from "./components/ChatList";
-import Chat from "./components/Chat";
+import ChatList from "../../messages/components/ChatList";
+import Chat from "../../messages/components/Chat";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
 const Page = () => {
@@ -32,7 +32,7 @@ const Page = () => {
 
 
   return (
-    <main className='md:mx-auto w-full py-4 px-3 minDesktop:py-10 minDesktop:px-6 h-screen'>
+    <>
       <header className='hidden minDesktop:flex justify-between'>
         <h3 className='text-primary text-[31px] font-medium'>Chats</h3>
         <HeaderNotifBtns />
@@ -287,13 +287,8 @@ const Page = () => {
         </div>
       </CampaignReportsPreview>
 
-<<<<<<< HEAD:app/messages/page.tsx
       <Button label="for preview" onClick={openPreview} /> */}
-    </main>
-=======
-      <Button label="for preview" onClick={openPreview} />
     </>
->>>>>>> development:app/(influx)/messages/page.tsx
   );
 };
 
