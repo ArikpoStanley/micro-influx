@@ -3,6 +3,20 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  body {
+    font-family: var(--font-sf-pro);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-neue);
+  }
+}
+
 
 .sfPro-display {
   font-family: "SF Pro Display", sans-serif;
@@ -60,6 +74,17 @@
   background-clip: padding-box;
 }
 
+.self-scroll::-webkit-scrollbar {
+  width: 12px;
+}
+
+
+.self-scroll::-webkit-scrollbar-thumb {
+  background-color: #053559;
+  border: 4px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
 
 .user {
   align-self: flex-end;
@@ -95,3 +120,28 @@
 .text-editor .ql-container.ql-snow{
   border: none;
 }
+.ant-select-selector {
+    border-color: #053559 !important;
+}
+
+.ant-select-arrow {
+    color: #053559 !important;
+}
+
+/* radio indicator */
+input:checked~label .radio-indicator {
+  opacity: 1;
+  transform: translateY(0);
+}
+input:checked~label .radio-border {
+  @apply border-[1px] border-primary
+}
+input~label .radio-indicator {
+  opacity: 0;
+  transform: translateY(10%);
+  transition: opacity 0.3s ease-in-out 0.01s, transform 0.3s ease-in-out 0.01s;
+}
+input~label .radio-border {
+  @apply border-[1px] transition
+}
+/* radio indicator */

@@ -1,44 +1,70 @@
-'use client';
 
-import { Inter } from "next/font/google";
+import LocalFont from 'next/font/local'
 import "./globals.css";
-import Sidebar from "./components/Sidebar";
-import { usePathname } from "next/navigation";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import { isAuthPage } from "./helpers";
-import useShowSidebar from "./hooks/useShowSidebar";
-
-const inter = Inter({ subsets: ["latin"] });
-
+const sfPro = LocalFont({
+  src: [
+    {
+      path: './fonts/sf-pro/SF-Pro-Display-Light.otf',
+      weight: '300',
+      style: 'normal',
+    },
+    {
+      path: './fonts/sf-pro/SF-Pro-Display-Regular.otf',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: './fonts/sf-pro/SF-Pro-Display-Medium.otf',
+      weight: '500',
+      style: 'normal',
+    },
+    {
+      path: './fonts/sf-pro/SF-Pro-Display-Bold.otf',
+      weight: '700',
+      style: 'normal',
+    },
+  ],
+  variable: '--font-sf-pro',
+  fallback: ['system-ui'],
+  preload: true,
+})
+const neue = LocalFont({
+  src: [
+    {
+      path: './fonts/neue/Neue-Montreal-Light-300.otf',
+      weight: '300',
+      style: 'normal',
+    },
+    {
+      path: './fonts/neue/Neue-Montreal-Regular-400.otf',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: './fonts/neue/Neue-Montreal-Medium-500.otf',
+      weight: '500',
+      style: 'normal',
+    },
+    {
+      path: './fonts/neue/Neue-Montreal-Bold-700.otf',
+      weight: '700',
+      style: 'normal',
+    },
+  ],
+  variable: '--font-neue',
+  fallback: ['system-ui'],
+  preload: true,
+})
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const pathname = usePathname();
-  const showSidebar = useShowSidebar();
 
   return (
     <html lang="en">
-      <body className={inter.className}>
-        <div className='mx-auto w-full max-w-screen minDesktop:max-w-[1440px]'>
-          {isAuthPage(pathname) ?
-            <div className="auth-layout">
-              {children}
-            </div> :
-            showSidebar ?
-              <div className="flex justify-evenly">
-                <Sidebar />
-                <div className="overflow-y-auto max-h-screen chat scrollbar-none">{children}</div>
-              </div> :
-              <div className="pt-1 minDesktop:pt-6 px-4 minDesktop:px-10">
-                <Header />
-                {children}
-                <Footer />
-              </div>
-          }
-        </div>
+      <body className={`${sfPro.variable} ${neue.variable}`}>
+        {children}
       </body>
     </html>
   );

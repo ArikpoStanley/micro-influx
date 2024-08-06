@@ -298,15 +298,12 @@ export default function EditProfileFormInfluencer() {
             })}</div>
 
             <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
-                <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => console.log({
-                        ...personalInformation,
-                        ...accountDetails,
-                        skills: selectedSkills,
-                        socialAccounts: selectedPlatforms,
-                        audienceDemographics: selectedDemographics,
-                        previousCollaborations,
-                }) }} />
-                <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => console.log("Gigiddy") }} />
+                <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => {
+                    //TODO: implement this method
+                } }} />
+                <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => {
+                    //TODO: implement this method
+                } }} />
             </div>
 
 
