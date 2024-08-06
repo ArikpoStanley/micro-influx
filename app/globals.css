@@ -61,6 +61,9 @@
 }
 
 
+.user {
+  align-self: flex-end;
+}
 .chats  .rce-mbox {
   background-color: #E7F5FF;
 }
@@ -70,20 +73,25 @@
   background-color: #FFFFFF;
 }
 
-.chats.rce-container-mbox {
-  overflow-x: unset;
-}
+
 
 
 .overflow-x-unset.rce-container-mbox {
   overflow-x: unset;
-}
-
-.photo  .rce-mbox {
-  background-color: #E7F5FF;
+  max-width: 380px;
 }
 
 .chat-list .rce-citem-body--bottom-status span {
     background-color:#053559;
     border-radius: 4px;
+}
+
+
+.text-editor .ql-toolbar.ql-snow{
+  order: 1;
+  border: none;
+}
+
+.text-editor .ql-container.ql-snow{
+  border: none;
 }
