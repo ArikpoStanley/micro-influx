@@ -6,11 +6,15 @@ import { Button } from "@/components/Button";
 import { CampaignReportsModal } from "./CampaignReportsModal";
 import { CampaignReportsPreview } from "./CampaignReportsPreview";
 import { BrandReportsModal } from "./BrandReportsModal";
+import { BrandCampaignModal } from "./BrandCampaignModal";
+import { BrandSuccessModal } from "./BrandSuccessModal";
 
 const Page = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
   const [isBrandModalOpen, setBrandModalOpen] = useState(false);
+  const [isCampaignModalOpen, setCampaignModalOpen] = useState(false);
+  const [isSuccessModalOpen, setSuccessModalOpen] = useState(false);
 
   const openModal = () => {
     setIsModalOpen(true);
@@ -36,8 +40,21 @@ const Page = () => {
     setBrandModalOpen(false);
   };
 
-  
+  const openCampaignModal = () => {
+    setCampaignModalOpen(true);
+  };
 
+  const closeCampaignModal = () => {
+    setBrandModalOpen(false);
+  };
+
+  const openSuccessModal = () => {
+    setSuccessModalOpen(true);
+  };
+
+  const closeSuccessModal = () => {
+    setSuccessModalOpen(false);
+  };
 
   return (
     <>
@@ -87,7 +104,7 @@ const Page = () => {
 
       <Button label="submit report" onClick={openModal} />
 
-      <CampaignReportsPreview isOpen={isPreviewOpen} onClose={closePreview}>
+      <CampaignReportsPreview isOpen={isPreviewOpen} onClose={closeBrandModal}>
         <div className="flex flex-col gap-1">
           <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-lg gap-4'>
             <div className="w-full -mx-4 -my-3">
@@ -260,8 +277,7 @@ const Page = () => {
                 type="fill"
                 onClick={() => {
                   //TODO: implement this method
-                }
-                }
+                }}
               />
             </div>
           </div>
@@ -270,8 +286,7 @@ const Page = () => {
 
       <Button label="for preview" onClick={openPreview} />
 
-
-      <BrandReportsModal isOpen={isPreviewOpen} onClose={closePreview}>
+      <BrandReportsModal isOpen={isBrandModalOpen} onClose={closePreview}>
         <div className="flex flex-col gap-1">
           <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-lg gap-4'>
             <div className="w-full -mx-4 -my-3">
@@ -438,15 +453,36 @@ const Page = () => {
               </div>
             </div>
 
-            <div className="mt-4">
-              <Button
-                label="Submit Report"
-                type="fill"
-                onClick={() => {
-                  //TODO: implement this method
-                }
-                }
-              />
+            <div className=" mt-2 flex gap-2 flex-col-reverse items-center md:flex-row md:gap-2">
+              <div className="hidden w-full md:block">
+                <Button
+                  label="Keep Campaign Active"
+                  type="white"
+                  onClick={() => {
+                    //TODO: implement this method
+                  }}
+                />
+              </div>
+
+              <div className="w-full md:hidden">
+                <Button
+                  label="Keep Campaign Active"
+                  type="link"
+                  onClick={() => {
+                    //TODO: implement this method
+                  }}
+                />
+              </div>
+
+              <div className="w-full">
+                <Button
+                  label="Complete Campaign"
+                  type="fill"
+                  onClick={() => {
+                    //TODO: implement this method
+                  }}
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -454,6 +490,118 @@ const Page = () => {
 
       <Button label="for brand" onClick={openBrandModal} />
 
+      <BrandCampaignModal isOpen={isCampaignModalOpen} onClose={closePreview}>
+        <div className="flex flex-col items-center text-center">
+          <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
+            <Image
+              src="/images/warning.png"
+              alt="Background Image"
+              layout="fill"
+              objectFit="cover"
+              quality={100}
+            />
+          </div>
+
+          <div className="font-bold text-xl mb-1 text-blueDarker">
+            Complete Campaign Confirmation
+          </div>
+
+          <div className="w-full text-whiteDarker leading-6 break-words font-normal text-base">
+            Are you sure you want to complete this campaign? Completing the
+            campaign will bring it to an end. All ongoing activities and
+            analytics associated with it will be finalized. Collaborators and
+            influencers associated with this campaign will be notified, and
+            analytics data for this campaign will no longer be accessible.
+          </div>
+
+          <div className="mt-4 w-full flex flex-col-reverse gap-2 items-center md:flex-row md:gap-2">
+            <div className="hidden w-full md:block">
+              <Button
+                label="Cancel"
+                type="white"
+                onClick={() => {
+                  //TODO: implement this method
+                }}
+              />
+            </div>
+
+            <div className="w-full md:hidden">
+              <Button
+                label="Cancel Campaign"
+                type="link"
+                onClick={() => {
+                  //TODO: implement this method
+                }}
+              />
+            </div>
+
+            <div className="w-full">
+              <Button
+                label="Approve"
+                type="fill"
+                onClick={() => {
+                  //TODO: implement this method
+                }}
+              />
+            </div>
+          </div>
+        </div>
+      </BrandCampaignModal>
+
+      <Button label="for campaign" onClick={openCampaignModal} />
+
+
+
+      <BrandSuccessModal isOpen={isSuccessModalOpen} onClose={closePreview}>
+  <div className="flex flex-col items-center text-center p-4">
+    <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
+      <Image
+        src="/images/verified.png"
+        alt="Background Image"
+        layout="fill"
+        objectFit="cover"
+        quality={100}
+      />
+    </div>
+
+    <div className="font-bold text-xl mb-1 text-blueDarker">
+      Campaign Successfully Completed
+    </div>
+
+    <div className="w-full text-whiteDarker leading-6 break-words font-normal text-base mb-4">
+      Are you sure you want to complete this campaign? Completing the
+      campaign will bring it to an end. All ongoing activities and
+      analytics associated with it will be finalized. Collaborators and
+      influencers associated with this campaign will be notified, and
+      analytics data for this campaign will no longer be accessible.
+    </div>
+
+    <div className="mt-4 w-full flex flex-col-reverse gap-2 items-center md:w-72 md:flex-row md:gap-2">
+      <div className="hidden w-full md:block">
+        <Button
+          label="Approve"
+          type="fill"
+          onClick={() => {
+            //TODO: implement this method
+          }}
+        />
+      </div>
+
+      <div className="w-full md:hidden">
+        <Button
+          label="Approve"
+          type="fill"
+          onClick={() => {
+            //TODO: implement this method
+          }}
+        />
+      </div>
+    </div>
+  </div>
+</BrandSuccessModal>
+
+
+      <Button label="success" onClick={openSuccessModal} />
     </>
   );
 };
