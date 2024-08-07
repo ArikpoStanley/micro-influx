@@ -6,7 +6,7 @@ import SquareButton from '@/components/buttons/OpenMessageBtn'
 import BrandStatus from './BrandStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
-import TransactionsDetailsItems from '@/(influx)/transaction-history/components/TransactionsDetailsPageItems'
+import BrandDetailsItems from './BrandDetailsItems'
 
 export default function BrandDetailPageHeader({ campaign }: { campaign: CampaignProps }) {
     return (
@@ -35,13 +35,13 @@ export default function BrandDetailPageHeader({ campaign }: { campaign: Campaign
                         </div>
 
                         <div className="hidden minDesktop:block">
-                            <TransactionsDetailsItems campaign={campaign} />
+                            <BrandDetailsItems campaign={campaign} />
                         </div>
                     </div>
                 </div>
             </div>
             <div className="minDesktop:hidden mt-1">
-                <TransactionsDetailsItems campaign={campaign} />
+                <BrandDetailsItems campaign={campaign} />
             </div>
             <div className='mt-4 minDesktop:hidden'>
                 <SquareButton text="" onClick={() => {}}/>

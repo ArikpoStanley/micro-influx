@@ -19,13 +19,13 @@ export default function TableColumn({
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <div className="flex flex-col gap-4">
           <a
-            href={`/transaction-history/${data.id}`}
+            href={`/transaction-history/influencer/${data.id}`}
             className="text-primary font-bold text-base leading-6"
           >
             {data.title}
           </a>
           <a
-            href={`/transaction-history/${data.id}`}
+            href={`/transaction-history/influencer/${data.id}`}
             className="text-grayish font-normal text-base"
           >
             {data.title}

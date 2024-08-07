@@ -7,12 +7,12 @@ import { Campaigns } from '@/data/dummyDatas'
 import { useParams } from 'next/navigation'
 import { CampaignProps } from '@/types'
 import SquareButton from '@/components/buttons/OpenMessageBtn'
-import TransactionsStatus from '../../transaction-history/components/TransactionsStatus'
+import TransactionsStatus from '@/(influx)/transaction-history/influencer/components/TransactionsStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
-import TransactionsDetailPageHeader from '@/(influx)/transaction-history/components/TransactionsDetailPageHeader'
-import TransactionsDetailPageBody from '@/(influx)/transaction-history/components/TransactionsDetailPageBody'
-import TransactionsReciept from '@/(influx)/transaction-history/components/TransactionsReceipt'
+import TransactionsDetailPageHeader from '@/(influx)/transaction-history/influencer/components/TransactionsDetailPageHeader'
+import TransactionsDetailPageBody from '@/(influx)/transaction-history/influencer/components/TransactionsDetailPageBody'
+import TransactionsReciept from '@/(influx)/transaction-history/influencer/components/TransactionsReceipt'
 
 export default function TransactionDetailPage() {
   const { id } = useParams();
