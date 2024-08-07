@@ -1,20 +1,23 @@
+"use client"
 import CampaignRender from '@/(influx)/campaigns/components/CampaignRender';
-import CampaignItem from '@/(influx)/campaigns/components/table/CampaignItem';
-import { campaignTabsData } from '@/data/dummyDatas';
-import { Campaigns } from '@/data/dummyDatas';
+import { CampaignProps, CampaignTabDataProps } from '@/types';
 import React, { useEffect, useRef, useState } from 'react';
 
-
+type CampaignData = {
+    [key: string]: CampaignTabDataProps
+}
 interface TabProps {
     tabs: string[];
+    renderTableTab?: (props: CampaignTabDataProps) => JSX.Element,
+    renderSavedTab?: (props: CampaignProps[]) => JSX.Element,
+    tabData: CampaignData
 }
 
-export default function Tab({ tabs }: TabProps) {
+export default function Tab({ tabs, renderTableTab, tabData, renderSavedTab }: TabProps) {
     const [activeTab, setActiveTab] = useState<number>(0);
     const [hrPosition, setHrPosition] = useState(0);
     const [hrWidth, setHrWidth] = useState(0);
     const tabsContainerRef = useRef(null);
-
     const handleTabClick = (index: number) => {
         setActiveTab(index);
     };
@@ -41,18 +44,18 @@ export default function Tab({ tabs }: TabProps) {
                 {tabs.map((tab, index) => (
                     <li
                         key={index}
-                        className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-transparent font-semibold rounded-md transition' : 'text-grayish'} text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 flex-shrink-0 relative`}
+                        className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-transparent font-semibold rounded-md transition-all' : 'text-grayish'} text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 relative`}
                         onClick={() => handleTabClick(index)}
-                    > 
+                    >
                         <p>{tab}</p>
                     </li>
                 ))}
-                <hr className={`absolute bottom-0 left-0 border-primary border-[1.5px] transition-transform duration-400 delay-100 ease-in hidden minDesktop:block`}
+                <hr className={`absolute bottom-0 left-0 border-primary border-[1.5px] transition-transform duration-300 ease-out hidden minDesktop:block`}
                     style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
                 />
             </ul>
             <div className='w-full mt-4'>
-                {tabs[activeTab] === 'Saved' ? <CampaignRender campaigns={campaignTabsData[tabs[activeTab]].data} /> : <CampaignItem tabData={campaignTabsData[tabs[activeTab]]} />}
+                {tabs[activeTab] === 'Saved' ? (renderSavedTab && renderSavedTab(tabData[tabs[activeTab]].data)) : (renderTableTab && renderTableTab(tabData[tabs[activeTab]]))}
             </div>
         </div>
     );

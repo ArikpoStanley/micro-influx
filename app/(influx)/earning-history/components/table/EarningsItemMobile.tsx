@@ -14,7 +14,7 @@ export default function EarningsItemMobile({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="flex gap-20 minDesktop:hidden items-center  border-t py-5">
+    <div className="flex gap-20 minDesktop:hidden items-center justify-between  border-t py-5">
       <div>
         <div className="flex gap-2 ">
           
