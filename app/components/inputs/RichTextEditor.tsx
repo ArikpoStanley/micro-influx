@@ -3,8 +3,9 @@ import dynamic from 'next/dynamic';
 import React, { useState } from 'react'
 import ReactQuill from 'react-quill';
 import 'react-quill/dist/quill.snow.css';
+import { FaTelegramPlane } from "react-icons/fa";
 const DynamicQuill = dynamic(
-    ()=> import('react-quill')
+    () => import('react-quill')
 )
 
 function RichTextEditor() {
@@ -15,7 +16,12 @@ function RichTextEditor() {
         ],
     }
     return (
-        <DynamicQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-primary placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
+        <div className='flex'>
+            <DynamicQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-blueDarker placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
+            <FaTelegramPlane className='h-8 w-8 hover:cursor-pointer self-end text-blueDarker ' />
+        </div>
+
+
     )
 }
 
