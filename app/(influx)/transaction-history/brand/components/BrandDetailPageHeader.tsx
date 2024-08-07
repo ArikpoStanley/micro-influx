@@ -3,17 +3,17 @@ import { cashIcon, shareIcon } from '@/helpers/svgs'
 import React from 'react'
 import { CampaignProps } from '@/types'
 import SquareButton from '@/components/buttons/OpenMessageBtn'
-import TransactionsStatus from '@/(influx)/transaction-history/components/TransactionsStatus'
+import BrandStatus from './BrandStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
-import TransactionsDetailsItems from '@/(influx)/transaction-history/components/TransactionsDetailsPageItems'
+import BrandDetailsItems from './BrandDetailsItems'
 
-export default function TransactionsDetailPageHeader({ campaign }: { campaign: CampaignProps }) {
+export default function BrandDetailPageHeader({ campaign }: { campaign: CampaignProps }) {
     return (
         <div className='border-b pb-6'>
             <div className=''>
                 <div className='flex justify-between items-center'>
-                    <TransactionsStatus status={CampaignStatuses[campaign.status.toLowerCase()]} />
+                    <BrandStatus status={CampaignStatuses[campaign.status.toLowerCase()]} />
                     <p className='text-[10px] minDesktop:text-[13px]'>Posted {campaign.posted}</p>
                 </div>
             </div>
@@ -35,13 +35,13 @@ export default function TransactionsDetailPageHeader({ campaign }: { campaign: C
                         </div>
 
                         <div className="hidden minDesktop:block">
-                            <TransactionsDetailsItems campaign={campaign} />
+                            <BrandDetailsItems campaign={campaign} />
                         </div>
                     </div>
                 </div>
             </div>
             <div className="minDesktop:hidden mt-1">
-                <TransactionsDetailsItems campaign={campaign} />
+                <BrandDetailsItems campaign={campaign} />
             </div>
             <div className='mt-4 minDesktop:hidden'>
                 <SquareButton text="" onClick={() => {}}/>

@@ -1,7 +1,7 @@
 import CampaignChannels from '@/components/CampaignChannels'
 import React from 'react'
 
-export default function TransactionsDetailPageBody() {
+export default function BrandDetailPageBody() {
   return (
     <div className='mt-4 minDesktop:mt-6 flex flex-col gap-6'>
       <div>
@@ -45,3 +45,8 @@ export default function TransactionsDetailPageBody() {
     </div>
   )
 }
+
+
+
+
+
