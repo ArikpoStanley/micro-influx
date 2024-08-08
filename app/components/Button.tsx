@@ -14,7 +14,8 @@ export const Button = ({label, onClick, type='fill'}:ButttonProps) => {
   const typeCss = {
     fill: 'bg-primary text-white',
     outline: 'bg-transparent text-primary border-[1px] border-primary',
-    white: 'bg-white text-primary border-[1px] border-primary'
+    white: 'bg-white text-primary border-[1px] border-primary',
+    link: 'text-blueNormal',
   }
 
   const buttonCss = `
