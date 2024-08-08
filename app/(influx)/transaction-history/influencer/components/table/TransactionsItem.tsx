@@ -4,7 +4,7 @@ import { CampaignProps, CampaignTabDataProps } from '@/types'
 import Image from 'next/image'
 import { headers } from 'next/headers'
 import TableColumn from './TableColumn'
-import TransactionsItemMobile from '@/(influx)/transaction-history/components/table/TransactionsItemMobile'
+import TransactionsItemMobile from '@/(influx)/transaction-history/influencer/components/table/TransactionsItemMobile'
 
 export default function TransactionsItem({ tabData }: { tabData: CampaignTabDataProps }) {
     return (

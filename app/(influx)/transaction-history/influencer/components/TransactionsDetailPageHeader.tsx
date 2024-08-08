@@ -3,10 +3,10 @@ import { cashIcon, shareIcon } from '@/helpers/svgs'
 import React from 'react'
 import { CampaignProps } from '@/types'
 import SquareButton from '@/components/buttons/OpenMessageBtn'
-import TransactionsStatus from '@/(influx)/transaction-history/components/TransactionsStatus'
+import TransactionsStatus from '@/(influx)/transaction-history/influencer/components/TransactionsStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
-import TransactionsDetailsItems from '@/(influx)/transaction-history/components/TransactionsDetailsPageItems'
+import TransactionsDetailsItems from '@/(influx)/transaction-history/influencer/components/TransactionsDetailsPageItems'
 
 export default function TransactionsDetailPageHeader({ campaign }: { campaign: CampaignProps }) {
     return (
