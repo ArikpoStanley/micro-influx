@@ -16,9 +16,9 @@ function RichTextEditor() {
         ],
     }
     return (
-        <div className='flex'>
+        <div className='flex relative'>
             <DynamicQuill modules={modules} value={value} onChange={setValue} placeholder="Send a message" className="w-full border border-blueDarker placeholder:text-whiteDark rounded bg-white flex flex-col text-editor" />
-            <FaTelegramPlane className='h-8 w-8 hover:cursor-pointer self-end text-blueDarker relative right-[45px] bottom-2' />
+            <FaTelegramPlane className='h-8 w-8 hover:cursor-pointer self-end text-blueDarker absolute right-[20px] bottom-2' />
         </div>
     )
 }
