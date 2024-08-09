@@ -1,5 +1,5 @@
 import { Button } from "@/components/Button";
-import { SignupAsForm } from "@/components/forms";
+import { SignupAsForm } from "@/components/Forms";
 import { TextField } from "@/components/TextField";
 import React from "react";
 

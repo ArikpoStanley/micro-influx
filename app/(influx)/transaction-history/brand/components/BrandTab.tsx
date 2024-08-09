@@ -1,5 +1,5 @@
-import TransactionsRender from "@/(influx)/transaction-history/components/TransactionsRender";
-import TransactionsItem from "@/(influx)/transaction-history/components/table/TransactionsItem";
+import BrandRender from "./BrandRender";
+import BrandItem from "./table/BrandItem";
 import { transactionHistoryTabsData } from "@/data/dummyDatas";
 import { Campaigns } from "@/data/dummyDatas";
 import React, { useEffect, useRef, useState } from "react";
@@ -8,7 +8,7 @@ interface TabProps {
   tabs: string[];
 }
 
-export default function TransactionTab({ tabs }: TabProps) {
+export default function BrandTab({ tabs }: TabProps) {
   const [activeTab, setActiveTab] = useState<number>(0);
   const [hrPosition, setHrPosition] = useState(0);
   const [hrWidth, setHrWidth] = useState(0);
@@ -56,10 +56,16 @@ export default function TransactionTab({ tabs }: TabProps) {
         />
       </ul>
       <div className="w-full mt-4">
+        <div className="hidden minDesktop:grid grid-cols-5 gap-2 justify-between items-center text-[13px] px-6 py-4 border-t-[0.2px] border-b-[2px]">
+          <div className="font-normal text-base leading-6 col-span-2">Campaign Title</div>
+          <div className="font-normal text-base leading-6">Date</div>
+          <div className="font-normal text-base leading-6">Status</div>
+          <div className="font-normal text-base leading-6">Amount</div>
+        </div>
         {tabs[activeTab] === "Saved" ? (
-          <TransactionsRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />
+          <BrandRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />
         ) : (
-          <TransactionsItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
+          <BrandItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
         )}
       </div>
     </div>

@@ -1,6 +1,6 @@
-import EarningsRender from "../../earning-history/components/EarningsRender";
-import EarningsItem from "../../earning-history/components/table/EarningsItem";
-import { historyTabsData } from "@/data/dummyDatas";
+import TransactionsRender from "./TransactionsRender";
+import TransactionsItem from "./table/TransactionsItem";
+import { transactionHistoryTabsData } from "@/data/dummyDatas";
 import { Campaigns } from "@/data/dummyDatas";
 import React, { useEffect, useRef, useState } from "react";
 
@@ -8,7 +8,7 @@ interface TabProps {
   tabs: string[];
 }
 
-export default function EarningTab({ tabs }: TabProps) {
+export default function TransactionTab({ tabs }: TabProps) {
   const [activeTab, setActiveTab] = useState<number>(0);
   const [hrPosition, setHrPosition] = useState(0);
   const [hrWidth, setHrWidth] = useState(0);
@@ -63,9 +63,9 @@ export default function EarningTab({ tabs }: TabProps) {
           <div className="font-normal text-base leading-6">Amount</div>
         </div>
         {tabs[activeTab] === "Saved" ? (
-          <EarningsRender campaigns={historyTabsData[tabs[activeTab]].data} />
+          <TransactionsRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />
         ) : (
-          <EarningsItem tabData={historyTabsData[tabs[activeTab]]} />
+          <TransactionsItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
         )}
       </div>
     </div>

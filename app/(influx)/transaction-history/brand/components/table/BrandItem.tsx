@@ -4,9 +4,9 @@ import { CampaignProps, CampaignTabDataProps } from '@/types'
 import Image from 'next/image'
 import { headers } from 'next/headers'
 import TableColumn from './TableColumn'
-import TransactionsItemMobile from '@/(influx)/transaction-history/components/table/TransactionsItemMobile'
+import BrandItemMobile from './BrandItemMobile'
 
-export default function TranactionsItem({ tabData }: { tabData: CampaignTabDataProps }) {
+export default function BrandItem({ tabData }: { tabData: CampaignTabDataProps }) {
     return (
         <div className='w-full px-1'>
              
@@ -15,7 +15,7 @@ export default function TranactionsItem({ tabData }: { tabData: CampaignTabDataP
                     return (
                         <div key={index} className=''>
                             <TableColumn data={data} headers={tabData.headers} />
-                            <TransactionsItemMobile data={data} headers={tabData.headers} />
+                            <BrandItemMobile data={data} headers={tabData.headers} />
                         </div>
                     )
                 })}
