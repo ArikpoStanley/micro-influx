@@ -46,7 +46,7 @@ export default function ChatHeaderCard({
       </div>
 
       <div className="w-36 hidden minDesktop:block">
-        <Button label="Submit Report" onClick={showModal}/>
+        <Button label="Submit Report" onClick={showModal} />
       </div>
       <div className="block minDesktop:hidden">
         <button className="text-primary" onClick={showModal}>
