@@ -154,11 +154,11 @@ export default function Chat(props: Props) {
 
           <div>
             <div className="flex font-medium text-base text-blueDarker leading-6 tracking-tighter mb-2">
-              <div className="hidden sm:block">Add Attachements</div>
+              <div className="hidden sm:block sm:mt-1">Add Attachements</div>
 
-              <div className="sm:hidden">Add Attachement(s)</div>
+              <div className="mt-1 sm:hidden">Add Attachement(s)</div>
             </div>
-            <div className="flex justify-center w-[132px] h-[132px] items-center border-2 rounded-lg border-blueDarker text-3xl text-blueDarker cursor-pointer">
+            <div className="flex justify-center w-[100px] h-[100px] items-center border-2 rounded-lg border-blueDarker text-3xl text-blueDarker cursor-pointer">
               +
             </div>
             <div className="mt-4">
@@ -173,7 +173,7 @@ export default function Chat(props: Props) {
           </div>
         </div>
       </CampaignReportsModal>
-        
+    
 
         
       </div>
