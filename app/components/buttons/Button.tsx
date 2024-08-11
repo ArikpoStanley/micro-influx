@@ -3,9 +3,9 @@ import React, { ButtonHTMLAttributes } from 'react'
 import { cn } from '@/helpers/utility'
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
-    className?: string
-    children: string
-    variant?: 'blue' | 'white' | 'pink' | 'disabled'
+    className?: string,
+    children: React.ReactNode,
+    variant?: 'blue' | 'white' | 'pink' | 'disabled',
 }
 
 function Button({ children, className, variant = 'blue', ...props }: ButtonProps) {
