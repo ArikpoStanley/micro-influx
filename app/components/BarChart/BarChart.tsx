@@ -46,12 +46,12 @@ export const data = {
   datasets: [
     {
       label: 'Total Payout',
-      data: labels.map(() => faker.datatype.number({ min: 0, max: 1000 })),
+      data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
       backgroundColor: '#0D98FE',
     },
     {
       label: 'Total Fund in Escrow',
-      data: labels.map(() => faker.datatype.number({ min: 0, max: 1000 })),
+      data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
       backgroundColor: '#0A72BF',
     },
   ],
