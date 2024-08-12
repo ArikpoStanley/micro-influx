@@ -13,7 +13,7 @@ export type MessageOwner = {
   id: string,
 }
 export type MessageContent = {
-  date: Date,
+  date: Date | string,
   text: string,
   uri?: string,
 }

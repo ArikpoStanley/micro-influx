@@ -1,4 +1,4 @@
-import { LogInForm } from '@/components/forms';
+import { LogInForm } from '@/components/Forms';
 import React from "react";
 
 function page() {
