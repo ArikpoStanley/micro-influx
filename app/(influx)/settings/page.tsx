@@ -7,8 +7,8 @@ import Image from "next/image";
 
 function page() {
     return (
-        <main className='flex gap-12'>
-            <aside className='w-2/5'>
+        <section className='flex gap-12'>
+            <aside className='md:w-2/5'>
                 <Heading className='text-[18px]'>Settings</Heading>
                 {/* settings container */}
                 <div>
@@ -29,7 +29,7 @@ function page() {
                     ))}
                 </div>
             </aside>
-            <aside className='w-3/5 bg-white shadow-lg '>
+            <aside className='md:w-3/5 bg-white shadow-lg hidden md:block'>
                 <div className='py-4 border-b border-whiteDark px-6'>
                     <Heading className='text-lg font-medium'>Account Settings</Heading>
                     <p className='text-whiteDarker font-normal text-base'>New Message: Message Content...New Message: Message</p>
@@ -163,7 +163,7 @@ function page() {
                 </div>
 
             </aside>
-        </main>
+        </section>
     )
 }
 
