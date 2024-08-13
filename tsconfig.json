@@ -17,9 +17,9 @@
         "name": "next"
       }
     ],
+    "baseUrl": "app/",
     "paths": {
-      "@/*": ["./app/*"],
-      "@/components/*": ["./app/components/*"]
+      "@/*": ["./*"],
     },
     "target": "es2015",
   },
