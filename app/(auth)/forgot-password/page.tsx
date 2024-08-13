@@ -1,4 +1,4 @@
-import { ForgotPasswordForm } from '@/components/Forms';
+import  ForgotPasswordForm  from '@/components/Forms/ForgotPasswordForm';
 import React from "react";
 
 function page() {
