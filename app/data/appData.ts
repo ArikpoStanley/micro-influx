@@ -91,7 +91,7 @@ export const SidebarPages: Array<string> = [
 
   export const socialIcons: Array<SocialIconProps> = [
     {name: 'Facebook', imagePath: '/images/facebook.png', url: 'https://www.facebook.com'},
-    {name: 'X', imagePath: '/images/X.png', url: 'https://www.x.com'},
+    {name: 'X', imagePath: '/images/x.png', url: 'https://www.x.com'},
     {name: 'Instagram', imagePath: '/images/instagram.png', url: 'https://www.instagram.com'},
     {name: 'LinkedIn', imagePath: '/images/linkedin.png', url: 'https://www.linkedin.com'},
   ]
