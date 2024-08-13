@@ -18,7 +18,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./app/*"]
+      "@/*": ["./app/*"],
+      "@/components/*": ["./app/components/*"]
     },
     "target": "es2015",
   },
