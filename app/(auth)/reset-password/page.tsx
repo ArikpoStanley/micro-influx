@@ -1,4 +1,4 @@
-import  ResetPasswordForm  from '@/components/Forms/ResetPasswordForm';
+import  ResetPasswordForm  from '@/components/forms/ResetPasswordForm';
 import React from "react";
 
 function page() {

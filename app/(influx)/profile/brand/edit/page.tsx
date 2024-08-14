@@ -4,7 +4,7 @@ import React from 'react'
 import EditProfileHeader from '../../components/EditProfileHeader'
 import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
 import EditProfileSideInfo from '../../components/EditProfileSideInfo'
-import EditProfileFormBrand from '@/components/Forms/EditProfileFormBrand'
+import EditProfileFormBrand from '@/components/forms/EditProfileFormBrand'
 import { tailedBackArrow } from '@/helpers/svgs'
 import { useRouter } from 'next/navigation'
 
