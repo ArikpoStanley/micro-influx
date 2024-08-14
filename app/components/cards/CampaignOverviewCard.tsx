@@ -3,7 +3,28 @@ import CustomLink from '../texts/CustomLink'
 import Button from '@/components/buttons/Button'
 import Label from '@/components/texts/Label'
 
+
+
 function CampaignOverviewCard() {
+
+    const campaignDetails = [
+        {
+            number: 123,
+            detail: 'Active'
+        },
+        {
+            number: 20,
+            detail: 'Under Review'
+        },
+        {
+            number: 395,
+            detail: 'Completed'
+        },
+        {
+            number: 65,
+            detail: 'Deleted'
+        },
+    ]
     return (
         <div className='bg-white p-6 rounded-[16px] shadow-sm text-blueDarker'>
             <div className='flex justify-between border-b py-4 mb-6'>
@@ -20,7 +41,19 @@ function CampaignOverviewCard() {
                     </div>
                     <Label className='py-[10px] px-4 text-sm w-1/2' variant='blueDarker'>437 Submitted Applications</Label>
                 </div>
-                <div className='w-1/2'>
+                <div className='w-1/2 flex flex-col'>
+                    <div className='flex justify-end'>
+                        <Label className='px-1 py-2 w-[45%]'>638 campaigns in total</Label>
+                    </div>
+                    <div className='flex justify-end mt-9'>
+                        {campaignDetails.map((item, idx) => (
+                            <div key={idx} className='flex flex-col mr-4 items-center'>
+                                <p className='text-2xl font-medium'>{item.number}</p>
+                                <p className='text-base font-normal'>{item.detail}</p>
+                            </div>
+                        ))}
+                    </div>
+
 
                 </div>
 

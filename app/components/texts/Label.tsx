@@ -7,7 +7,7 @@ type LabelProps = {
     variant?: 'blueLight' | 'blueDarker' | 'pinkLight' | 'cyanLight',
 }
 
-function Label({ children, className, variant }: LabelProps) {
+function Label({ children, className, variant='blueLight' }: LabelProps) {
     return (
         <div className={cn('py-[6px] px-3 rounded-lg flex justify-center items-center text-center text-base', {
             "bg-blueDarker text-white": variant === 'blueDarker',
