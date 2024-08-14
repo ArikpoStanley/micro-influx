@@ -10,7 +10,7 @@ export default function RootLayout({
   return (
     <div className='mx-auto w-full max-w-screen minDesktop:max-w-[1440px] flex'>
       <Sidebar />
-      <main className='px-2 minDesktop:mx-auto w-full py-4 minDesktop:py-10 ipadMiniAbove:px-6 bg-[#FAFAFAnp] overflow-y-auto minDesktop:max-h-screen self-scroll'>
+      <main className='px-2 minDesktop:mx-auto w-full py-4 minDesktop:py-10 ipadMiniAbove:px-6 bg-[#FAFAFA] overflow-y-auto minDesktop:max-h-screen self-scroll'>
         {children}
       </main>
     </div>
