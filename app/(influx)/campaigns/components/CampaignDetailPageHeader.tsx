@@ -13,12 +13,13 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
         <div className={`border-b pb-6 ${userType === 'brand' ? 'bg-[url("/images/financialOverviewBG.png")] text-white rounded-2xl py-5 px-5' : ''}`}>
             <div className=''>
                 {userType === 'brand' ? <div className='flex justify-between items-center'>
-                    <div className='w-fit'>
-                        <OpenMessageButton>Open Message</OpenMessageButton>
+                    <div>
+                        <OpenMessageButton>Open Campaign</OpenMessageButton>
+                        </div>
                         {/* <SquareButton text='Open Campaign' onClick={() => {
                             //TODO: implement this method
                         }} userType={userType} /> */}
-                    </div>
+                
                     <button className='text-[10px] minDesktop:text-[13px] flex items-center gap-1'>Show More Details <span>{downArrowIcon()}</span></button>
                 </div> : <div className='flex justify-between items-center'>
                     <CampaignStatus status={CampaignStatuses[campaign.status.toLowerCase()]} />
