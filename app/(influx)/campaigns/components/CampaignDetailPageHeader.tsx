@@ -7,6 +7,9 @@ import CampaignStatus from '../components/CampaignStatus'
 import { CampaignStatuses } from '@/data/appData'
 import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
 import CampaignDetailsItems from './CampaignDetailsItems'
+import { Button } from '@/components/buttons'
+
+
 
 export default function CampaignDetailPageHeader({ campaign, userType }: { campaign: CampaignProps, userType?: "brand" | "influencer" }) {
     return (
@@ -54,7 +57,10 @@ export default function CampaignDetailPageHeader({ campaign, userType }: { campa
                 <CampaignDetailsItems userType={userType} campaign={campaign} />
             </div>
             <div className='mt-4 minDesktop:hidden'>
-                <OpenMessageButton>Open Message</OpenMessageButton>
+                <Button variant='white' >
+                  Open Message
+                </Button>    
+                
             </div>
         </div>
     )
