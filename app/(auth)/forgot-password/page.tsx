@@ -1,4 +1,4 @@
-import  ForgotPasswordForm  from '@/components/Forms/ForgotPasswordForm';
+import  ForgotPasswordForm  from '@/components/influx-forms/ForgotPasswordForm';
 import React from "react";
 
 function page() {
