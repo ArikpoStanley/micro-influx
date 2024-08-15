@@ -6,7 +6,7 @@ interface OpenMessageButtonProps {
 
 export  function OpenMessageButton({ children }: OpenMessageButtonProps) {
   return (
-    <div className='bg-primary flex items-center justify-center border border-white text-white py-3 px-6 rounded-lg'>
+    <div className='bg-primary flex items-center justify-center border w-[] minDesktop:h-[34px] minDesktop:w-[134px] border-white text-white py-3 px-6 rounded-lg minDesktop:text-nowrap'>
       {children}
     </div>
   );
