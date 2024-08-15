@@ -43,7 +43,7 @@ const HomeBrandCard = ({ image, dotPosition = 'top-left', dotSize = 15, customCl
       <div ref={cardRef} className="flex flex-col gap-3 text-primary font-sf text-[10px] campaign-card">
         <div className="flex justify-between">
           <p className='font-medium'>Ongoing Campaign</p>
-          <div className="px-3 py-1 rounded-full bg-[#B4DFFF]">Brand</div>
+          <div className="px-3 py-1 rounded-full bg-[#B4DFFF] hover:bg-primary hover:text-white transition-all ease-out hover:animate-pulse">Brand</div>
         </div>
         <div className="text">
           <h2 className='font-bold text-[15px]'>Social Rave 2.0</h2>

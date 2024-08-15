@@ -20,9 +20,13 @@ const HomeInfluencerCard = ({ image, dotPosition = 'top-left', dotSize = 15, cus
     },
   ]
 
+  const dottedCardVariants = {
+    visible:  ({ opacity: 1, y: 0, transition: { duration: 1, ease: 'easeInOut', delay: 7 } }),
+    hidden: { opacity: 0, y: -10 },
+  }
 
   return (
-    <motion.div>
+    
     <DottedCard dotPosition={dotPosition} dotColor={'green'} dotSize={dotSize} customClassName={`w-[280px] ${customClassName}`} >
       <div className="top flex justify-between">
         <div className="influencer flex gap-2 items-center">
@@ -55,7 +59,6 @@ const HomeInfluencerCard = ({ image, dotPosition = 'top-left', dotSize = 15, cus
         })}
       </div>
     </DottedCard>
-    </motion.div>
   )
 }
 

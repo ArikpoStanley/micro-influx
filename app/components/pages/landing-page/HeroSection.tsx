@@ -84,7 +84,7 @@ const HeroMan = () => {
     </svg>
     <div className="bg"></div>
     <div className="image relative w-[100%] h-[100%]">
-      <Image fill objectFit='cover' src='/images/landing_page/hero_man.png' alt='micro influx hero' />
+      <Image priority fill objectFit='cover' src='/images/landing_page/hero_man.png' alt='micro influx hero' />
     </div>
     <div className="bg-white"></div>
   </div>

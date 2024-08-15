@@ -1,3 +1,5 @@
+'use client'
+import { motion } from 'framer-motion'
 import Image from 'next/image'
 import React from 'react'
 import SocialIcon from './socialIcon'
@@ -6,6 +8,10 @@ import { languageIcon } from '@/helpers/svgs'
 import { languages, legals } from '@/data/appData'
 
 export default function Footer() {
+    const socialVariants = {
+        animate: (i: number) => ({ opacity: 1, y: 0, transition: { delay: i * 0.1 } }),
+        hidden: { opacity: 0, y: 5 },
+    }
     return (
         <div className='mt-28'>
             <div className='minDesktop:grid grid-cols-2 mb-12 gap-8'>
@@ -13,7 +19,11 @@ export default function Footer() {
                     <h3 className='text-[31px] minDesktop:text-[40px] font-black w-fit mb-2 text-blueNormal'>Micro-Influx</h3>
                     <p className='text-whiteDarker '>Influencers, showcase your unique style and achievements with personalized profiles that highlight your reach, engage</p>
                     <div className='flex gap-2 my-14 minDesktop:mt-9'>
-                        {socialIcons.map((icon, idx) => (<SocialIcon icon={icon} key={idx} />))}
+                        {socialIcons.map((icon, idx) => (
+                            <motion.div variants={socialVariants} initial={'hidden'} custom={idx} whileInView={'animate'} whileHover={{ scale: 1.2 }} key={idx}>
+                                <SocialIcon icon={icon} />
+                            </motion.div>
+                        ))}
                     </div>
                 </div>
                 <div className='w-full'>

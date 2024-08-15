@@ -273,3 +273,30 @@ input~label .radio-border {
 .hero-images {
   perspective: 1px;
 }
+
+.dotted-card {
+  animation: dropDotted 0.5s ease-in-out 2 alternate;
+}
+
+@keyframes dropDotted {
+  100% {
+    transform: translateY(-5px);
+  }
+}
+
+.dotted-card:nth-child(1){
+  animation-delay: 3s;
+}
+.dotted-card:nth-child(2){
+  animation-delay: 0.7s;
+}
+.dotted-card:nth-child(3){
+  animation-delay: 1s;
+}
+.dotted-card:nth-child(4){
+  animation-delay: 1.3s;
+}
+.dotted-card:nth-child(5){
+  animation-delay: 1.9s;
+}
+
