@@ -6,7 +6,7 @@ import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
 import EditProfileSideInfo from '../../components/EditProfileSideInfo'
 import { tailedBackArrow } from '@/helpers/svgs'
 import { useRouter } from 'next/navigation'
-import EditProfileFormInfluencer from '@/components/forms/EditProfileFormInfluencer'
+import EditProfileFormInfluencer from '@/components/influx-forms/EditProfileFormInfluencer'
 
 export default function ProfieEditPage() {
   const router = useRouter();
