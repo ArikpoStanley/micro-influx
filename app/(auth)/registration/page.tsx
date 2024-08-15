@@ -1,4 +1,4 @@
-import  SignupAsForm  from '@/components/forms/SignupAsForm'
+import  SignupAsForm  from '@/components/influx-forms/SignupAsForm'
 import React from "react";
 import Logo from '@/components/logo'
 

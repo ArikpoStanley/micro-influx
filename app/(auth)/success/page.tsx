@@ -1,6 +1,6 @@
 import React from "react";
 import Image from 'next/image'
-import  SuccessForm  from '@/components/forms/SuccessForm';
+import  SuccessForm  from '@/components/influx-forms/SuccessForm';
 
 function page() {
     return (
