@@ -1,18 +1,22 @@
-import React from 'react'
-import DashboardHeader from '../components/DashboardHeader'
-import FinancialOverview from '../components/FinancialOverview'
-import ProfileInfo from '../components/ProfileInfo'
-import ExploreCampaignsSection from '../ExploreCampaignsSection'
+'use client'
 
-export default function Dashboard() {
+import React from 'react'
+import CampaignOverviewCard from '../../../components/cards/CampaignOverviewCard'
+import StatSection from '../../../components/StatSection'
+import FavouriteInfluencersSection from '../../../components/FavouriteInfluencersSection'
+import InfluencerReviewSection from '../../../components/InfluencerReviewSection'
+
+export default function ProfiePage() {
   return (
     <>
-      <DashboardHeader />
-      <div className='hidden lg:grid grid-cols-3 py-4 gap-4'>
-        <FinancialOverview />
-        <ProfileInfo />
+      <CampaignOverviewCard />
+      <div className='minDesktop:grid grid-cols-3 gap-4'>
+        <StatSection />
+        <FavouriteInfluencersSection />
       </div>
-      <ExploreCampaignsSection />
+      <div className='minDesktop:grid grid-cols-3 gap-4'>
+        <InfluencerReviewSection />
+      </div>
     </>
   )
 }
