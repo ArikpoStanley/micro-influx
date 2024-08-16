@@ -35,7 +35,7 @@ export default function HeroSection() {
   }
   return (
     <motion.div variants={baseVariants} initial="hidden" animate="visible" className='relative mt-5'>
-      <div className="hero-images relative">
+      <div className="hero-images relative ipadMiniAbove:h-[60vh]">
         <motion.div variants={avatarVariant} initial="hidden" animate="visible" custom={3}>
           <DottedAvatar imageSrc={`${rootLandingPageImageSrc}/circle-1.jpeg`} customClassName='hero_circle_right hero_circle' />
         </motion.div>
@@ -48,13 +48,13 @@ export default function HeroSection() {
           <HeroMan />
         </motion.div>
 
-        <HomeInfluencerCard dotPosition='bottom-right' image={`${rootLandingPageImageSrc}/ric_home.png`} customClassName="hero-left_influencer hero_influencer" />
+        <HomeInfluencerCard dotPosition='bottom-right' image={`${rootLandingPageImageSrc}/ric_home.png`} customClassName="hero-left_influencer hero_influencer ipadMiniAbove:flex ipadMiniAbove:flex-col" />
 
-        <HomeInfluencerCard dotPosition='top-left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_influencer hero_influencer" />
+        <HomeInfluencerCard dotPosition='top-left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_influencer hero_influencer ipadMiniAbove:flex ipadMiniAbove:flex-col" />
 
-        <HomeBrandCard dotPosition='top-right' position='right' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-left_brand hero_brand" />
+        <HomeBrandCard dotPosition='top-right' position='right' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-left_brand hero_brand tablet:flex tablet:flex-col tablet:top-[200px]" />
 
-        <HomeBrandCard dotPosition='bottom-left' position='left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_brand hero_brand" />
+        <HomeBrandCard dotPosition='bottom-left' position='left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_brand hero_brand tablet:flex tablet:flex-col tablet:top-[20px]" />
 
         <StatsCard customClassName='stats-left hero_stats' count={1}>
           <YoutubeIconColored />
@@ -76,7 +76,7 @@ export default function HeroSection() {
 }
 
 const HeroMan = () => {
-  return <div className="hero_man">
+  return <div className="hero_man ipadMiniAbove:w-[600px] ipadMiniAbove:h-[610px] w-[400px] h-[400px]">
     <svg width='0' height='0' xmlns="http://www.w3.org/2000/svg">
       <clipPath id="hero">
         <path d="M255.916 80.9025C278.896 88.1567 303.44 84.0248 326.896 89.5539C353.565 95.8404 377.358 108.792 403.853 115.775C455.548 129.401 532.067 104.22 558.608 150.628C581.887 191.331 500.156 227.51 494.367 274.041C488.735 319.312 563.178 377.765 526.908 405.436C479.807 441.371 411.476 374.971 352.668 382.147C326.834 385.299 314.035 415.769 295.182 433.711C261.187 466.063 241.636 541.845 195.897 531.345C149.674 520.734 178.711 434.385 146.497 399.58C122.613 373.774 66.6012 398.732 46.4724 369.9C27.109 342.166 46.1964 302.355 56.0217 269.988C64.2226 242.972 104.512 225.518 98.6869 197.892C84.7807 131.941 -20.9335 84.6249 3.70844 21.89C23.2715 -27.9149 109.619 25.2236 161.721 37.4147C195.767 45.3808 222.573 70.3774 255.916 80.9025Z" />

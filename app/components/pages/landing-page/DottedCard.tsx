@@ -31,7 +31,7 @@ const DottedCard = ({ dotPosition = 'top-left', dotColor = 'green', dotSize = 15
 
 
   return (
-    <div className={cn('bg-[#65E4F51A] flex flex-col p-3 relative text-primary font-sf gap-2 rounded dotted-card', customClassName)} {...rest}>
+    <div className={cn('bg-[#65E4F51A] p-3 relative text-primary font-sf gap-2 rounded dotted-card hidden', customClassName)} {...rest}>
       {children}
       <div className={`dot absolute ${dotPosition}`} style={dotPositionStyle}>
         <ColoredDot color={dotColor} size={dotSize} />
