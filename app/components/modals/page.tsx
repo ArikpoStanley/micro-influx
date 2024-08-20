@@ -17,6 +17,7 @@ const Page = () => {
   const [isSuccessModalOpen, setSuccessModalOpen] = useState(false);
 
   const openModal = () => {
+    console.log('opening modal');
     setIsModalOpen(true);
   };
 
@@ -58,49 +59,7 @@ const Page = () => {
 
   return (
     <>
-      <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal}>
-        <div className="flex flex-col gap-1">
-          <div className="font-normal text-xs text-[#595959] leading-5 mb-4">
-            Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
-            justo scelerisque donec venenatis.
-          </div>
-
-          <label
-            htmlFor="report"
-            className="block text-base font-medium text-primary mb-2"
-          >
-            Campaign Report
-          </label>
-          <textarea
-            name="report"
-            id="report"
-            cols={30}
-            rows={5}
-            className="w-full p-2 border-[0.5px] border-whiteDark rounded-lg resize-none placeholder:text-xs placeholder:font-normal placeholder:leading-5"
-            placeholder="Enter your Campaign Report here"
-          ></textarea>
-
-          <div>
-            <div className="flex font-medium text-base text-blueDarker leading-6 tracking-tighter mb-2">
-              <div className="hidden sm:block">Add Attachements</div>
-
-              <div className="sm:hidden">Add Attachement(s)</div>
-            </div>
-            <div className="flex justify-center w-[132px] h-[132px] items-center border-2 rounded-lg border-blueDarker text-3xl text-blueDarker cursor-pointer">
-              +
-            </div>
-            <div className="mt-4">
-              <Button
-                label="Submit Report"
-                type="fill"
-                onClick={() => {
-                  //TODO: implement this method
-                }}
-              />
-            </div>
-          </div>
-        </div>
-      </CampaignReportsModal>
+      <CampaignReportsModal isOpen={isModalOpen} onClose={closeModal} />
 
       <Button label="submit report" onClick={openModal} />
 
@@ -553,52 +512,52 @@ const Page = () => {
 
 
       <BrandSuccessModal isOpen={isSuccessModalOpen} onClose={closePreview}>
-  <div className="flex flex-col items-center text-center p-4">
-    <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
-      <Image
-        src="/images/verified.png"
-        alt="Background Image"
-        layout="fill"
-        objectFit="cover"
-        quality={100}
-      />
-    </div>
+        <div className="flex flex-col items-center text-center p-4">
+          <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
+            <Image
+              src="/images/verified.png"
+              alt="Background Image"
+              layout="fill"
+              objectFit="cover"
+              quality={100}
+            />
+          </div>
 
-    <div className="font-bold text-xl mb-1 text-blueDarker">
-      Campaign Successfully Completed
-    </div>
+          <div className="font-bold text-xl mb-1 text-blueDarker">
+            Campaign Successfully Completed
+          </div>
 
-    <div className="w-full text-whiteDarker leading-6 break-words font-normal text-base mb-4">
-      Are you sure you want to complete this campaign? Completing the
-      campaign will bring it to an end. All ongoing activities and
-      analytics associated with it will be finalized. Collaborators and
-      influencers associated with this campaign will be notified, and
-      analytics data for this campaign will no longer be accessible.
-    </div>
+          <div className="w-full text-whiteDarker leading-6 break-words font-normal text-base mb-4">
+            Are you sure you want to complete this campaign? Completing the
+            campaign will bring it to an end. All ongoing activities and
+            analytics associated with it will be finalized. Collaborators and
+            influencers associated with this campaign will be notified, and
+            analytics data for this campaign will no longer be accessible.
+          </div>
 
-    <div className="mt-4 w-full flex flex-col-reverse gap-2 items-center md:w-72 md:flex-row md:gap-2">
-      <div className="hidden w-full md:block">
-        <Button
-          label="Approve"
-          type="fill"
-          onClick={() => {
-            //TODO: implement this method
-          }}
-        />
-      </div>
+          <div className="mt-4 w-full flex flex-col-reverse gap-2 items-center md:w-72 md:flex-row md:gap-2">
+            <div className="hidden w-full md:block">
+              <Button
+                label="Approve"
+                type="fill"
+                onClick={() => {
+                  //TODO: implement this method
+                }}
+              />
+            </div>
 
-      <div className="w-full md:hidden">
-        <Button
-          label="Approve"
-          type="fill"
-          onClick={() => {
-            //TODO: implement this method
-          }}
-        />
-      </div>
-    </div>
-  </div>
-</BrandSuccessModal>
+            <div className="w-full md:hidden">
+              <Button
+                label="Approve"
+                type="fill"
+                onClick={() => {
+                  //TODO: implement this method
+                }}
+              />
+            </div>
+          </div>
+        </div>
+      </BrandSuccessModal>
 
 
       <Button label="success" onClick={openSuccessModal} />

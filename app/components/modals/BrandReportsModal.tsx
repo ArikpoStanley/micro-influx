@@ -1,6 +1,6 @@
 // src/components/Modal.tsx
-'use client'
-import React, { ReactNode, useEffect } from 'react';
+'use client';
+import React, { ReactNode, useEffect, useRef } from 'react';
 import ReactDOM from 'react-dom';
 
 interface ModalProps {
@@ -10,7 +10,9 @@ interface ModalProps {
 }
 
 export const BrandReportsModal: React.FC<ModalProps> = ({ isOpen, onClose, children }) => {
+    const ref = useRef<HTMLElement>();
     useEffect(() => {
+        ref.current = document.body;
         if (isOpen) {
             document.body.style.overflow = 'hidden';
         } else {
@@ -25,7 +27,7 @@ export const BrandReportsModal: React.FC<ModalProps> = ({ isOpen, onClose, child
     if (!isOpen) {
         return null;
     }
-
+    if(!ref.current) return null;
     return ReactDOM.createPortal(
         <div className="fixed inset-0 bg-gray-800 bg-opacity-50 flex items-center justify-center z-50" onClick={onClose}>
             <div
@@ -45,7 +47,7 @@ export const BrandReportsModal: React.FC<ModalProps> = ({ isOpen, onClose, child
                 </div>
             </div>
         </div>,
-        document.body
+        ref.current
     );
 };
 
