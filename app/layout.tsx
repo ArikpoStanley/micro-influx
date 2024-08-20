@@ -65,6 +65,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${sfPro.variable} ${neue.variable}`}>
         {children}
+        <div id="modal"></div>
       </body>
     </html>
   );
