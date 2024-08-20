@@ -29,6 +29,8 @@ const config: Config = {
         pinkNormal: "#FF3366",
         pinkDark: "#cc294f",
         lightBlue: "#DBF0FF",
+        cyanLight: "#EAF9F8",
+        cyanNormal: "#259D92",
       },
       screens: {
         fold: "360px",
@@ -41,9 +43,9 @@ const config: Config = {
         ipadAir: { min: "820px", max: "1180px" },
       },
       fontFamily: {
-        sf: ['var(--font-sf-pro)'],
-        neue: ['var(--font-neue)'],
-      }
+        sf: ["var(--font-sf-pro)"],
+        neue: ["var(--font-neue)"],
+      },
     },
   },
   plugins: [require("tailwind-scrollbar")],
