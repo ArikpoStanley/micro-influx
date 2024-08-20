@@ -44,7 +44,7 @@ export default function Tab({ tabs, renderTableTab, tabData, renderSavedTab }: T
                 {tabs.map((tab, index) => (
                     <li
                         key={index}
-                        className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-transparent font-semibold rounded-md transition-all' : 'text-grayish'} text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 relative`}
+                        className={`${activeTab === index ? 'text-white minDesktop:text-primary bg-primary minDesktop:bg-transparent font-semibold rounded-md transition-all' : 'text-grayish'} text-sm minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 relative whitespace-nowrap`}
                         onClick={() => handleTabClick(index)}
                     >
                         <p>{tab}</p>
