@@ -12,8 +12,8 @@ export default function RootLayout({
     return (
         <html lang="en">
             <body className={inter.className}>
-                <main className="min-h-screen w-full justify-between grid md:grid-cols-2">
-                    <div className="md:px-20 px-4 py-[56px] bg-white">
+                <main className="min-h-screen w-full justify-between grid grid-cols-1 md:grid-cols-2">
+                    <div className="md:px-20 px-4 py-[56px] w-full">
                         {children}
                     </div>
                     <div className=" md:flex flex-col hidden relative">
