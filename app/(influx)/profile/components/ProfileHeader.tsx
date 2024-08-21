@@ -6,11 +6,6 @@ import Image from 'next/image'
 export default function ProfileHeader() {
     return (
         <div className=''>
-            <header className='hidden minDesktop:flex justify-between'>
-                <h3 className='text-primary text-[31px] font-medium'>My Profile</h3>
-                <HeaderNotifBtns />
-            </header>
-
             {/* Mobile Header */}
             <header className='pr-1'>
                 <div className='minDesktop:hidden flex justify-between'>
