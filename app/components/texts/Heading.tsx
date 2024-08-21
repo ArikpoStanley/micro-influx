@@ -1,14 +1,14 @@
-import React from 'react'
+import React, { ReactNode } from 'react'
 import { twMerge } from 'tailwind-merge'
 
 type HeadingProps = {
-    children: string,
+    children: ReactNode,
     className?: string
 }
 
 function Heading({ children, className }: HeadingProps) {
     return (
-        <p className={twMerge("font-bold sfPro-display text-blueDarker text-2xl ", className)}>{children}</p>
+        <p className={twMerge("font-medium sfPro-display text-blueDarker text-[25px] ", className)}>{children}</p>
     )
 }
 

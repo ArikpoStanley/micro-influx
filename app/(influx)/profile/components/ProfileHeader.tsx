@@ -5,7 +5,7 @@ import Image from 'next/image'
 
 export default function ProfileHeader() {
     return (
-        <div className=''>
+        <div className='bg-white'>
             {/* Mobile Header */}
             <header className='pr-1'>
                 <div className='minDesktop:hidden flex justify-between'>
@@ -24,7 +24,7 @@ export default function ProfileHeader() {
                 <div className='minDesktop:flex justify-between items-end px-6'>
                     <div className='mt-16 minDesktop:mt-[85px] font-medium'>
                         <div className='flex items-center gap-2'>
-                            <h6 className='text-xl minDesktop:text-2xl'>Michael Adebayo</h6>
+                            <h6 className='text-xl minDesktop:text-2xl'>Michael John</h6>
                             <div>{verifiedIcon()}</div>
                         </div>
                         <div className='flex gap-4 items-center text-[13px] minDesktop:text-base mt-1'>
