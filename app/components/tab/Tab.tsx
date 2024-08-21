@@ -40,7 +40,7 @@ export default function Tab({ tabs, renderTableTab, tabData, renderSavedTab }: T
 
     return (
         <div className='tabs-container' ref={tabsContainerRef}>
-            <ul className='flex gap-2 minDesktop:gap-14 overflow-x-auto scrollbar-none relative'>
+            <ul className='flex gap-2 overflow-x-auto scrollbar-none relative'>
                 {tabs.map((tab, index) => (
                     <li
                         key={index}
