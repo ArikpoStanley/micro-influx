@@ -18,7 +18,7 @@ const config: Config = {
         blueish: "#E7F5FF",
         //***** */ correct naming convention
         //******* */ This is preferred because the names are descriptive and they match what is on Figma
-        blueDarker: "#053559",
+        blueDarker: "#053559", 
         greyLight: "#E9E9E9",
         lightGrey: "#B9B9B9",
         navyBlueNormal: "#0D1821",
