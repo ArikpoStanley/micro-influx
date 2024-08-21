@@ -1,8 +1,8 @@
-import React, { ReactNode } from 'react'
+import React from 'react'
 import { twMerge } from 'tailwind-merge'
 
 type HeadingProps = {
-    children: ReactNode,
+    children: string,
     className?: string
 }
 
