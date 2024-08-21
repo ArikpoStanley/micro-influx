@@ -18,7 +18,7 @@ export default function ProfiePage() {
         <ProfileHeader editOption={false} />
       </div>
       <div className=''>
-        <InfluencerReviewSection />s
+        <InfluencerReviewSection />
       </div>
     </>
   )
