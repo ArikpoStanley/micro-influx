@@ -10,7 +10,7 @@ function ForgotPasswordForm() {
             <div className="flex flex-col gap-[4px]">
                 <InputField label="Email*" placeholder="Enter your email" />
             </div>
-            <Button>Reset Password</Button>
+            <Button className='text-lightBlue'>Reset Password</Button>
             <div className='grid place-content-center mt-4'>
                 <CustomLink href={ROUTES.LOGIN}>Back to Log In</CustomLink>
             </div>
