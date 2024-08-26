@@ -8,7 +8,7 @@ type HeadingProps = {
 
 function Heading({ children, className }: HeadingProps) {
     return (
-        <p className={twMerge("font-bold sfPro-display text-blueDarker text-2xl ", className)}>{children}</p>
+        <p className={twMerge("font-medium sfPro-display text-blueDarker text-[25px] ", className)}>{children}</p>
     )
 }
 

@@ -1,4 +1,4 @@
-@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -17,9 +17,8 @@
   }
 }
 
-
 .sfPro-display {
-  font-family: "SF Pro Display", sans-serif;
+  font-family: 'SF Pro Display', sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -61,11 +60,9 @@
   flex-shrink: 0;
 }
 
-
 .chat::-webkit-scrollbar {
   width: 12px;
 }
-
 
 .chat::-webkit-scrollbar-thumb {
   background-color: #053559;
@@ -78,7 +75,6 @@
   width: 12px;
 }
 
-
 .self-scroll::-webkit-scrollbar-thumb {
   background-color: #053559;
   border: 4px solid transparent;
@@ -89,17 +85,13 @@
 .user {
   align-self: flex-end;
 }
-.chats  .rce-mbox {
-  background-color: #E7F5FF;
+.chats .rce-mbox {
+  background-color: #e7f5ff;
 }
 
-
-.user  .rce-mbox {
-  background-color: #FFFFFF;
+.user .rce-mbox {
+  background-color: #ffffff;
 }
-
-
-
 
 .overflow-x-unset.rce-container-mbox {
   overflow-x: unset;
@@ -107,42 +99,41 @@
 }
 
 .chat-list .rce-citem-body--bottom-status span {
-    background-color:#053559;
-    border-radius: 4px;
+  background-color: #053559;
+  border-radius: 4px;
 }
 
-
-.text-editor .ql-toolbar.ql-snow{
+.text-editor .ql-toolbar.ql-snow {
   order: 1;
   border: none;
 }
 
-.text-editor .ql-container.ql-snow{
+.text-editor .ql-container.ql-snow {
   border: none;
 }
 .ant-select-selector {
-    border-color: #053559 !important;
+  border-color: #053559 !important;
 }
 
 .ant-select-arrow {
-    color: #053559 !important;
+  color: #053559 !important;
 }
 
 /* radio indicator */
-input:checked~label .radio-indicator {
+input:checked ~ label .radio-indicator {
   opacity: 1;
   transform: translateY(0);
 }
-input:checked~label .radio-border {
-  @apply border-[1px] border-primary
+input:checked ~ label .radio-border {
+  @apply border-[1px] border-primary;
 }
-input~label .radio-indicator {
+input ~ label .radio-indicator {
   opacity: 0;
   transform: translateY(10%);
   transition: opacity 0.3s ease-in-out 0.01s, transform 0.3s ease-in-out 0.01s;
 }
-input~label .radio-border {
-  @apply border-[1px] transition
+input ~ label .radio-border {
+  @apply border-[1px] transition;
 }
 /* radio indicator */
 
@@ -298,3 +289,20 @@ input~label .radio-border {
   animation-delay: 1.9s;
 }
 
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.75);
+  z-index: 9;
+}
+
+.modal {
+  top: 10%;
+  z-index: 10;
+  position: absolute;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}

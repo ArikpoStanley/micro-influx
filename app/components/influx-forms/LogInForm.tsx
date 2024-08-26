@@ -25,7 +25,7 @@ function SignInForm() {
                     </div>
                 </div>
                 <div className="mt-10">
-                    <Button>Login </Button>
+                    <Button className='text-lightBlue'>Login </Button>
                 </div>
             </div>
             <div className="w-full text-center">

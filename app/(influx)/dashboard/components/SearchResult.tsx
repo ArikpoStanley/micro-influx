@@ -16,12 +16,12 @@ export default function SearchResult(props: Props) {
     return (
         <div className='flex justify-between items-center my-4'>
            {props.userType === 'brand' ? 
-           <div className='hidden flex items-center w-1/2 h-full gap-4'>
+           <div className='hidden minDesktop:flex items-center w-1/2 h-full gap-4'>
                <SearchBar2 />
                <FilterBtn />
            </div> : <div>Search Results <span className='font-medium text-primary'>432 Blog Posts</span> Campaigns</div>}
             <div className='flex items-center gap-4'>
-                <div className='hidden flex justify-between items-center gap-2'>
+                <div className='hidden minDesktop:flex justify-between items-center gap-2'>
                     <p className='text-[13px] fold:text-base'>Sort by:</p>
                     <CategoryDropdownBtn />
                 </div>
