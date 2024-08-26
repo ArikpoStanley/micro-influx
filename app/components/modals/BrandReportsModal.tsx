@@ -1,7 +1,11 @@
-// src/components/Modal.tsx
-'use client';
-import React, { ReactNode, useEffect, useRef } from 'react';
-import ReactDOM from 'react-dom';
+// // src/components/Modal.tsx
+"use client";
+import React, { ReactNode, useEffect, useRef } from "react";
+import ReactDOM from "react-dom";
+import ModalWrapper from "./BaseModal";
+import Image from "next/image";
+import { Button } from "@/components/Button";
+
 
 interface ModalProps {
     isOpen?: boolean;
@@ -50,26 +54,4 @@ export const BrandReportsModal: React.FC<ModalProps> = ({ isOpen, onClose, child
         ref.current
     );
 };
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 

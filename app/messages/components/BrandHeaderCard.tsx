@@ -44,6 +44,7 @@ export default function BrandHeaderCard({
 
       <div className="w-[185px] hidden minDesktop:block">
         <Button label="Preview Campaign Report" onClick={showModal} />
+        
       </div>
       <div className="block minDesktop:hidden">
         <button className="text-primary" onClick={showModal}>
