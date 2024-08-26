@@ -2,7 +2,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
+html {
+  scroll-behavior: smooth;
+}
 @layer base {
   body {
     font-family: var(--font-sf-pro);
@@ -324,8 +326,7 @@ input ~ label .radio-border {
   .hero-left_brand,
   .hero-right_brand,
   .hero-left_influencer,
-  .hero-right_influencer
-   {
+  .hero-right_influencer {
     display: none;
   }
   .stats-right {
@@ -350,7 +351,7 @@ input ~ label .radio-border {
     bottom: 0px;
     left: 10px;
   }
-  .hero_circle_right{
+  .hero_circle_right {
     right: 120px;
     top: 130px;
   }
@@ -359,7 +360,6 @@ input ~ label .radio-border {
     top: unset;
     bottom: 300px;
     z-index: 3;
-
   }
   .hero-section {
     margin-top: 0;

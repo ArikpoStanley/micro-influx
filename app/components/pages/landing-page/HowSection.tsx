@@ -13,7 +13,7 @@ export default function HowSection() {
     hidden: { opacity: 0, y: 8 },
 }
   return (
-    <div className='minDesktop:grid grid-cols-2 items-center max-w-full'>
+    <div className='minDesktop:grid grid-cols-2 items-center max-w-full' id="how-it-works">
       <Image src="/images/howImg.png" alt="How it works" width={700} height={561} className='minDesktop:-ml-10 mb-20 minDesktop:mb-0' />
       <div className='minDesktop:max-w-[400px] mx-auto text-center minDesktop:text-start'>
         <h3 className='text-primary font-normal text-3xl midDesktop:text-4xl mb-8'>How It Works</h3>
