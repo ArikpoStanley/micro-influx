@@ -112,7 +112,7 @@ export default function EditProfileFormInfluencer() {
                 </div>
 
                 <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Active Accounts</h6>
-                <p className='text-[13px] font-medium'>Select your Active Accounts</p>
+                <p className='text-base font-normal text-navyBlueNormal'>Select your Active Accounts</p>
                 <div className='flex gap-2 flex-wrap'>
                     {socialPlatforms.map((platform, index) => (
                         <button onClick={() => {
