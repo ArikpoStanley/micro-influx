@@ -27,7 +27,7 @@ export default function MobileSideMenu({ links, setShowMenu, showMenu }: { links
             <button onClick={() => setShowMenu(false)}>{closeMenu()}</button>
             <div className="text-center flex flex-col gap-4">
                 {links.map((link, idx) => (
-                    <a className={`${link.active ? 'text-white' : 'text-[#BFBFBF]'} block text-xl font-medium`} href={link.path} key={idx}>{link.name}</a>
+                    <a className={`${link.active ? 'text-white' : 'text-[#BFBFBF]'} block text-xl font-medium`} href={link.path} key={idx} onClick={() => setShowMenu(false)}>{link.name}</a>
                 ))}
             </div>
             <div className='w-full flex flex-col gap-2'>

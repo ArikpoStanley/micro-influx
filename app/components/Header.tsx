@@ -14,8 +14,8 @@ export default function Header() {
 
     const links: Array<LinkProps> = [
         { name: 'Home', path: '/', active: pathname === '/' },
-        { name: 'How it Works', path: '/how-it-works', active: pathname === '/how-it-works' },
-        {name: 'Contact Us', path: '/contact-us', active: pathname === '/contact-us'}
+        { name: 'How it Works', path: '#how-it-works', active: pathname === '/how-it-works' },
+        {name: 'Contact Us', path: '#contact-us', active: pathname === '/contact-us'}
     ];
 
     const authOptions: Array<ButtonOptionProps> = [
@@ -28,7 +28,7 @@ export default function Header() {
             <Logo />
             <button onClick={() => setShowMenu(!showMenu)} className='minDesktop:hidden'>{hamburgerMenu()}</button>
             <MobileSideMenu links={links} setShowMenu={setShowMenu} showMenu={showMenu} />
-            <div className='hidden minDesktop:flex gap-8 xl:gap-10'>
+            <div className='hidden minDesktop:flex gap-8 xl:gap-10 font-thin'>
                 {links.map((link, idx) => (
                     <a className={link.active ? 'text-primary font-semibold' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
                 ))}

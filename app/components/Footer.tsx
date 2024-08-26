@@ -13,7 +13,7 @@ export default function Footer() {
         hidden: { opacity: 0, y: 5 },
     }
     return (
-        <div className='mt-28'>
+        <div className='mt-28' id='contact-us'>
             <div className='minDesktop:grid grid-cols-2 mb-12 gap-8'>
                 <div className='w-full ipadMiniAbove:max-w-[300px]'>
                     <h3 className='text-[31px] minDesktop:text-[40px] font-black w-fit mb-2 text-blueNormal'>Micro-Influx</h3>
