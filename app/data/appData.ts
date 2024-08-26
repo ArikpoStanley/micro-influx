@@ -115,7 +115,7 @@ export const transactionHistoryTabNames: Array<string> = ['All Transactions', 'U
 
 
 export const CampaignStatuses: {[key: string]: CampaignStatusProps} = {
-  ongoing: {title: 'Ongoing Campaign', styles: 'bg-blueish text-[#0D98FE]'},
+  ongoing: {title: 'Ongoing Campaign', styles: 'bg-blueLight text-primary'},
   completed: {title: 'Completed', styles: 'bg-blueish text-primary'},
   approved: {title: 'Approved Campaign', styles: 'bg-[#EAF9F8] text-[#259D92]'},
   rejected: {title: 'Rejected Campaign', styles: 'bg-[#FFEBF0] text-[#FF2121]'},

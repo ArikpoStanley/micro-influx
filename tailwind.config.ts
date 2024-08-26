@@ -8,6 +8,8 @@ const config: Config = {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+        "auth-sidebar-gradient":
+          "linear-gradient(180deg, rgba(39, 38, 38, 0.00) 8.33%, #171717 100%)",
       },
       colors: {
         primary: "#053559",
@@ -16,7 +18,7 @@ const config: Config = {
         blueish: "#E7F5FF",
         //***** */ correct naming convention
         //******* */ This is preferred because the names are descriptive and they match what is on Figma
-        blueDarker: "#053559",
+        blueDarker: "#053559", 
         greyLight: "#E9E9E9",
         lightGrey: "#B9B9B9",
         navyBlueNormal: "#0D1821",
