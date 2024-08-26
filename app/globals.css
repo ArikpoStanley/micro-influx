@@ -137,6 +137,156 @@ input ~ label .radio-border {
 }
 /* radio indicator */
 
+.hero-left_influencer {
+  top: 150px;
+  left: 90px;
+  position: absolute;
+}
+.hero-right_influencer {
+  top: 375px;
+  right: 30px;
+  position: absolute;
+}
+.hero-left_brand {
+  top: 405px;
+  left: 20px;
+  position: absolute;
+}
+.hero-images {
+  height: 90vh;
+  width: 100%;
+  position: relative;
+}
+.hero-right_brand {
+  top: 40px;
+  right: 13px;
+  position: absolute;
+}
+.hero_man {
+  position: relative;
+  overflow: visible;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  width: 600px;
+  height: 610px;
+}
+
+.hero_man > .bg {
+  position: absolute;
+  bottom: 0px;
+  background: linear-gradient(to bottom, #69479d 45%, white);
+  width: 100%;
+  height: 65%;
+  clip-path: url(#hero);
+}
+.hero_man > .bg-white {
+  position: absolute;
+  bottom: 0px;
+  background: linear-gradient(to bottom, transparent 45%, white 90%),
+    linear-gradient(to bottom, transparent 90%, white 92%);
+  width: 100%;
+  height: 65%;
+  clip-path: url(#hero);
+}
+.hero_man > .man {
+  bottom: 0;
+}
+
+.hero_man > .image {
+  width: 100%;
+  position: absolute;
+  bottom: 80px;
+  left: 50px;
+}
+
+.brand-card-images > div:not(:first-child) {
+  margin-left: -15px;
+}
+.brand-card-image-item {
+  animation: drop2 0.5s ease-out 2 alternate 2s;
+}
+.brand-card-image-item.running {
+  animation: drop 0.3s ease-out 2 alternate;
+}
+.brand-card-image-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.brand-card-image-item:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.brand-card-image-item:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.brand-card-image-item:nth-child(4) {
+  animation-delay: 0.7s;
+}
+.brand-card-image-item:nth-child(5) {
+  animation-delay: 1s;
+}
+.brand-card-image-item:nth-child(6) {
+  animation-delay: 1.3s;
+}
+@keyframes drop {
+  100% {
+    transform: translateY(-5px);
+  }
+}
+@keyframes drop2 {
+  100% {
+    transform: translateY(5px);
+  }
+}
+
+.hero_circle_right {
+  position: absolute;
+  right: 310px;
+  top: 200px;
+}
+.hero_circle_left {
+  position: absolute;
+  left: 20px;
+  top: 50px;
+}
+
+.stats-left {
+  top: 300px;
+  left: 300px;
+  position: absolute;
+}
+.stats-right {
+  top: 100px;
+  right: 420px;
+  position: absolute;
+}
+
+.dotted-card {
+  animation: dropDotted 0.5s ease-in-out 2 alternate;
+}
+
+@keyframes dropDotted {
+  100% {
+    transform: translateY(-5px);
+  }
+}
+
+.dotted-card:nth-child(1) {
+  animation-delay: 3s;
+}
+.dotted-card:nth-child(2) {
+  animation-delay: 0.7s;
+}
+.dotted-card:nth-child(3) {
+  animation-delay: 1s;
+}
+.dotted-card:nth-child(4) {
+  animation-delay: 1.3s;
+}
+.dotted-card:nth-child(5) {
+  animation-delay: 1.9s;
+}
+
 .backdrop {
   position: fixed;
   top: 0;
@@ -154,3 +304,115 @@ input ~ label .radio-border {
   overflow: hidden;
   border-radius: 0.5rem;
 }
+
+.hero-header {
+  margin-top: -130px;
+  max-width: 70%;
+}
+
+.hero-section {
+  margin-top: 20px;
+}
+
+/* hero responsive styles */
+@media (max-width: 768px) {
+  .stats-left {
+    top: unset;
+    left: 40px;
+    bottom: 200px;
+  }
+  .hero-left_brand,
+  .hero-right_brand,
+  .hero-left_influencer,
+  .hero-right_influencer
+   {
+    display: none;
+  }
+  .stats-right {
+    right: 50px;
+    top: unset;
+    bottom: 250px;
+  }
+
+  .stats-right-2 {
+    display: flex;
+    left: 20px;
+    bottom: unset;
+    top: 100px;
+  }
+  .hero_man {
+    width: 400px;
+    height: 400px;
+    bottom: -30px;
+  }
+  .hero_man > .image {
+    transform: scale(1.1);
+    bottom: 0px;
+    left: 10px;
+  }
+  .hero_circle_right{
+    right: 120px;
+    top: 130px;
+  }
+  .hero_circle_left {
+    left: 70px;
+    top: unset;
+    bottom: 300px;
+    z-index: 3;
+
+  }
+  .hero-section {
+    margin-top: 0;
+  }
+
+  .hero_man > .bg,
+  .hero_man > .bg-white {
+    transform: scale(0.8);
+    width: 140%;
+    left: -110px;
+    bottom: -80px;
+  }
+
+  .hero-header {
+    margin-top: -200px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero_man > .bg,
+  .hero_man > .bg-white {
+    transform: scaleX(1.5);
+    width: 100%;
+    left: 0;
+  }
+  .hero-header {
+    margin-top: -150px;
+    max-width: 100%;
+  }
+  .hero_man > .image {
+    transform: scale(1) translateX(23px);
+    bottom: -20px;
+    left: 0;
+  }
+  .hero_man {
+    max-width: 100%;
+    height: 450px;
+    overflow: hidden;
+    bottom: -50px;
+  }
+  .hero_circle_right {
+    right: 10px;
+  }
+  .hero_circle_left {
+    left: 20px;
+  }
+  .stats-right {
+    right: -10px;
+  }
+  .stats-left {
+    left: 0px;
+  }
+}
+
+/* hero responsive styles */

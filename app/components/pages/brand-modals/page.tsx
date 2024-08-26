@@ -29,6 +29,13 @@ const BrandModals = () => {
 
       <div>Brand modals</div>
 
+
+     
+
+
+
+       
+
       <BrandReportsModal isOpen={isModalOpen} onClose={closeModal}>
         <div className="flex flex-col gap-1">
           <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-lg gap-4'>
