@@ -1,15 +1,17 @@
 import React, { useEffect, useState } from 'react';
 import FormInput from './FormInput';
 import FormSelect from './FormSelect';
-import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
 import { SkillsSearchBar } from '../SearchBar';
 import { closeMenu, downArrow, dropDownIcon, plusIcon, xIcon } from '@/helpers/svgs';
-import { Button, Checkbox, Dropdown, Image, Input, Menu, MenuProps, Space } from 'antd';
+import { Checkbox, Dropdown, Image, Menu, MenuProps, Space } from 'antd';
 import CustomCheckbox from './Checkbox';
 import { DownOutlined, UserOutlined } from '@ant-design/icons';
 import CheckboxList from './CheckboxList';
 import FormTextArea from './FormTextArea';
+import { Button } from '@/components/buttons'
+import { InputField } from '@/components/inputs'
+import { Heading } from '@/components/texts'
 
 const socialPlatforms = [
     { name: 'Instagram', rates: [], profile: '', noOfFollowers: '' },
@@ -30,14 +32,14 @@ const demographics = [
 ];
 
 export default function EditProfileFormInfluencer() {
-    const [ personalInformation, setPersonalInformation ] = useState({
+    const [personalInformation, setPersonalInformation] = useState({
         firstName: '',
         lastName: '',
         influencerCategory: '',
         country: '',
         bio: '',
     });
-    const [ accountDetails, setAccountDetails ] = useState({
+    const [accountDetails, setAccountDetails] = useState({
         accountName: '',
         accountNumber: '',
         bankName: '',
@@ -47,39 +49,18 @@ export default function EditProfileFormInfluencer() {
     const [selectedDemographics, setSelectedDemographics] = useState<Record<string, any>[]>([]);
     const [previousCollaborations, setPreviousCollaborations] = useState<any[]>([]);
     const [currentCollaboration, setCurrentCollaboration] = useState({ title: '', link: '' });
-    const [newRate, setNewRate] = useState<any>({name: '', rate: ''});
+    const [newRate, setNewRate] = useState<any>({ name: '', rate: '' });
 
     return (
         <div>
             <div className='flex flex-col gap-2'>
-                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mb-2'>Personal Information</h6>
+                <Heading>Personal Information</Heading>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
-                    <FormInput {
-                        ...{ 
-                            label: "First Name",
-                            value: personalInformation.firstName,
-                            name: "firstName",
-                            onChange: (e => setPersonalInformation({ ...personalInformation, firstName: e.target.value, }))
-                        }}
-                    />
-                    <FormInput {
-                        ...{ 
-                            label: "Last Name",
-                            value: personalInformation.lastName,
-                            name: "lastName",
-                            onChange: (e => setPersonalInformation({ ...personalInformation, lastName: e.target.value, }))
-                        }}
-                    />
+                    <InputField label="First Name" />
+                    <InputField label="Last Name" />
                 </div>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
-                    <FormInput {
-                        ...{ 
-                            label: "influencerCategory",
-                            value: personalInformation.influencerCategory,
-                            name: "influencerCategory",
-                            onChange: (e => setPersonalInformation({ ...personalInformation, influencerCategory: e.target.value, }))
-                        }}
-                    />
+                    <InputField label="Influencing Category" />
                     <FormSelect {
                         ...{
                             label: "Country",
@@ -90,7 +71,7 @@ export default function EditProfileFormInfluencer() {
                             ],
                             placeholder: 'Select Country',
                             onChange: (value => setPersonalInformation({ ...personalInformation, country: value, }))
-                    }} />
+                        }} />
                 </div>
                 <FormTextArea {
                     ...{
@@ -102,39 +83,23 @@ export default function EditProfileFormInfluencer() {
                         onChange: (e => setPersonalInformation({ ...personalInformation, bio: e.target.value, }))
                     }}
                 />
-                {/* <div>
-                    <p className='font-medium text-primary mb-2'>Bio</p>
-                    <p className='text-[13px] px-3 py-4 border rounded-lg'>Venenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. VenenatiVenenatis praesent l ectus mauris tu rpis consequat. Venenatis mauris justo scelerisque donec venenatis volutpat. Venenati</p>
-                </div> */}
 
-                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Account Details</h6>
-                <FormInput {
-                    ...{ 
-                            label: "Account Name",
-                            value: accountDetails.accountName,
-                            name: "accountName",
-                            onChange: (e => setAccountDetails({ ...accountDetails, accountName: e.target.value, }))
-                    }} />
-                <FormInput {
-                    ...{ 
-                            label: "Account Number",
-                            value: accountDetails.accountNumber,
-                            name: "accountNumber",
-                            onChange: (e => setAccountDetails({ ...accountDetails, accountNumber: e.target.value, }))
-                    }} />
+                <Heading>Account Details</Heading>
+                <InputField label="Account Name" />
+                <InputField label="Account Number" />
                 <FormSelect {
-                        ...{
-                            label: "Bank Name",
-                            options: [
-                                { value: 'gtb bank', label: (<CustomSelectLabel {...{ label: "Guaranty Trust Bank", imagePath: "/images/banks/gtb.png" }} />) },
-                                { value: 'zenith bank', label: (<CustomSelectLabel {...{ label: "Zenith Bank", imagePath: "/images/banks/zenith.png" }} />) },
-                                { value: 'uba', label: (<CustomSelectLabel {...{ label: "UBA", imagePath: "/images/banks/uba.png" }} />) },
-                            ],
-                            placeholder: 'Select Bank',
-                            onChange: (value => setAccountDetails({ ...accountDetails, bankName: value, }))
+                    ...{
+                        label: "Bank Name",
+                        options: [
+                            { value: 'gtb bank', label: (<CustomSelectLabel {...{ label: "Guaranty Trust Bank", imagePath: "/images/banks/gtb.png" }} />) },
+                            { value: 'zenith bank', label: (<CustomSelectLabel {...{ label: "Zenith Bank", imagePath: "/images/banks/zenith.png" }} />) },
+                            { value: 'uba', label: (<CustomSelectLabel {...{ label: "UBA", imagePath: "/images/banks/uba.png" }} />) },
+                        ],
+                        placeholder: 'Select Bank',
+                        onChange: (value => setAccountDetails({ ...accountDetails, bankName: value, }))
                     }} />
 
-                <h6 className='text-primary text-base text-fold:xl minDesktop:text-2xl font-medium mt-6 minDesktop:mt-8 mb-2'>Skills</h6>
+                <Heading>Skills</Heading>
                 <SkillsSearchBar placeholder='Enter preferred skill' />
                 <p className='text-[13px] font-medium'>Selected Skills</p>
                 <div className='flex gap-2 flex-wrap'>
@@ -173,10 +138,10 @@ export default function EditProfileFormInfluencer() {
                             <div className='minDesktop:grid grid-cols-3 gap-2'>
                                 <div className='col-span-2'>
                                     <FormInput {
-                                        ...{ 
+                                        ...{
                                             value: platform.profile,
                                             name: "link",
-                                            placeholder: `Enter your ${platform.name} Profile URL here` ,
+                                            placeholder: `Enter your ${platform.name} Profile URL here`,
                                             onChange: (e => {
                                                 platform.profile = e.target.value;
                                                 setSelectedPlatforms([...selectedPlatforms]);
@@ -185,10 +150,10 @@ export default function EditProfileFormInfluencer() {
                                     />
                                 </div>
                                 <FormInput {
-                                    ...{ 
+                                    ...{
                                         value: platform.noOfFollowers,
                                         name: "noOfFollowers",
-                                        placeholder: `No. of Followers` ,
+                                        placeholder: `No. of Followers`,
                                         onChange: (e => {
                                             platform.noOfFollowers = e.target.value;
                                             setSelectedPlatforms([...selectedPlatforms]);
@@ -209,24 +174,11 @@ export default function EditProfileFormInfluencer() {
                 })}</div>
 
                 <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
-                    <h6 className='text-base text-fold:xl minDesktop:text-2xl font-medium'>Previous Collaborations</h6>
+                    <Heading>Previous Collaborations</Heading>
                     <p>{previousCollaborations.length} link(s) added</p>
                 </div>
-                <FormInput {
-                    ...{
-                        value: currentCollaboration.title,
-                        name: "title",
-                        placeholder: "Collaboration Title",
-                        onChange: (e => setCurrentCollaboration({ ...currentCollaboration, title: e.target.value })),
-                }} />
-                <FormInput {
-                    ...{
-                        value: currentCollaboration.link,
-                        name: "link",
-                        placeholder: "Collaboration Link",
-                        onChange: (e => setCurrentCollaboration({ ...currentCollaboration, link: e.target.value })),
-                    }}
-                />
+                <InputField placeholder='Collaboration Title' />
+                <InputField placeholder='Collaboration Link' />
                 <div className='flex gap-2 flex-wrap'>
                     {previousCollaborations.map((collaboration, index) => (
                         <div key={index} className='flex items-center gap-2 rounded-lg px-2 py-1 border border-primary'>
@@ -235,14 +187,11 @@ export default function EditProfileFormInfluencer() {
                         </div>
                     ))}
                 </div>
-                <button onClick={() => {
-                    setPreviousCollaborations([...previousCollaborations, currentCollaboration]);
-                    setCurrentCollaboration({ title: '', link: '' });
-                }} className='bg-primary text-white py-2 rounded-lg mt-2'>Save Collaboration</button>
+                <Button>Save Collaboration</Button>
             </div>
 
             <div className='flex items-center justify-between text-primary mt-6 minDesktop:mt-8 mb-2'>
-                <h6 className='text-base text-fold:xl minDesktop:text-2xl font-medium'>Rate Card</h6>
+                <Heading>Rate Card</Heading>
                 <p>{selectedPlatforms.length} account(s) selected</p>
             </div>
             <div className='flex gap-2 flex-wrap'>
@@ -272,7 +221,7 @@ export default function EditProfileFormInfluencer() {
                                 onClick={() => {
                                     if (newRate.rate.length > 0) {
                                         platform.rates.push(newRate.rate);
-                                        setNewRate({name: platform.name, rate: ''});
+                                        setNewRate({ name: platform.name, rate: '' });
                                     }
                                 }}
                                 className='text-white bg-primary p-1 rounded'>{plusIcon()}</button>
@@ -289,7 +238,7 @@ export default function EditProfileFormInfluencer() {
                                     value: newRate.name === platform.name ? newRate.rate : '',
                                     name: "rate",
                                     placeholder: `Task Description {$750}`,
-                                    onChange: (e => setNewRate({name: platform.name, rate: e.target.value}))
+                                    onChange: (e => setNewRate({ name: platform.name, rate: e.target.value }))
                                 }
                             } />
                         </div>
@@ -298,12 +247,8 @@ export default function EditProfileFormInfluencer() {
             })}</div>
 
             <div className='mt-6 minDesktop:mt-8 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
-                <FormSubmitBtn {...{ label: 'Save Changes', type: "fill", onClick: () => {
-                    //TODO: implement this method
-                } }} />
-                <FormSubmitBtn {...{ label: 'Cancel', type: "outline", onClick: () => {
-                    //TODO: implement this method
-                } }} />
+                <Button>Save Changes</Button>
+                <Button variant='white'>Cancel</Button>
             </div>
 
 

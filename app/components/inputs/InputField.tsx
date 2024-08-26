@@ -31,8 +31,8 @@ function InputField({
       <input
         type="text"
         {...props}
-        placeholder={placeholder} // Placeholder prop
-        style={{ width: width, height: height }} // Set width and height dynamically
+        placeholder={placeholder}
+        style={{ width: width, height: height }}
         className={cn(
           'rounded-[8px] px-3 py-3 border focus:outline-none focus:ring-[0.2px] transition border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker',
           {

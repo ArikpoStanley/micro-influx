@@ -1,4 +1,4 @@
-@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -18,7 +18,7 @@
 }
 
 .sfPro-display {
-  font-family: 'SF Pro Display', sans-serif;
+  font-family: "SF Pro Display", sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -27,7 +27,7 @@
 }
 
 .underline-animation::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 100%;
   transform: scaleX(0);
@@ -112,11 +112,20 @@
   border: none;
 }
 .ant-select-selector {
+  /* whiteDark */
+  border-color: #bfbfbf !important;
+}
+.ant-select-selector:active {
+  /* blueDarker */
   border-color: #053559 !important;
 }
-
+.ant-select-selector:focus {
+  /* blueDarker */
+  border-color: #053559 !important;
+}
 .ant-select-arrow {
-  color: #053559 !important;
+  /* whiteDark */
+  color: #bfbfbf !important;
 }
 
 /* radio indicator */
@@ -324,8 +333,7 @@ input ~ label .radio-border {
   .hero-left_brand,
   .hero-right_brand,
   .hero-left_influencer,
-  .hero-right_influencer
-   {
+  .hero-right_influencer {
     display: none;
   }
   .stats-right {
@@ -350,7 +358,7 @@ input ~ label .radio-border {
     bottom: 0px;
     left: 10px;
   }
-  .hero_circle_right{
+  .hero_circle_right {
     right: 120px;
     top: 130px;
   }
@@ -359,7 +367,6 @@ input ~ label .radio-border {
     top: unset;
     bottom: 300px;
     z-index: 3;
-
   }
   .hero-section {
     margin-top: 0;
