@@ -19,7 +19,7 @@ export default function HowSection() {
         <h3 className='text-primary font-normal text-3xl midDesktop:text-4xl mb-8'>How It Works</h3>
         <div className='flex flex-col gap-10 midDesktop:gap-8'>
           {hows.map((how: HowProps, index: number) => (
-            <motion.div variants={howVariant} initial={'hidden'} whileInView={'visible'} viewport={{once: true,}} custom={index} key={index}>
+            <motion.div variants={howVariant} initial={'hidden'} whileInView={'visible'} custom={index} key={index}>
               <HowCard how={how} />
             </motion.div>
           ))}

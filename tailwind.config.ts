@@ -39,9 +39,9 @@ const config: Config = {
         minDesktop: "1050px",
         midDesktop: "1100px",
         maxDesktop: "1300px",
-        tablet: {min: '500px', max: '750px'},
+        tablet: {min: '500px', max: '759px'},
+        tabletMini: {min: '361px', max: '499px'},
         ipadMiniAbove: '760px',
-        ipadMini: { min: "768px", max: "1024px" },
         ipadAir: { min: "820px", max: "1180px" },
       },
       fontFamily: {

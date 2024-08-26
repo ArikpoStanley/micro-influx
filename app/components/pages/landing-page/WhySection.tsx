@@ -17,7 +17,7 @@ export default function WhySection() {
             </div>
             <div className='grid minDesktop:grid-cols-2 midDesktop:grid-cols-3 maxDesktop:grid-cols-4 gap-6 justify-center mx-auto'>
                 {whys.map((why, idx) => (
-                    <motion.div variants={whyVariant} initial='hidden' custom={idx} whileInView='visible' viewport={{once: true,}} className="" key={idx}>
+                    <motion.div variants={whyVariant} initial='hidden' custom={idx} whileInView='visible' className="" key={idx}>
                         <WhyCard key={idx} why={why} />
                     </motion.div>
                 ))}

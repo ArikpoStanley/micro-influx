@@ -15,10 +15,10 @@ export default function Footer() {
     return (
         <div className='mt-28'>
             <div className='minDesktop:grid grid-cols-2 mb-12 gap-8'>
-                <div className='w-full max-w-[300px]'>
+                <div className='w-full ipadMiniAbove:max-w-[300px]'>
                     <h3 className='text-[31px] minDesktop:text-[40px] font-black w-fit mb-2 text-blueNormal'>Micro-Influx</h3>
                     <p className='text-whiteDarker '>Influencers, showcase your unique style and achievements with personalized profiles that highlight your reach, engage</p>
-                    <div className='flex gap-2 my-14 minDesktop:mt-9'>
+                    <div className='flex gap-[16px] mt-5 mb-14 minDesktop:mt-7'>
                         {socialIcons.map((icon, idx) => (
                             <motion.div variants={socialVariants} initial={'hidden'} custom={idx} whileInView={'animate'} whileHover={{ scale: 1.2 }} key={idx}>
                                 <SocialIcon icon={icon} />
@@ -28,7 +28,7 @@ export default function Footer() {
                 </div>
                 <div className='w-full'>
                     <h5 className='text-2xl mb-6 text-whiteDarker'>Resources</h5>
-                    <div className='minDesktop:flex-row flex-col flex justify-between text-whiteDarker midDesktop:text-md font-sf'>
+                    <div className='minDesktop:flex-row flex-col flex justify-between font-thin text-whiteDarker midDesktop:text-md font-sf'>
                         <a href='#'>Plugin horizontal</a><br />
                         <a href='#'>Figjam align</a><br />
                         <a href='#'>Prototype duplicate</a><br />
@@ -39,17 +39,17 @@ export default function Footer() {
                 <div className="">
                     <div className="flex gap-2 items-center mb-2">
                         {languageIcon()}
-                        <h6 className='text-primary midDesktop:text-xl font-bold'>Choose Language</h6>
+                        <h6 className='text-primary midDesktop:text-xl'>Choose Language</h6>
                     </div>
-                    <div className='flex gap-8 xl:gap-10'>
+                    <div className='flex gap-8 xl:gap-10 font-thin'>
                         {languages.map((language, idx) => (
                             <button className={language.active ? 'text-[#0D98FE]' : 'text-whiteDark'} key={idx}>{language.name}</button>
                         ))}
                     </div>
                 </div>
                 <div className="">
-                    <h6 className='text-primary midDesktop:text-xl font-bold mb-4'>Legal</h6>
-                    <div className='flex gap-8 xl:gap-10'>
+                    <h6 className='text-primary midDesktop:text-xl mb-4'>Legal</h6>
+                    <div className='flex gap-8 xl:gap-10 font-thin'>
                         {legals.map((link, idx) => (
                             <button className={'text-whiteDark'} key={idx}>{link.name}</button>
                         ))}
