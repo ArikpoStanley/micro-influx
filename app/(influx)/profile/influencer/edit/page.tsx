@@ -7,6 +7,7 @@ import EditProfileSideInfo from '../../components/EditProfileSideInfo'
 import { tailedBackArrow } from '@/helpers/svgs'
 import { useRouter } from 'next/navigation'
 import EditProfileFormInfluencer from '@/components/influx-forms/EditProfileFormInfluencer'
+import { Heading } from '@/components/texts'
 
 export default function ProfieEditPage() {
   const router = useRouter();
@@ -25,7 +26,7 @@ export default function ProfieEditPage() {
       <header className='pr-1'>
         <div className='minDesktop:hidden flex justify-between'>
           <div className='rounded-md bg-[url("/images/think.png")] bg-cover h-8 w-8'></div>
-          <h3 className='text-primary font-medium'>Edit Profile</h3>
+          <Heading>Edit Profile</Heading>
           <HeaderNotifBtns />
         </div>
       </header>

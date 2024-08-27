@@ -18,16 +18,14 @@ interface SelectProps {
 export default function FormSelect(props: SelectProps) {
     return (
         <div>
-            <p className='font-medium text-primary mb-2'>{props.label}</p>
-            {/* <Select className='h-[50px] border-primary w-full' name={props.name} placeholder={props.placeholder} /> */}
+            <p className='font-medium text-blueDarker mb-2'>{props.label}</p>
             <Select
                 // value={props.value}
                 defaultValue={props.defaultValue}
-                // style={{ borderColor: "#053559 !important"}}
                 onChange={props.onChange}
                 placeholder={props.placeholder ?? ''}
                 options={props.options}
-                className='h-[50px] border-primary text-primary w-full'
+                className='h-12 text-blueDarker w-full border-2focus:ring-blueDarker focus:border-blueDarker'
             />
         </div>
     )

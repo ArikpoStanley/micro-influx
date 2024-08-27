@@ -1,4 +1,4 @@
-@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@ html {
 }
 
 .sfPro-display {
-  font-family: 'SF Pro Display', sans-serif;
+  font-family: "SF Pro Display", sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -29,7 +29,7 @@ html {
 }
 
 .underline-animation::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 100%;
   transform: scaleX(0);
@@ -114,11 +114,20 @@ html {
   border: none;
 }
 .ant-select-selector {
+  /* whiteDark */
+  border-color: #bfbfbf !important;
+}
+.ant-select-selector:active {
+  /* blueDarker */
   border-color: #053559 !important;
 }
-
+.ant-select-selector:focus {
+  /* blueDarker */
+  border-color: #053559 !important;
+}
 .ant-select-arrow {
-  color: #053559 !important;
+  /* whiteDark */
+  color: #bfbfbf !important;
 }
 
 /* radio indicator */
