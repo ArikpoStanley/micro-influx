@@ -5,6 +5,7 @@ export interface SideButtonProps {
     icon: JSX.Element;
     active: boolean;
     path: string;
+    hasVariant?: boolean;
 }
 
 export interface CampaignShortcutProps {
