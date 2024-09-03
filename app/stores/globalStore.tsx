@@ -1,11 +1,8 @@
 import { create } from 'zustand'
+import { createUserTypeSlice, UserTypeSlice } from './userTypeSlice'
+import { createCurrentPageSlice, CurrentPageSlice } from './currentPageSlice'
 
-interface GlobalStoreState {
-  currentPage: string;
-  setCurrentPage: (page: string) => void;
-}
-
-export const useGlobalStore = create<GlobalStoreState>((set) => ({
-  currentPage: '',
-  setCurrentPage: (page: string) => set((state) => ({ currentPage: page })),
+export const useGlobalStore = create<UserTypeSlice & CurrentPageSlice>((...a) => ({
+  ...createUserTypeSlice(...a),
+  ...createCurrentPageSlice(...a),
 }))

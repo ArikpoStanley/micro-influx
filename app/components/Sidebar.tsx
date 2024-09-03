@@ -16,12 +16,12 @@ export default function Sidebar() {
   const currentPage = pathName.substring(1);
 
   const SidebarOptions: Record<string, SideButtonProps> = {
-    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage.startsWith('dashboard'), path: '/dashboard/influencer'},
-    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage.startsWith('campaigns') || isRequiredPage(pathName, '/campaigns'), path: '/campaigns/brand'},
-    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage.startsWith('messages'), path: '/messages'},
-    earnings: {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history') , path: '/earning-history'},
-     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history' , path: '/transaction-history'},
-    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings'},
+    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage.startsWith('dashboard'), path: '/dashboard', hasVariant: true},
+    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage.startsWith('campaigns') || isRequiredPage(pathName, '/campaigns'), path: '/campaigns', hasVariant: true},
+    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage.startsWith('messages'), path: '/messages', hasVariant: false},
+    earnings: {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history') , path: '/earning-history', hasVariant: false},
+     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history' , path: '/transaction-history', hasVariant: true},
+    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings', hasVariant: false},
   }
   return (
     <aside className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
