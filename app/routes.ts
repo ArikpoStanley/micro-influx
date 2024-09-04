@@ -1,12 +1,12 @@
 export const ROUTES = {
   LOGIN: "/log-in",
-  FORGOTPASSWORD: "/forgot-password",
-  REGISTATION: "/registration",
+  FORGOT_PASSWORD: "/forgot-password",
+  REGISTRATION: "/registration",
   RESETPASSWORD: "/reset-password",
   SUCCESS: "/success",
-  VERIFYEMAIL: "/verify-email",
+  VERIFY_EMAIL: "/verify-email",
   VERIFIED: "/verify",
   DASHBOARD: "/dashboard",
-  SIGNUPBUSINESS: '/sign-up/business',
-  SIGNUPINFLUENCER: '/sign-up/influencer',
+  SIGNUP_BUSINESS: '/sign-up/business',
+  SIGNUP_INFLUENCER: '/sign-up/influencer',
 };

@@ -32,7 +32,7 @@ function SignUpForm({ company }: SignUpFormProps) {
                 <div className="flex flex-col gap-2">
                     <PasswordField label='Password*' placeholder='Enter your password' />
                     <div className="w-full flex justify-end">
-                        <CustomLink href={ROUTES.FORGOTPASSWORD} className="text-blueDarker">Forgot Password?</CustomLink>
+                        <CustomLink href={ROUTES.FORGOT_PASSWORD} className="text-blueDarker">Forgot Password?</CustomLink>
                     </div>
                 </div>
                 <div className="mt-10">

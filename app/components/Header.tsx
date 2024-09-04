@@ -7,24 +7,35 @@ import { ButtonOptionProps, LinkProps } from '@/types';
 import { hamburgerMenu } from '@/helpers/svgs';
 import MobileSideMenu from './MobileSideMenu';
 import { ROUTES } from '@/routes';
+import useHash from '@/hooks/useHash';
+import { useMotionValueEvent, useScroll } from 'framer-motion';
+import { cn } from '@/helpers/utility';
 
 export default function Header() {
     const pathname = usePathname();
-    const [showMenu, setShowMenu] = useState(false);  
+    const hash = useHash();
+    const [showMenu, setShowMenu] = useState(false);
+    const { scrollY } = useScroll()
+    const [scrollProgress, setScrollProgress] = useState(scrollY.get())
+
+    useMotionValueEvent(scrollY, "change", (latest) => {
+        setScrollProgress(latest)
+    })
+
 
     const links: Array<LinkProps> = [
-        { name: 'Home', path: '/', active: pathname === '/' },
-        { name: 'How it Works', path: '#how-it-works', active: pathname === '/how-it-works' },
-        {name: 'Contact Us', path: '#contact-us', active: pathname === '/contact-us'}
+        { name: 'Home', path: '/', active: pathname == '/' && hash === '' },
+        { name: 'How it Works', path: '#how-it-works', active: hash === 'how-it-works' },
+        { name: 'Contact Us', path: '#contact-us', active: hash === 'contact-us' }
     ];
 
     const authOptions: Array<ButtonOptionProps> = [
-        {name: 'Login', path: ROUTES.LOGIN, type: 'primary'},
-        {name: 'Sign Up', path: ROUTES.REGISTATION, type: 'secondary'},
+        { name: 'Login', path: ROUTES.LOGIN, type: 'primary' },
+        { name: 'Sign Up', path: ROUTES.REGISTRATION, type: 'secondary' },
     ]
 
     return (
-        <div className='flex justify-between items-center relative'>
+        <div className={cn('flex justify-between items-center', scrollProgress < 230 ? 'header-initial' : 'header-scrolled')}>
             <Logo />
             <button onClick={() => setShowMenu(!showMenu)} className='minDesktop:hidden'>{hamburgerMenu()}</button>
             <MobileSideMenu links={links} setShowMenu={setShowMenu} showMenu={showMenu} />

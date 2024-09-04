@@ -1,4 +1,4 @@
-@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@ html {
 }
 
 .sfPro-display {
-  font-family: "SF Pro Display", sans-serif;
+  font-family: 'SF Pro Display', sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -29,7 +29,7 @@ html {
 }
 
 .underline-animation::after {
-  content: "";
+  content: '';
   position: absolute;
   width: 100%;
   transform: scaleX(0);
@@ -425,3 +425,27 @@ input ~ label .radio-border {
 }
 
 /* hero responsive styles */
+
+/* header scroll related */
+.header-initial {
+  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4;
+  position: relative;
+}
+
+.header-scrolled {
+  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-gradient-to-b from-transparent to-zinc-400/15;
+  mix-blend-mode: revert;
+  animation: header-in 0.5s;
+  animation-timing-function: ease-out;
+}
+
+.header-scrolled ~ div > main {
+  /* space needed from the top when the header is absolutely positioned */
+  margin-top: 68px;
+}
+
+@keyframes header-in {
+  from {
+    transform: translateY(-20px);
+  }
+}
