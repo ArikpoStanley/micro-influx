@@ -12,7 +12,7 @@ interface SelectProps {
     placeholder?: string;
     defaultValue?: any;
     // value?: string | number;
-    onChange: (value: string | number | any) => void;
+    onChange?: (value: string | number | any) => void;
 }
 
 export default function FormSelect(props: SelectProps) {

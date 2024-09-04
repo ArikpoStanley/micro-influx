@@ -1,12 +1,25 @@
-import React from 'react'
+'use client'
 import { Button } from '@/components/buttons'
 import { Heading } from '@/components/texts'
 import { createCampaignForms } from '@/data/appData'
 import { OverviewForm, DeliverablesForm, ScopeForm, TargetAudienceForm, DescriptionForm } from '@/components/influx-forms/CreateCampaignForms'
+import { useState } from 'react'
+
+type FormType = "overview" | "description" | "scope" | "deliverables" | "targetAudience";
+
 
 function CreateCampaign() {
+
+    const [form, setForm] = useState<FormType>("overview")
+    function overviewFormSubmit() {
+        setForm('description')
+    }
+    function descriptionFormSubmit() {
+        setForm('scope')
+    }
+
     return (
-        <main className='flex flex-col w-full mt-10 mx-6'>
+        <main className='flex flex-col mt-10 mx-6'>
             {/* header */}
             <div className='flex justify-between w-full'>
                 <div className='flex gap-2'>
@@ -33,13 +46,26 @@ function CreateCampaign() {
                                     <path d="M4 20.0001V17.4801L17.875 3.58008L20.415 6.14308L6.52 20.0001H4ZM17.504 7.58808L19 6.11208L17.888 5.00008L16.412 6.49608L17.504 7.58808Z" fill="#053559" />
                                 </svg>
                             </span>
-                            <p className={`${createCampaignForm.number === 1 ? 'text-blueDarker' : 'text-whiteDark'} text-base font-medium `}> {createCampaignForm.name} </p>
+                            <p className={`${createCampaignForm.number === 1 ? 'text-blueDarker' : 'text-whiteDark'} text-base font-medium`}> {createCampaignForm.name} </p>
                         </div>
                     ))}
                 </div>
-                <form action="
-                ">
-                    <OverviewForm />
+                <form>
+                    {form === 'overview' && (
+                        <OverviewForm onClick={overviewFormSubmit} />
+                    )}
+                    {form === 'description' && (
+                        <DescriptionForm  onClick={descriptionFormSubmit}/>
+                    )}
+                    {form === 'scope' && (
+                        <ScopeForm />
+                    )}
+                    {form === 'deliverables' && (
+                        <DeliverablesForm />
+                    )}
+                    {form === 'targetAudience' && (
+                        <TargetAudienceForm  />
+                    )}
                 </form>
             </div>
         </main>
