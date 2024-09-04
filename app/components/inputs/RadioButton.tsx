@@ -22,9 +22,7 @@ const RadioButton = ({ id, name, label, value, checked, onChange, className }: R
                 value={value}
                 checked={checked}
                 onChange={onChange}
-                className={cn(`size-6 cursor-pointer checked:border-[8px] border-2 border-whiteDarker checked:border-blueDarker appearance-none rounded-full transition-all duration-200 ease-linear
-`, className)} />
-
+                className={cn(`size-6 cursor-pointer checked:border-[8px] border-2 border-whiteDarker checked:border-blueDarker appearance-none rounded-full transition-all duration-200 ease-in`, className)} />
             {label && (
                 <label htmlFor={id} className="text-sm text-gray-700 ">
                     {label}
