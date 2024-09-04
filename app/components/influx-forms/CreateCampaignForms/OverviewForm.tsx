@@ -9,7 +9,7 @@ type OverviewFormProps = {
   onClick?: () => void
 }
 
-function OverviewForm({ onClick }: OverviewFormProps) {
+function OverviewForm({onClick}:OverviewFormProps) {
   return (
     <form className='text-whiteDarker'>
       <div className=''>
@@ -19,7 +19,8 @@ function OverviewForm({ onClick }: OverviewFormProps) {
       </div>
 
       <div className='flex flex-col gap-4 mt-6 mb-6'>
-        <FormSelect label='This will help us match influencers from the area to your campaign.' placeholder='Select Preferred Countries' options={[]} />
+        <InputField label='Campaign Title*' placeholder='Enter your campaign title here' />
+        <FormSelect label='Campaign Type*' placeholder='Enter your campaign title here' options={[]} />
       </div>
       <Badge className='text-start text-sm font-medium mb-10'>We would match you with candidate that specialize in your Campaign category</Badge>
 
