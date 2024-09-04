@@ -433,7 +433,7 @@ input ~ label .radio-border {
 }
 
 .header-scrolled {
-  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-gradient-to-b from-transparent to-zinc-400/15;
+  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-white/75;
   mix-blend-mode: revert;
   animation: header-in 0.5s;
   animation-timing-function: ease-out;
