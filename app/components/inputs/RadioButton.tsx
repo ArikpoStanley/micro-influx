@@ -6,7 +6,7 @@ type RadioButtonType = {
     id?: string;
     name: string;
     label?: string;
-    value: string;
+    value?: string;
     checked?: boolean;
     onChange?: (event: React.ChangeEvent<HTMLInputElement>) => void;
     className?: string;

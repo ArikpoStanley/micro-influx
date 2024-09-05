@@ -17,6 +17,15 @@ function CreateCampaign() {
     function descriptionFormSubmit() {
         setForm('scope')
     }
+    function scopeFormSubmit(){
+        setForm('deliverables')
+    }
+    function deliverablesFormSubmit(){
+        setForm('targetAudience')
+    }
+    function targetAudienceFormSubmit(){
+        setForm('deliverables')
+    }
 
     return (
         <main className='flex flex-col mt-10 mx-6'>
@@ -58,13 +67,13 @@ function CreateCampaign() {
                         <DescriptionForm  onClick={descriptionFormSubmit}/>
                     )}
                     {form === 'scope' && (
-                        <ScopeForm />
+                        <ScopeForm onClick={scopeFormSubmit} />
                     )}
                     {form === 'deliverables' && (
-                        <DeliverablesForm />
+                        <DeliverablesForm  onClick={deliverablesFormSubmit}/>
                     )}
                     {form === 'targetAudience' && (
-                        <TargetAudienceForm  />
+                        <TargetAudienceForm onClick={targetAudienceFormSubmit} />
                     )}
                 </form>
             </div>
