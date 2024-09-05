@@ -5,12 +5,24 @@ import React from 'react'
 import FormSelect from '../FormSelect'
 import Badge from '@/components/texts/Badge'
 import FormTextArea from '../FormTextArea'
+import UKflag from '../../../../public/images/flags/uk.png'
+import Image from 'next/image'
 
 type ScopeFormProps = {
   onClick?: () => void
 }
 
 function ScopeForm({ onClick }: ScopeFormProps) {
+
+  const selectedCountries: string[] = ['United Kingdom', 'India', 'Israel', 'Turkey', 'South Africa']
+
+  function handleDeselect(item: string) {
+    selectedCountries.filter((selectedCountry) => {
+      return selectedCountry !== item
+    })
+  }
+
+
   return (
     <form className='text-whiteDarker'>
       <div className='mb-6'>
@@ -76,10 +88,20 @@ function ScopeForm({ onClick }: ScopeFormProps) {
         </div>
       </div>
 
-      <div className='flex flex-col gap-4 mt-6 mb-6'>
-        <FormSelect label='This will help us match influencers from the area to your campaign.' placeholder='Select Preferred Countries' options={[]} />
+      <div className='flex flex-col mt-6'>
+        <Heading className='text-base font-bold'>Select Preferred Country</Heading>
+        <p className='text-sm font-normal text-whiteDarker'>This will help us match influencers from the area to your campaign.</p>
+        <FormSelect placeholder='Select Preferred Countries' options={[]} />
       </div>
-      <div className='flex gap-4'>
+      <Heading className='text-sm font-medium'>Selected Countries</Heading>
+      <div className='flex flex-wrap gap-2'>
+
+        {selectedCountries.map((item, idx) => (
+          <Badge key={idx} icon={<Image src={UKflag} alt='icon' className='w-6 h-4' />} type='deselect' onCancel={() => handleDeselect(item)}>{item}</Badge>
+        ))}
+
+      </div>
+      <div className='flex gap-4 mt-10'>
         <Button onClick={onClick} variant='white'>Back</Button>
         <Button onClick={onClick}>Next</Button>
       </div>
