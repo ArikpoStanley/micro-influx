@@ -15,6 +15,7 @@ function SignInForm() {
                 <p className="text-[#0D1821]">OR</p>
             </div>
             <div className="space-y-[30px] mb-[20px]">
+                <div className='flex flex-col gap-4'>
                 <div className="flex flex-col gap-[4px]">
                     <InputField label="Email*" placeholder="Enter your email" />
                 </div>
@@ -24,12 +25,16 @@ function SignInForm() {
                         <CustomLink href={ROUTES.FORGOTPASSWORD} className="text-blueDarker">Forgot Password?</CustomLink>
                     </div>
                 </div>
-                <div className="mt-10">
+                </div>
+                
+            </div>
+             <div className='flex flex-col gap-4'>
+            <div className="minDesktop:mt-5">
                     <Button className='text-lightBlue'>Login </Button>
                 </div>
-            </div>
             <div className="w-full text-center">
-                <span className="font-normal text-base text-primary">Don&apos;t have an Account? <CustomLink href={ROUTES.REGISTATION}>Sign up</CustomLink></span>
+                <span className="font-normal text-[14px] minDesktop:text-[16px] text-primary">Don&apos;t have an Account? <CustomLink href={ROUTES.REGISTATION}>Sign up</CustomLink></span>
+            </div>
             </div>
         </form>
     )

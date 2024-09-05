@@ -8,12 +8,14 @@ import { ROUTES } from '@/routes'
 function SignupAsForm() {
     return (
         <form>
-            <p className='text-[#053559] mb-3'>
+            <p className='font-medium text-[16px] text-[#053559] mb-3'>
                 Sign Up as a:
             </p>
-            <div className="flex flex-col gap-[30px] mb-[20px]">
+            <div className="flex flex-col gap-10 mb-[20px]">
+                <div className='flex flex-col gap-4'>
                 <SignupRadioButton title="Brand" description='Unlock a world of opportunities to expand your reach and elevate your presence.' name={'signUp'} />
                 <SignupRadioButton title="Influencer" description='Shine in the spotlight and showcase your talents.' name={'signUp'} />
+                </div>
                 <div>
                     <Button>Continue</Button>
                 </div>

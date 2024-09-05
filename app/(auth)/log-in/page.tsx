@@ -5,10 +5,10 @@ function page() {
     return (
         <>
             <header className="mb-[50px]">
-                <p className="text-[32px] mb-[10px] text-primary font-primary font-semibold">
+                <p className="text-[18px] minDesktop:text-[24px] mb-[10px] text-primary font-medium">
                     Log In
                 </p>
-                <p className="max-w-[391px] font-normal text-primary ">
+                <p className="max-w-[500px] text-[14px] minDesktop:text-[20px] font-normal text-navyBlueNormal minDesktop:leading-8 leading-6 ">
                     Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
                     rhoncus neque tortor euismod in sed.
                 </p>
