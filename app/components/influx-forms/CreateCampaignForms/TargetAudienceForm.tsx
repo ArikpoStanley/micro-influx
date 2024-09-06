@@ -54,6 +54,10 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
           </div>
         </div>
       </div>
+      <div className='flex items-center gap-[6px] mb-4'>
+        <input type="checkbox" name="" id="" className='appearance-none border border-blueDarker rounded size-4 cursor-pointer' />
+        <label className='text-base text-blueDarker font-medium'>Any additional perks for this campaigns?</label>
+      </div>
 
       <Heading className='text-sm font-medium'>Selected Countries</Heading>
       <div className='mt-4'>

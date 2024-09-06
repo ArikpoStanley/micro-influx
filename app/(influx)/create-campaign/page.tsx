@@ -46,8 +46,8 @@ function CreateCampaign() {
                 </div>
             </div> 
             {/* body */}
-            <div className='bg-white md:rounded-2xl mt-4 md:shadow-cardShadow py-10 px-4 md:px-[100px] md:gap-[100px] '>
-                <div className='hidden md:flex'>
+            <div className='bg-white md:rounded-2xl mt-4 md:shadow-cardShadow py-4 px-4 md:px-[100px] md:gap-[100px] md:flex '>
+                <div className='hidden md:flex md:flex-col'>
                     {createCampaignForms.map((createCampaignForm, idx) => (
                         <div key={idx} className='flex items-center gap-4 mb-8'>
                             <span className='grid place-items-center rounded-full border-2 border-blueDarker size-10'>
