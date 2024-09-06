@@ -48,7 +48,7 @@ function DeliverablesForm({ onClick }: DeliverablesFormProps) {
 
       <div className='flex flex-col gap-4 mt-6 mb-6'>
         <label className='text-base font-medium text-blueDarker'>What are your expectation for this campaign? *</label>
-        <textarea className='border border-whiteDark rounded-lg' rows={30} cols={10}></textarea>
+        <textarea className='border border-whiteDark rounded-lg' rows={20} cols={10}></textarea>
       </div>
 
       <div>
