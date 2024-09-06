@@ -19,9 +19,9 @@ export default function EditProfileFormBrand() {
     });
 
     return (
-        <div>
+        <div className='pb-5'>
             <div className='flex flex-col gap-2'>
-            <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
+                 <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
                     <FormInput {
                         ...{ 
