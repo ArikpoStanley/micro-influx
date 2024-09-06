@@ -46,7 +46,7 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
       <div className='flex flex-col gap-4 mt-6 mb-6'>
         <InputField label='Number of Influencers Needed *' placeholder='Enter the number of influencers needed for this campaign' />
       </div>
-      <div className='flex gap-4 mt-6 mb-6'>
+      <div className='flex flex-col md:flex-row gap-4 mt-6 mb-6'>
         <InputField label='Campaign Budget *' placeholder='Enter your budget' />
         <div>
           <div className='flex gap-2'>
@@ -59,7 +59,7 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
       <Heading className='text-sm font-medium'>Selected Countries</Heading>
       <div className='mt-4'>
         <InputField placeholder='Enter other preferred channels here' />
-        <div className='flex gap-2 mt-2'>
+        <div className='flex gap-2 mt-2 flex-wrap'>
           {preferredChannles.map((channel, idx) => (
             <p key={idx} className='text-sm font-normal text-blueDarker flex items-center gap-2'>
               <GoDotFill />

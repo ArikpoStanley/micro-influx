@@ -5,6 +5,7 @@ import { createCampaignForms } from '@/data/appData'
 import { OverviewForm, DeliverablesForm, ScopeForm, TargetAudienceForm, DescriptionForm } from '@/components/influx-forms/CreateCampaignForms'
 import { useState } from 'react'
 import { LuArrowLeft } from "react-icons/lu";
+import { LuMenu } from "react-icons/lu";
 
 
 type FormType = "overview" | "description" | "scope" | "deliverables" | "targetAudience";
@@ -32,17 +33,18 @@ function CreateCampaign() {
     return (
         <main className='flex flex-col md:mt-10 md:mx-6'>
             {/* header */}
-            <div className='flex justify-between w-full'>
+            <div className='flex justify-between items-center w-full'>
                 <div className='flex gap-2'>
                     <LuArrowLeft className='size-6 md:size-8 text-blueDarker' />
                     <Heading className='font-medium text-base md:text-2xl'>
                         Create a New Campaign
                     </Heading>
                 </div>
-                <div className='md:block hidden'>
-                    <Button variant='white'>Save to Draft</Button>
+                <div className=''>
+                    <Button variant='white' className='md:block hidden'>Save to Draft</Button>
+                    <LuMenu className='md:hidden block size-4 text-blueDarker font-bold' />
                 </div>
-            </div>
+            </div> 
             {/* body */}
             <div className='bg-white rounded-2xl mt-4 shadow-cardShadow py-10 px-4 md:px-[100px] md:gap-[100px] '>
                 <div className='hidden md:flex'>
