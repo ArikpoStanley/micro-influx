@@ -27,7 +27,15 @@ function CreateCampaign() {
         setForm('targetAudience')
     }
     function targetAudienceFormSubmit() {
-        setForm('deliverables')
+        return;
+    }
+
+    const formComponents = {
+        "overview": <OverviewForm onClick={overviewFormSubmit} />,
+        "description": <DescriptionForm onClick={descriptionFormSubmit} />,
+        "scope": <ScopeForm onClick={scopeFormSubmit} />,
+        "deliverables": <DeliverablesForm onClick={deliverablesFormSubmit} />,
+        "targetAudience": <TargetAudienceForm onClick={targetAudienceFormSubmit} />
     }
 
     return (
@@ -44,7 +52,7 @@ function CreateCampaign() {
                     <Button variant='white' className='md:block hidden'>Save to Draft</Button>
                     <LuMenu className='md:hidden block size-4 text-blueDarker font-bold' />
                 </div>
-            </div> 
+            </div>
             {/* body */}
             <div className='bg-white md:rounded-2xl mt-4 md:shadow-cardShadow py-4 px-4 md:px-[100px] md:gap-[100px] md:flex '>
                 <div className='hidden md:flex md:flex-col'>
@@ -60,21 +68,7 @@ function CreateCampaign() {
                     ))}
                 </div>
                 <form>
-                    {form === 'overview' && (
-                        <OverviewForm onClick={overviewFormSubmit} />
-                    )}
-                    {form === 'description' && (
-                        <DescriptionForm onClick={descriptionFormSubmit} />
-                    )}
-                    {form === 'scope' && (
-                        <ScopeForm onClick={scopeFormSubmit} />
-                    )}
-                    {form === 'deliverables' && (
-                        <DeliverablesForm onClick={deliverablesFormSubmit} />
-                    )}
-                    {form === 'targetAudience' && (
-                        <TargetAudienceForm onClick={targetAudienceFormSubmit} />
-                    )}
+                    {formComponents[form]}
                 </form>
             </div>
         </main>
