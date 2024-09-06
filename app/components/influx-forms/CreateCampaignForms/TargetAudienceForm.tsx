@@ -35,7 +35,6 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
     )
   }
 
-
   return (
     <form className='text-whiteDarker'>
       <div className='mb-6'>
@@ -68,7 +67,7 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
           ))}
         </div>
       </div>
-      <Badge className='mt-4' icon={<BulbIcon />}>Enter a description then click on enter to save</Badge>
+      <Badge className='mt-4 text-sm' icon={<BulbIcon />}>Enter a description then click on enter to save</Badge>
       <div className='flex gap-4 mt-10'>
         <Button onClick={onClick} variant='white'>Back</Button>
         <Button onClick={onClick}>Next</Button>

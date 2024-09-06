@@ -46,7 +46,7 @@ function CreateCampaign() {
                 </div>
             </div> 
             {/* body */}
-            <div className='bg-white rounded-2xl mt-4 shadow-cardShadow py-10 px-4 md:px-[100px] md:gap-[100px] '>
+            <div className='bg-white md:rounded-2xl mt-4 md:shadow-cardShadow py-10 px-4 md:px-[100px] md:gap-[100px] '>
                 <div className='hidden md:flex'>
                     {createCampaignForms.map((createCampaignForm, idx) => (
                         <div key={idx} className='flex items-center gap-4 mb-8'>
