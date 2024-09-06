@@ -4,6 +4,8 @@ import { Heading } from '@/components/texts'
 import { createCampaignForms } from '@/data/appData'
 import { OverviewForm, DeliverablesForm, ScopeForm, TargetAudienceForm, DescriptionForm } from '@/components/influx-forms/CreateCampaignForms'
 import { useState } from 'react'
+import { LuArrowLeft } from "react-icons/lu";
+
 
 type FormType = "overview" | "description" | "scope" | "deliverables" | "targetAudience";
 
@@ -17,37 +19,33 @@ function CreateCampaign() {
     function descriptionFormSubmit() {
         setForm('scope')
     }
-    function scopeFormSubmit(){
+    function scopeFormSubmit() {
         setForm('deliverables')
     }
-    function deliverablesFormSubmit(){
+    function deliverablesFormSubmit() {
         setForm('targetAudience')
     }
-    function targetAudienceFormSubmit(){
+    function targetAudienceFormSubmit() {
         setForm('deliverables')
     }
 
     return (
-        <main className='flex flex-col mt-10 mx-6'>
+        <main className='flex flex-col md:mt-10 md:mx-6'>
             {/* header */}
             <div className='flex justify-between w-full'>
                 <div className='flex gap-2'>
-                    <span className=''>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
-                            <path d="M15.25 25L6.25 16L15.25 7M7.5 16H25.75" stroke="#053559" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </span>
-                    <Heading className='font-medium'>
+                    <LuArrowLeft className='size-6 md:size-8 text-blueDarker' />
+                    <Heading className='font-medium text-base md:text-2xl'>
                         Create a New Campaign
                     </Heading>
                 </div>
-                <div>
+                <div className='md:block hidden'>
                     <Button variant='white'>Save to Draft</Button>
                 </div>
             </div>
             {/* body */}
-            <div className='flex bg-white rounded-2xl mt-4 shadow-cardShadow py-10 px-[100px] md:gap-[100px]'>
-                <div className=''>
+            <div className='bg-white rounded-2xl mt-4 shadow-cardShadow py-10 px-4 md:px-[100px] md:gap-[100px] '>
+                <div className='hidden md:flex'>
                     {createCampaignForms.map((createCampaignForm, idx) => (
                         <div key={idx} className='flex items-center gap-4 mb-8'>
                             <span className='grid place-items-center rounded-full border-2 border-blueDarker size-10'>
@@ -64,13 +62,13 @@ function CreateCampaign() {
                         <OverviewForm onClick={overviewFormSubmit} />
                     )}
                     {form === 'description' && (
-                        <DescriptionForm  onClick={descriptionFormSubmit}/>
+                        <DescriptionForm onClick={descriptionFormSubmit} />
                     )}
                     {form === 'scope' && (
                         <ScopeForm onClick={scopeFormSubmit} />
                     )}
                     {form === 'deliverables' && (
-                        <DeliverablesForm  onClick={deliverablesFormSubmit}/>
+                        <DeliverablesForm onClick={deliverablesFormSubmit} />
                     )}
                     {form === 'targetAudience' && (
                         <TargetAudienceForm onClick={targetAudienceFormSubmit} />
