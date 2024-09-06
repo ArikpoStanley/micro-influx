@@ -1,7 +1,6 @@
 'use client'
 
 import React from 'react'
-import Logo from './logo'
 import Image from 'next/image'
 import { campaignIcon, dropDownIcon, earningIcon, homeIcon, messagesIcon, progressIcon, settingsIcon } from "../helpers/svgs"
 import { usePathname } from 'next/navigation'
@@ -10,23 +9,26 @@ import { SideButtonProps } from '../types'
 import { CampaignShortcuts } from '../data/dummyDatas'
 import CampaignShortcut from './CampaignShortcut'
 import { isRequiredPage, } from '@/helpers'
+import { Heading } from './texts'
 
 export default function Sidebar() {
   const pathName = usePathname();
   const currentPage = pathName.substring(1);
 
   const SidebarOptions: Record<string, SideButtonProps> = {
-    dashboard: {name: 'Dashboard', icon: homeIcon(), active: currentPage.startsWith('dashboard'), path: '/dashboard', hasVariant: true},
-    campaigns: {name: 'Campaigns', icon: campaignIcon(), active: currentPage.startsWith('campaigns') || isRequiredPage(pathName, '/campaigns'), path: '/campaigns', hasVariant: true},
-    messages: {name: 'Messages', icon: messagesIcon(), active: currentPage.startsWith('messages'), path: '/messages', hasVariant: false},
-    earnings: {name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history') , path: '/earning-history', hasVariant: false},
-     transaction: {name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history' , path: '/transaction-history', hasVariant: true},
-    settings: {name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings', hasVariant: false},
+    dashboard: { name: 'Dashboard', icon: homeIcon(), active: currentPage.startsWith('dashboard'), path: '/dashboard', hasVariant: true },
+    campaigns: { name: 'Campaigns', icon: campaignIcon(), active: currentPage.startsWith('campaigns') || isRequiredPage(pathName, '/campaigns'), path: '/campaigns', hasVariant: true },
+    messages: { name: 'Messages', icon: messagesIcon(), active: currentPage.startsWith('messages'), path: '/messages', hasVariant: false },
+    earnings: { name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history'), path: '/earning-history', hasVariant: false },
+    transaction: { name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history', path: '/transaction-history', hasVariant: true },
+    settings: { name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings', hasVariant: false },
   }
   return (
     <aside className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
       <div>
-        <a href="/"><Logo /></a>
+        <a href="/">
+          <Heading className='text-[18px] font-bold'>Micro-Influx</Heading>
+        </a>
         <div className='flex relative mt-6'>
           <Image src='/images/Profile.png' height={48} width={48} className='rounded-[10px]' alt='User Avatar' />
           <div>
@@ -44,16 +46,16 @@ export default function Sidebar() {
       {/* Pages */}
       <div className='mt-6'>
         {Object.values(SidebarOptions).map((option, idx) => (
-          <SideBarBtn option={option} key={idx}/>
+          <SideBarBtn option={option} key={idx} />
         ))}
       </div>
 
       {/* Profile Information */}
       <div className='bg-[#E7F5FF] p-4 rounded-lg flex flex-col justify-center items-center gap-y-2 my-12'>
-          {progressIcon()}
-          <h5 className='text-[13px] minDesktop:text-[16px] text-primary font-bold'>Profile Information</h5>
-          <p className='text-[10px] minDesktop:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
-          <button className='bg-primary py-2 text-center text-[10px] minDesktop:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
+        {progressIcon()}
+        <h5 className='text-[13px] minDesktop:text-[16px] text-primary font-bold'>Profile Information</h5>
+        <p className='text-[10px] minDesktop:text-[12px] text-[#737373] text-center'>Enhance your chances of selection by completing your profile – a fully detailed profile attracts more opportunities!</p>
+        <button className='bg-primary py-2 text-center text-[10px] minDesktop:text-[12px] font-medium mt-3 text-white w-full rounded-md'>Complete my Profile</button>
       </div>
 
       {/* Campaign Shortcuts */}
@@ -63,7 +65,7 @@ export default function Sidebar() {
           <button className='bg-[#E7F5FF] text-[10px] text-primary py-1 px-2 rounded-[4px] font-medium'>View All</button>
         </div>
         {CampaignShortcuts.map((campaign, idx) => (
-          <CampaignShortcut campaign={campaign} key={idx}/>
+          <CampaignShortcut campaign={campaign} key={idx} />
         ))}
       </div>
     </aside>
