@@ -24,7 +24,7 @@ function InputField({
   ...props
 }: InputFieldProps) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col ">
       <label htmlFor="" className={cn('text-blueDarker font-medium text-base', labelClass)}>
         {label}
       </label>
@@ -38,6 +38,7 @@ function InputField({
           {
             'border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error': hasError,
           },
+          'placeholder:text-sm', 
           inputClass
         )}
       />
