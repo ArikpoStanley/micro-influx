@@ -30,7 +30,7 @@ export default function ProfieEditPage() {
       </header>
       <div className='midDesktop:grid grid-cols-5 gap-4'>
         <EditProfileSideInfo userType='brand' />
-        <div className='col-span-3'>
+        <div className='col-span-3 bg-white'>
           <EditProfileHeader />
           <div className='mt-16 minDesktop:mt-24 minDesktop:px-6'>
             <EditProfileFormBrand />
