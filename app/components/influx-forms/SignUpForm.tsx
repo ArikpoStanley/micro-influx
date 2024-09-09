@@ -38,11 +38,7 @@ function SignUpForm({ company }: SignUpFormProps) {
           />
           </div>
         </div>
-        <InputField
-          label="Email*"
-          labelClass="text-base"
-          placeholder="Enter your Email"
-        />
+        
 
         {company ? (
           <>
@@ -53,6 +49,12 @@ function SignUpForm({ company }: SignUpFormProps) {
             />
           </>
         ) : null}
+
+<InputField
+          label="Email*"
+          labelClass="text-base"
+          placeholder="Enter your Email"
+        />
         <div className="flex flex-col gap-8">
           <PasswordField
             label="Password*"
