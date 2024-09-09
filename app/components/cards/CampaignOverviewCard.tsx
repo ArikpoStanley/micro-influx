@@ -1,9 +1,7 @@
 import React from 'react'
 import CustomLink from '../texts/CustomLink'
 import Button from '@/components/buttons/Button'
-import Label from '@/components/texts/Label'
-
-
+import Badge from '@/components/texts/Badge'
 
 function CampaignOverviewCard() {
 
@@ -39,11 +37,11 @@ function CampaignOverviewCard() {
                         <span className='bg-blueDarker rounded-full w-1 h-1 mx-2'></span>
                         <p>3 hrs ago</p>
                     </div>
-                    <Label className='py-[10px] px-4 text-sm w-1/2' variant='blueDarker'>437 Submitted Applications</Label>
+                    <Badge className='py-[10px] px-4 text-sm w-1/2' variant='blueDarker'>437 Submitted Applications</Badge>
                 </div>
                 <div className='w-1/2 flex flex-col'>
                     <div className='flex justify-end'>
-                        <Label className='px-1 py-2 w-[45%]'>638 campaigns in total</Label>
+                        <Badge className='px-1 py-2 w-[45%]'>638 campaigns in total</Badge>
                     </div>
                     <div className='flex justify-end mt-9'>
                         {campaignDetails.map((item, idx) => (

@@ -3,6 +3,7 @@ import FormInput from './FormInput';
 import FormSelect from './FormSelect';
 import FormSubmitBtn from './FormSubmitBtn';
 import CustomSelectLabel from './CustomSelectLabel';
+import { Button } from '../buttons';
 
 export default function EditProfileFormBrand() {
     const [ personalInformation, setPersonalInformation ] = useState({
@@ -18,9 +19,9 @@ export default function EditProfileFormBrand() {
     });
 
     return (
-        <div>
+        <div className='pb-5'>
             <div className='flex flex-col gap-2'>
-            <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
+                 <h6 className='text-primary text-2xl font-medium mb-2'>Personal Information</h6>
                 <div className='grid minDesktop:grid-cols-2 gap-2 minDesktop:gap-4'>
                     <FormInput {
                         ...{ 
@@ -86,12 +87,8 @@ export default function EditProfileFormBrand() {
             />
             </div>
             <div className='mt-6 minDesktop:mt-10 minDesktop:flex-row flex-col flex gap-2 minDesktop:gap-4'>
-                <FormSubmitBtn {...{label: 'Save Changes', type: "fill", onClick: () => {
-                    //TODO: implement this method
-                }}} />
-                <FormSubmitBtn {...{label: 'Cancel', type: "outline", onClick: () => {
-                    //TODO: implement this method
-                }}} />
+                <Button>Save hanges</Button>
+                <Button variant='white'>Cancel</Button>
             </div>
         </div>
     )
