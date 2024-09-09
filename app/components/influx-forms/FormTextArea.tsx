@@ -4,11 +4,11 @@ import { Input } from 'antd'
 const { TextArea } = Input;
 
 interface InputProps {
-    name: string;
-    value: string;
+    name?: string;
+    value?: string;
     placeholder?: string;
     label: string;
-    onChange: (e: React.ChangeEvent<HTMLTextAreaElement>) => void;
+    onChange?: (e: React.ChangeEvent<HTMLTextAreaElement>) => void;
     rows?: number;
 }
 

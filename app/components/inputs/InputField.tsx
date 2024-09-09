@@ -24,7 +24,7 @@ function InputField({
   ...props
 }: InputFieldProps) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col ">
       <label htmlFor="" className={cn('text-blueDarker font-medium text-base', labelClass)}>
         {label}
       </label>
@@ -34,10 +34,11 @@ function InputField({
         placeholder={placeholder}
         style={{ width: width, height: height }}
         className={cn(
-          'rounded-[8px] px-3 py-3 border focus:outline-none focus:ring-[0.2px] transition border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker',
+          'rounded-[8px] px-3 placeholder-whiteDark py-3 border focus:outline-none focus:ring-[0.2px] transition border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker',
           {
             'border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error': hasError,
           },
+          'placeholder:text-sm', 
           inputClass
         )}
       />
