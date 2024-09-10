@@ -41,7 +41,7 @@ export default function Header() {
             <MobileSideMenu links={links} setShowMenu={setShowMenu} showMenu={showMenu} />
             <div className='hidden minDesktop:flex gap-8 xl:gap-10 font-thin'>
                 {links.map((link, idx) => (
-                    <a className={link.active ? 'text-primary font-semibold' : 'text-[#BFBFBF]'} href={link.path} key={idx}>{link.name}</a>
+                    <a className={link.active ? 'text-primary font-semibold' : 'text-whiteDarker'} href={link.path} key={idx}>{link.name}</a>
                 ))}
             </div>
             <div className='hidden minDesktop:flex gap-4'>
