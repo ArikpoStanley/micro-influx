@@ -15,7 +15,7 @@ function page() {
                         height={162}
                     />
                 </div>
-                <p className="text-[24px] mb-[10px] text-blueDarker font-medium">
+                <p className="text-[25px] mb-[10px] text-blueDarker font-medium">
                     Welcome <span className="font-bold"> Ngozika Uzoamaka Eke </span>
                 </p>
                 <p className="font-normal text-blueDarker ">

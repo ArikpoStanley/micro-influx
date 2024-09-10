@@ -24,8 +24,8 @@ function SignupRadioButton({
             <span className="w-[20px] h-[20px] rounded-full bg-primary block radio-indicator"></span>
           </div>
           <div>
-            <p className="font-medium text-base text-[#053559]">{title}</p>
-            <p>{description}</p>
+            <p className="font-medium text-[20px] text-[#053559] leading-8">{title}</p>
+            <p className="font-normal text-[14px] text-navyBlueNormal leading-6">{description}</p>
           </div>
         </div>
       </label>

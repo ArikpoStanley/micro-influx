@@ -33,6 +33,7 @@ const config: Config = {
         lightBlue: "#DBF0FF",
         cyanLight: "#EAF9F8",
         cyanNormal: "#259D92",
+        whiteLightHover: '#FAFAFA'
       },
       screens: {
         fold: "360px",

@@ -113,9 +113,13 @@ html {
 .text-editor .ql-container.ql-snow {
   border: none;
 }
+
+.ant-select{
+  border-color: transparent !important;;
+}
 .ant-select-selector {
-  /* whiteDark */
-  border-color: #bfbfbf !important;
+  /* blueDarker */
+  border-color: #053559 !important;
 }
 .ant-select-selector:active {
   /* blueDarker */
@@ -128,6 +132,10 @@ html {
 .ant-select-arrow {
   /* whiteDark */
   color: #bfbfbf !important;
+}
+.ant-select-arrow:focus {
+  /* blueDarker */
+  color: #053559 !important;
 }
 
 /* radio indicator */
