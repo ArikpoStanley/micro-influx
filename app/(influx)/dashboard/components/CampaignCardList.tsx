@@ -23,11 +23,11 @@ export default function CampaignCardList({ campaign }: { campaign: CampaignProps
                     </div>
                 </div>
                 <div className='flex items-center gap-2'>
-                    <p className='text-[13px] text-[#0D1821]'>Posted {campaign.posted}</p>
+                    <p className='text-[13px] text-navyBlueNormal'>Posted {campaign.posted}</p>
                     {campaign.bookmarked ? activeBookmarkIcon() : inactiveBookmarkIcon()}
                 </div>
             </div>
-            <p className='my-6 text-[#0D1821] text-[16px]'>{campaign.description}</p>
+            <p className='my-6 text-navyBlueNormal text-[16px]'>{campaign.description}</p>
             <div className="flex justify-between">
                 <div>
                     <p className='text-primary font-medium mb-1'>Channels</p>

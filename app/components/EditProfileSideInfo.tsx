@@ -31,7 +31,7 @@ export default function EditProfileSideInfo(props: Props) {
             </div>
           </div>
           {sideOptions[props.userType].map((option, index) => (
-            <div key={index} className='font-medium text-[#0D1821] py-6 px-4 border-b'>
+            <div key={index} className='font-medium text-navyBlueNormal py-6 px-4 border-b'>
               <p>{option}</p>
           </div>
           ))}

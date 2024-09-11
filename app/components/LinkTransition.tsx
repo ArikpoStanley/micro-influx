@@ -1,0 +1,33 @@
+'use client'
+import Link, { LinkProps } from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
+import React, { ReactNode } from 'react'
+interface TransitionLinkProps extends LinkProps {
+  children: ReactNode,
+  href: string,
+  className: string
+}
+const LinkTransition = ({ children, href, className, ...props }: TransitionLinkProps) => {
+  const router = useRouter();
+  const pathName = usePathname();
+  const handleClick = (e: any) => {
+    if(pathName === href) return;
+    if (!document.startViewTransition) {
+      return
+    } else {
+      e.preventDefault();
+      document.startViewTransition(() => {
+        router.push(href);
+      })
+    }
+  }
+  return (
+    <Link onClick={handleClick} href={href} {...props}>
+      <div className={className}>
+      {children}
+      </div>
+    </Link>
+  )
+}
+
+export default LinkTransition

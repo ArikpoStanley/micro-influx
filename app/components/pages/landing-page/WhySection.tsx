@@ -3,12 +3,10 @@ import WhyCard from '@/components/cards/WhyCard'
 import { whys } from '@/data/appData'
 import { motion } from 'framer-motion'
 import React from 'react'
+import { whySectionVariant } from './animConfig'
+
 
 export default function WhySection() {
-    const whyVariant = {
-        visible: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.5, ease: 'easeOut', delay: i * 0.2 } }),
-        hidden: { opacity: 0, y: 8 },
-    }
     return (
         <div>
             <div className='flex flex-col gap-4 mb-8 text-center minDesktop:text-left max-w-[1300px]'>
@@ -17,7 +15,7 @@ export default function WhySection() {
             </div>
             <div className='grid minDesktop:grid-cols-2 midDesktop:grid-cols-3 maxDesktop:grid-cols-4 gap-6 justify-center mx-auto'>
                 {whys.map((why, idx) => (
-                    <motion.div variants={whyVariant} initial='hidden' custom={idx} whileInView='visible' className="" key={idx}>
+                    <motion.div variants={whySectionVariant} initial='hidden' custom={idx} whileInView='visible' className="" key={idx}>
                         <WhyCard key={idx} why={why} />
                     </motion.div>
                 ))}

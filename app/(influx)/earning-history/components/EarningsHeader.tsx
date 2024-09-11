@@ -8,7 +8,7 @@ export default function EarningsHeader() {
   return (
     <div>
       <header className="hidden minDesktop:flex justify-between">
-        <h3 className="text-primary text-[31px] font-medium">History</h3>
+        <h3 className="text-primary text-[31px] font-medium page-header">History</h3>
         <SearchBar />
         <div>
           <ExportButton />

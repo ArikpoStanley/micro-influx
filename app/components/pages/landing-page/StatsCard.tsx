@@ -2,15 +2,12 @@ import { YoutubeIconColored } from '@/helpers/svgs'
 import { cn } from '@/helpers/utility'
 import React from 'react'
 import { motion } from 'framer-motion'
+import { statsVariants } from './animConfig'
 
-const StatsCard = ({customClassName, children, count}: {customClassName?: string, children: React.ReactNode, count: number}) => {
-  const statsVariants = {
-    visible: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.3, delay: i * 0.3 } }),
-    hidden: (i: number) => ({ opacity: 0, y: i == 1 ? 10: -10 }),
-  }
+const StatsCard = ({customClassName, children, delayBy}: {customClassName?: string, children: React.ReactNode, delayBy: number}) => {
 
   return (
-    <motion.div custom={count} animate="visible" variants={statsVariants} initial="hidden" className={cn('flex gap-3 py-1 px-2 backdrop-blur-[2px] bg-opacity-35  bg-[#e6e6e6] w-fit rounded-md items-center', customClassName)}>
+    <motion.div custom={delayBy} animate="visible" variants={statsVariants} initial="hidden" className={cn('flex gap-3 py-1 px-2 backdrop-blur-[2px] bg-opacity-35  bg-[#e6e6e6] w-fit rounded-md items-center', customClassName)}>
       <div className="info flex gap-2 items-center">
         <div className="w-5 h-5">
         {children}

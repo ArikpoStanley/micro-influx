@@ -10,8 +10,10 @@ import { CampaignShortcuts } from '../data/dummyDatas'
 import CampaignShortcut from './CampaignShortcut'
 import { isRequiredPage, } from '@/helpers'
 import { Heading } from './texts'
+import { forwardsOrBackwards } from '@/(influx)/layout'
+import LinkTransition from './LinkTransition'
 
-export default function Sidebar() {
+export default function Sidebar({ updateMainTransition }: { updateMainTransition: (direction: forwardsOrBackwards) => void }) {
   const pathName = usePathname();
   const currentPage = pathName.substring(1);
 
@@ -19,9 +21,23 @@ export default function Sidebar() {
     dashboard: { name: 'Dashboard', icon: homeIcon(), active: currentPage.startsWith('dashboard'), path: '/dashboard', hasVariant: true },
     campaigns: { name: 'Campaigns', icon: campaignIcon(), active: currentPage.startsWith('campaigns') || isRequiredPage(pathName, '/campaigns'), path: '/campaigns', hasVariant: true },
     messages: { name: 'Messages', icon: messagesIcon(), active: currentPage.startsWith('messages'), path: '/messages', hasVariant: false },
-    earnings: { name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history'), path: '/earning-history', hasVariant: false },
-    transaction: { name: 'Transaction History', icon: earningIcon(), active: currentPage === 'transaction-history', path: '/transaction-history', hasVariant: true },
-    settings: { name: 'Settings', icon: settingsIcon(), active: currentPage.startsWith('settings'), path: '/settings', hasVariant: false },
+    earning: { name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history'), path: '/earning-history', hasVariant: false },
+    transaction: { name: 'Transaction History', icon: earningIcon(), active: currentPage.startsWith('transaction-history'), path: '/transaction-history', hasVariant: true },
+    settings: { name: 'Settings', icon: settingsIcon(), active: currentPage == 'settings', path: '/settings', hasVariant: false },
+  }
+  function onSideBarClicked(option: string, isActiveOption: boolean) {
+    const order = ['dashboard', 'campaigns', 'messages', 'earning', 'transaction', 'settings']
+    console.log(currentPage)
+    console.log(option)
+    const indexOfCurrent = order.findIndex(item => currentPage.startsWith(item));
+    console.log(indexOfCurrent)
+    const indexOfOption = order.findIndex(item => item === option);
+    console.log(indexOfOption)
+    if (indexOfCurrent < indexOfOption) {
+      updateMainTransition('forwards');
+    } else if (indexOfCurrent > indexOfOption) {
+      updateMainTransition('backwards');
+    }
   }
   return (
     <aside className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
@@ -37,16 +53,18 @@ export default function Sidebar() {
             </h5>
             <p className='text-[16px] leading-7'>Lifestyle Influencer</p>
           </div>
-          <a href='/profile' className='absolute right-0 top-2'>
+          <LinkTransition href='/profile/brand' className='absolute right-0 top-2'>
             {dropDownIcon()}
-          </a>
+          </LinkTransition>
         </div>
       </div>
 
       {/* Pages */}
       <div className='mt-6'>
-        {Object.values(SidebarOptions).map((option, idx) => (
-          <SideBarBtn option={option} key={idx} />
+        {Object.entries(SidebarOptions).map(([key, option], idx) => (
+          <div onClick={(e) => onSideBarClicked(key, option.active)} key={idx}>
+            <SideBarBtn option={option} />
+          </div>
         ))}
       </div>
 

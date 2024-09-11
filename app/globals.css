@@ -1,4 +1,4 @@
-@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@ html {
 }
 
 .sfPro-display {
-  font-family: "SF Pro Display", sans-serif;
+  font-family: 'SF Pro Display', sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -29,7 +29,7 @@ html {
 }
 
 .underline-animation::after {
-  content: "";
+  content: '';
   position: absolute;
   width: 100%;
   transform: scaleX(0);
@@ -73,16 +73,52 @@ html {
   background-clip: padding-box;
 }
 
-.self-scroll::-webkit-scrollbar {
+.main::-webkit-scrollbar {
   width: 12px;
 }
 
-.self-scroll::-webkit-scrollbar-thumb {
+.main::-webkit-scrollbar-thumb {
   background-color: #053559;
   border: 4px solid transparent;
   border-radius: 8px;
   background-clip: padding-box;
 }
+
+.main {
+  view-transition-name: main;
+  contain: paint;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+@keyframes fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes slide-from-right {
+  from { transform: translateX(30px); }
+}
+
+@keyframes slide-to-left {
+  to { transform: translateX(-30px); }
+}
+
+::view-transition-old(main) {
+  animation: 90ms cubic-bezier(0.4, 0, 1, 1) both fade-out,
+    300ms cubic-bezier(0.4, 0, 0.2, 1) both slide-to-left;
+}
+
+::view-transition-new(main) {
+  animation: 210ms cubic-bezier(0, 0, 0.2, 1) 90ms both fade-in,
+    300ms cubic-bezier(0.4, 0, 0.2, 1) both slide-from-right;
+}
+
+
+/* .page-header {
+  view-transition-name: page-header;
+} */
 
 .user {
   align-self: flex-end;
@@ -433,3 +469,27 @@ input ~ label .radio-border {
 }
 
 /* hero responsive styles */
+
+/* header scroll related */
+.header-initial {
+  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4;
+  position: relative;
+}
+
+.header-scrolled {
+  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-white/80;
+  mix-blend-mode: revert;
+  animation: header-in 0.5s;
+  animation-timing-function: ease-out;
+}
+
+.header-scrolled ~ div > main {
+  /* space needed from the top when the header is absolutely positioned */
+  margin-top: 68px;
+}
+
+@keyframes header-in {
+  from {
+    transform: translateY(-20px);
+  }
+}

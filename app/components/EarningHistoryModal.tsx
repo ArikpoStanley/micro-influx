@@ -198,7 +198,7 @@ export const EarningHistoryModal: React.FC<ModalProps> = ({ isOpen, onClose, chi
 //                   Campaign Description
 //                 </h1>
 
-//                 <p className="font-normal text-xs text-[#0D1821] leading-5">
+//                 <p className="font-normal text-xs text-navyBlueNormal leading-5">
 //                   Egestas ullamcorper aliquam odio et. Non et dignissim eget
 //                   congue arcu leo lectus risus integer. Id laoreet suspendisse
 //                   sit scelerisque venenatis sit odio. Et suspendisse praesent

@@ -9,30 +9,11 @@ import Image from 'next/image';
 import DottedAvatar from './DottedAvatar';
 import StatsCard from './StatsCard';
 import { InstagramIconColored, YoutubeIconColored } from '@/helpers/svgs';
+import { avatarVariant, baseDelay, baseVariants, heroManVariant } from './animConfig';
 
 export default function HeroSection() {
   const rootLandingPageImageSrc = '/images/landing_page'
-  /**
-   * Animation plan
-   * dotted avatars stagger in y axis
-   * followed by influencer cards x axis
-   * followed by brand cards x axis
-   * followed by stats cards y axis
-   * man comes up in between all of this
-   */
-  let baseDelay = 0.3;
-  const baseVariants = {
-    visible: { opacity: 1, y: 0, transition: { duration: 1, } },
-    hidden: { opacity: 0, y: 10 },
-  }
-  const heroVariants = {
-    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: 'easeOut', delay: baseDelay } },
-    hidden: { opacity: 0, y: -15 },
-  }
-  const avatarVariant = {
-    visible: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 1, ease: 'easeInOut', delay: i * baseDelay } }),
-    hidden: { opacity: 0, y: 10 },
-  }
+
   return (
     <motion.div variants={baseVariants} initial="hidden" animate="visible" className='relative hero-section'>
       <div className="hero-images relative">
@@ -44,7 +25,7 @@ export default function HeroSection() {
           <DottedAvatar imageSrc={`${rootLandingPageImageSrc}/circle-2.jpeg`} customClassName='hero_circle_left hero_circle' />
         </motion.div>
 
-        <motion.div variants={heroVariants} initial="hidden" animate="visible">
+        <motion.div variants={heroManVariant} initial="hidden" animate="visible">
           <HeroMan />
         </motion.div>
 
@@ -56,13 +37,13 @@ export default function HeroSection() {
 
         <HomeBrandCard dotPosition='bottom-left' position='left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_brand hero_brand" />
 
-        <StatsCard customClassName='stats-left hero_stats left-[150px] left-[10px]' count={1}>
+        <StatsCard customClassName='stats-left hero_stats left-[150px] left-[10px]' delayBy={1}>
           <YoutubeIconColored />
         </StatsCard>
-        <StatsCard customClassName='stats-right hero_stats' count={2}>
+        <StatsCard customClassName='stats-right hero_stats' delayBy={2}>
           <InstagramIconColored />
         </StatsCard>
-        <StatsCard customClassName='stats-right hero_stats hidden stats-right-2' count={2}>
+        <StatsCard customClassName='stats-right hero_stats hidden stats-right-2' delayBy={2}>
           <InstagramIconColored />
         </StatsCard>
       </div>

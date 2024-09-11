@@ -22,11 +22,11 @@ export default function CampaignCardGrid({ campaign }: { campaign: CampaignProps
                     </div>
                 </div>
                 <div className='flex items-center gap-1'>
-                    <p className='ml-auto text-[10px] text-[#0D1821]'>Posted {campaign.posted}</p>
+                    <p className='ml-auto text-[10px] text-navyBlueNormal'>Posted {campaign.posted}</p>
                     {campaign.bookmarked ? activeBookmarkIcon() : inactiveBookmarkIcon()}
                 </div>
             </div>
-            <p className='my-3 text-[#0D1821] text-[13px] font-medium'>{campaign.description.slice(0, 100)}</p>
+            <p className='my-3 text-navyBlueNormal text-[13px] font-medium'>{campaign.description.slice(0, 100)}</p>
             <div className='mb-3'>
                 <p className='text-primary font-medium mb-1 text-[13px]'>Channels</p>
                 <CampaignChannels />
