@@ -51,7 +51,7 @@ export default function InfluencerApplicationCardList() {
           <p>Abuja, Nigeria</p>
         </div>
       </div>
-      <p className="my-6 text-[#0D1821]">
+      <p className="my-6 text-navyBlueNormal">
         <span className="text-primary font-bold">My Bio:</span> sit lectus
         feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem.
         Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum

@@ -17,7 +17,7 @@ function SignUpForm({ company }: SignUpFormProps) {
         <GoogleAuthButton>Sign up with Google</GoogleAuthButton>
       </div>
       <div className="flex justify-center items-center my-4">
-        <p className="text-[#0D1821]">OR</p>
+        <p className="text-navyBlueNormal">OR</p>
       </div>
       <div className="space-y-4 mb-[20px] w-full">
         <div className="flex md:flex-row flex-col md:gap-2 gap-4">

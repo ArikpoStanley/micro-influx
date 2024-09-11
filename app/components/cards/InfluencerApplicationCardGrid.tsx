@@ -35,7 +35,7 @@ export default function InfluencerApplicationCardGrid() {
                     <p>91% Job success</p>
                 </div>
             </div>
-            <p className='my-3 text-[#0D1821] text-[13px] font-medium'><span className='text-primary font-bold'>My Bio:</span> sit lectus feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem. Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare. Lectus nullam tristique.</p>
+            <p className='my-3 text-navyBlueNormal text-[13px] font-medium'><span className='text-primary font-bold'>My Bio:</span> sit lectus feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem. Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare. Lectus nullam tristique.</p>
         </div>
     )
 }

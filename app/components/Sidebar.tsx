@@ -11,6 +11,7 @@ import CampaignShortcut from './CampaignShortcut'
 import { isRequiredPage, } from '@/helpers'
 import { Heading } from './texts'
 import { forwardsOrBackwards } from '@/(influx)/layout'
+import LinkTransition from './LinkTransition'
 
 export default function Sidebar({ updateMainTransition }: { updateMainTransition: (direction: forwardsOrBackwards) => void }) {
   const pathName = usePathname();
@@ -52,9 +53,9 @@ export default function Sidebar({ updateMainTransition }: { updateMainTransition
             </h5>
             <p className='text-[16px] leading-7'>Lifestyle Influencer</p>
           </div>
-          <a href='/profile' className='absolute right-0 top-2'>
+          <LinkTransition href='/profile/brand' className='absolute right-0 top-2'>
             {dropDownIcon()}
-          </a>
+          </LinkTransition>
         </div>
       </div>
 

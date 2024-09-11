@@ -86,6 +86,7 @@ html {
 
 .main {
   view-transition-name: main;
+  contain: paint;
 }
 
 @keyframes fade-in {

@@ -16,7 +16,7 @@ export default function CustomSelectLabel(props: Props) {
         width={24}  
         height={16} 
       />
-      <p className='text-[16px] text-[#0D1821]'>{props.label}</p>
+      <p className='text-[16px] text-navyBlueNormal'>{props.label}</p>
     </div>
   )
 }

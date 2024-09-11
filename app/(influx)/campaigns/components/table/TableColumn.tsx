@@ -15,13 +15,13 @@ export default function TableColumn({ data, headers }: { data: CampaignProps, he
             </div>
             {/* {headers.slice(1).map((header, index) => <p className='' key={index}>{data[header.key as keyof CampaignProps]}</p>)} */}
         
-            <p className='text-[#0D1821]'>{data[headers[1].key as keyof CampaignProps]}</p>
+            <p className='text-navyBlueNormal'>{data[headers[1].key as keyof CampaignProps]}</p>
              
         
             <CampaignStatus status={status}  />
         
         
-            <p className='font-medium text-[#0D1821] minDesktop:pl-14'>{data[headers[3].key as keyof CampaignProps]}</p>
+            <p className='font-medium text-navyBlueNormal minDesktop:pl-14'>{data[headers[3].key as keyof CampaignProps]}</p>
             
         
         </div>

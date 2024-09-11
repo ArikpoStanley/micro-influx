@@ -33,12 +33,12 @@ export default function TableColumn({
         </div>
       </div>
       {/* {headers.slice(1).map((header, index) => <p className='' key={index}>{data[header.key as keyof CampaignProps]}</p>)} */}
-      <p className="text-[#0D1821]">
+      <p className="text-navyBlueNormal">
         {data[headers[1].key as keyof CampaignProps]}
       </p>
       <TransactionsStatus status={status} />
       <div className="flex items-center gap-20">
-        <p className="font-medium text-[#0D1821]">
+        <p className="font-medium text-navyBlueNormal">
           {data[headers[3].key as keyof CampaignProps]}
         </p>
         <svg

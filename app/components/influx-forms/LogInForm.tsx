@@ -12,7 +12,7 @@ function SignInForm() {
                 <GoogleAuthButton>Sign in with Google</GoogleAuthButton>
             </div>
             <div className="flex justify-center items-center my-4">
-                <p className="text-[#0D1821]">OR</p>
+                <p className="text-navyBlueNormal">OR</p>
             </div>
             <div className="space-y-[30px] mb-[20px]">
                 <div className='flex flex-col gap-4'>
