@@ -57,10 +57,10 @@ export default function BrandTab({ tabs }: TabProps) {
       </ul>
       <div className="w-full mt-4">
         <div className="hidden minDesktop:grid grid-cols-5 gap-2 justify-between items-center text-[13px] px-6 py-4 border-t-[0.2px] border-b-[2px]">
-          <div className="font-normal text-base leading-6 col-span-2">Campaign Title</div>
-          <div className="font-normal text-base leading-6">Date</div>
-          <div className="font-normal text-base leading-6">Status</div>
-          <div className="font-normal text-base leading-6">Amount</div>
+          <div className="font-normal text-primary text-base leading-6 col-span-2">Campaign Title</div>
+          <div className="font-normal text-primary text-base leading-6">Date</div>
+          <div className="font-normal text-primary text-base leading-6">Status</div>
+          <div className="font-normal text-primary text-base leading-6">Amount</div>
         </div>
         {tabs[activeTab] === "Saved" ? (
           <BrandRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />

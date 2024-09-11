@@ -24,7 +24,7 @@ export default function ProfileInfo() {
                 </div>
             </div>
 
-            <div className='text-[#0D1821]'>Complete your profile with details showcasing your skills and personality. Stand out and attract more opportunities.</div>
+            <div className='text-navyBlueNormal'>Complete your profile with details showcasing your skills and personality. Stand out and attract more opportunities.</div>
         </div>
     )
 }
