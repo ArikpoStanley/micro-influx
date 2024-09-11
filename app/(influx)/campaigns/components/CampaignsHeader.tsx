@@ -7,7 +7,7 @@ export default function CampaignsHeader() {
     return (
         <div>
             <header className='hidden minDesktop:flex justify-between'>
-                <h3 className='text-primary text-[31px] font-medium'>Campaigns</h3>
+                <h3 className='text-primary text-[31px] font-medium page-header'>Campaigns</h3>
                 <SearchBar />
                 <HeaderNotifBtns />
             </header>

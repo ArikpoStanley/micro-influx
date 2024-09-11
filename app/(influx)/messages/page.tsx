@@ -10,7 +10,7 @@ const Page = () => {
   return (
     <>
       <header className='hidden minDesktop:flex justify-between'>
-        <h3 className='text-primary text-[31px] font-medium'>Chats</h3>
+        <h3 className='text-primary text-[31px] font-medium page-header'>Chats</h3>
         <HeaderNotifBtns />
       </header>
 
