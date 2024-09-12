@@ -13,7 +13,6 @@ import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
 import TransactionsDetailPageHeader from '@/(influx)/transaction-history/influencer/components/TransactionsDetailPageHeader'
 import TransactionsDetailPageBody from '@/(influx)/transaction-history/influencer/components/TransactionsDetailPageBody'
 import TransactionsReciept from '@/(influx)/transaction-history/influencer/components/TransactionsReceipt'
-import Link from 'next/link'
 import useGoBack from '@/hooks/useGoBack'
 
 export default function TransactionDetailPage() {
