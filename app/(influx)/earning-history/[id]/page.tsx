@@ -13,21 +13,24 @@ import ShareCampaignBtn from '@/components/buttons/ShareCampaignBtn'
 import EarningsDetailPageHeader from '../components/EarningsDetailPageHeader'
 import EarningsDetailPageBody from '../components/EarningsDetailPageBody'
 import EarningsReciept from '../components/EarningsReceipt'
+import useGoBack from '@/hooks/useGoBack'
 
 export default function EarningsDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find((campaign: CampaignProps) => campaign.id === +id);
+  const goBack = useGoBack();
+
   return (
     <>
       <div className="flex justify-between items-center">
         <div className="flex items-center gap-2">
-          <a className='minDesktop:hidden' href='/campaigns'>{tailedBackArrowSm()}</a>
-           <a className='hidden minDesktop:block' href='/campaigns'>{tailedBackArrow()}</a>
+          <div className='minDesktop:hidden cursor-pointer' onClick={goBack}>{tailedBackArrowSm()}</div>
+          <div className='hidden minDesktop:block cursor-pointer' onClick={goBack}>{tailedBackArrow()}</div>
           <h4 className='text-2xl font-medium text-primary hidden minDesktop:block'>{campaign?.status} Campaigns /</h4><span className='text-lg font-normal'>{campaign?.title}</span>
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === 'ongoing' && <div className='hidden minDesktop:block'>
-          <SquareButton text="" onClick={() => {}} />
+          <SquareButton text="" onClick={() => { }} />
         </div>}
       </div>
       {campaign && <div className='mt-4'>
