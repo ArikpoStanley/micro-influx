@@ -480,7 +480,7 @@ input ~ label .radio-border {
   @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-white/80;
   mix-blend-mode: revert;
   animation: header-in 0.5s;
-  animation-timing-function: ease-out;
+  animation-timing-function: cubic-bezier(0.545, 0.840, 0.000, 1.060);
 }
 
 .header-scrolled ~ div > main {
@@ -490,6 +490,6 @@ input ~ label .radio-border {
 
 @keyframes header-in {
   from {
-    transform: translateY(-20px);
+    transform: translateY(-30px);
   }
 }
