@@ -6,7 +6,7 @@ export default function ExploreHeader() {
   return (
     <div>
         <div className='flex justify-between items-center'>
-            <h4 className='text-[31px] text-primary font-medium'>Explore Campaigns</h4>
+            <h4 className='text-[18px] text-blueDarker font-medium'>Explore Campaigns</h4>
             <SearchBar />
         </div>
         <SearchResult />
