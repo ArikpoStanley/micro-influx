@@ -41,7 +41,7 @@ export default function ProfileHeader({ editOption = true }: ProfileHeaderProps)
                             <p>Software Engineer</p>
                         </div>
                     </div>
-                    <div className='minDesktop:flex text-noemal minDesktop:text-base text-blueDarker items-center gap-10 font-medium'>
+                    <div className='minDesktop:flex text-sm minDesktop:text-base text-blueDarker items-center gap-10 font-medium'>
                         <div className='flex gap-2 my-2 minDesktop:my-0'>
                             <div>{announceIcon()}</div>
                             <p>63 Successful campaigns</p>
