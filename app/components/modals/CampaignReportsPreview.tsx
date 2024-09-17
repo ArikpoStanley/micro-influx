@@ -8,6 +8,7 @@ import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
 
 
+
 interface ModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -21,7 +22,7 @@ export const CampaignReportsPreview: React.FC<ModalProps> = ({
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
       <div className="bg-white text-primary p-4 rounded-lg">
         <ModalHeader title="Report" onClose={onClose} />
-        <div className="content w-[450px] mt-4">
+        <div className="content max-w-[300px] md:max-w-[450px] mt-4">
           
         <div className="flex flex-col gap-1">
           <div className='col-span-2 py-4 px-6 bg-[url("/images/financialOverviewBG.png")] bg-cover rounded-lg gap-4'>

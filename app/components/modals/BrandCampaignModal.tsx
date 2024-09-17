@@ -6,8 +6,10 @@ import ReactDOM from "react-dom";
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
+// src/components/Modal.tsx
 
 interface ModalProps {
+  
   isOpen: boolean;
   onClose: () => void;
 }
@@ -20,7 +22,7 @@ export const BrandCampaignModal: React.FC<ModalProps> = ({
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
       <div className="bg-white text-primary p-4 rounded-lg">
         <ModalHeader  onClose={onClose} />
-        <div className="content w-[358px]  md:w-[600px] mt-4">
+        <div className="content max-w-[358px] md:max-w-[600px] mt-4">
         <div className="flex flex-col items-center text-center">
           <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
             <Image

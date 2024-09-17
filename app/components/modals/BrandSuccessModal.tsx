@@ -21,7 +21,7 @@ export const BrandSuccessModal: React.FC<ModalProps> = ({
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
       <div className="bg-white text-primary p-4 rounded-lg">
         <ModalHeader title="Report" onClose={onClose} />
-        <div className="content w-[600px] mt-4">
+        <div className="content max-w-[326]   md:max-w-[600px] mt-4">
         <div className="flex flex-col items-center text-center p-4">
           <div className="relative w-[90px] h-[92px] rounded-lg overflow-hidden mb-4">
             <Image
