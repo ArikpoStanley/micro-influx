@@ -1,9 +1,5 @@
-// src/components/Modal.tsx
-// src/components/Modal.tsx
-"use client";
 import { Button } from "@/components/Button";
-import React, { ReactNode } from "react";
-import ReactDOM from "react-dom";
+import React from "react";
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
@@ -144,9 +140,9 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
 
           <div>
             <div className="flex font-medium text-base text-blueDarker leading-6 tracking-tighter mb-2">
-              <div className="hidden sm:block">Add Attachements</div>
+              <div className="hidden sm:block">Add Attachments</div>
 
-              <div className="sm:hidden">Add Attachement(s)</div>
+              <div className="sm:hidden">Add Attachment(s)</div>
             </div>
             <div className="flex items-center gap-2">
               <div className="relative w-[115px] h-[110px] items-center rounded-lg overflow-hidden">

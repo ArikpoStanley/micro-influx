@@ -32,7 +32,7 @@ export const BrandActiveModal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
             </div>
 
             <div className="w-full text-whiteDarker text-[16px] leading-6 break-words font-normal mt-4">
-              🎉 Exciting news! Your campaign is all set and ready for completion. 🚀 All conditions have been met, and you're just a step away from wrapping it up with <span className="text-black">[Influencer’s Name]</span>. Finalize all activities and ensure a successful conclusion to your campaign. If you have any questions or need assistance, contact our <span className="text-blueNormal"> customer support.</span>
+              🎉 Exciting news! Your campaign is all set and ready for completion. 🚀 All conditions have been met, and you&apos;re just a step away from wrapping it up with <span className="text-black">[Influencer’s Name]</span>. Finalize all activities and ensure a successful conclusion to your campaign. If you have any questions or need assistance, contact our <span className="text-blueNormal"> customer support.</span>
             </div>
 
             <div className="mt-4 w-full flex flex-col-reverse gap-2 items-center md:flex-row md:gap-2">

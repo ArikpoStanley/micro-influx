@@ -1,8 +1,15 @@
 'use client';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
+import { useEffect, useState } from 'react';
 
 function Modal({ children, onClose }: { children: React.ReactNode, onClose: () => void }) {
+  const [document, setDocument] = useState<Document>();
+  useEffect(() => {
+    setDocument(window.document);
+    return () => setDocument(undefined);
+  },[])
+  if(!document) return null;
   return createPortal(
     <>
       <motion.div
