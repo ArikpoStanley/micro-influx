@@ -7,9 +7,9 @@ import React from 'react'
 
 export default function DashboardHeader() {
   return (
-    <div>
+    <div className=''>
       <header className='hidden lg:flex justify-between'>
-        <h3 className='text-primary text-[31px] font-medium'>Dashboard</h3>
+        <h3 className='text-blueDarker text-[18px] font-medium'>Dashboard</h3>
         <HeaderNotifBtns />
       </header>
 
