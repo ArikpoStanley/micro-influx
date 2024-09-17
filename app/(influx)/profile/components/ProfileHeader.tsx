@@ -32,16 +32,16 @@ export default function ProfileHeader({ editOption = true }: ProfileHeaderProps)
                 <div className='minDesktop:flex justify-between items-end px-6 border-none'>
                     <div className='mt-16 minDesktop:mt-[85px] font-medium'>
                         <div className='flex items-center gap-2'>
-                            <Heading>Michael John</Heading>
+                            <Heading className='text-xl md:text-[25px]'>Michael John</Heading>
                             <div>{verifiedIcon()}</div>
                         </div>
-                        <div className='flex gap-4 items-center text-[13px] minDesktop:text-base mt-1 text-whiteDarker font-medium'>
+                        <div className='flex gap-4 items-center text-sm minDesktop:text-base mt-1 text-whiteDarker font-medium'>
                             <p>DevHeit</p>
                             <div>{dot()}</div>
                             <p>Software Engineer</p>
                         </div>
                     </div>
-                    <div className='minDesktop:flex text-[13px] minDesktop:text-base text-blueDarker items-center gap-10 font-medium'>
+                    <div className='minDesktop:flex text-noemal minDesktop:text-base text-blueDarker items-center gap-10 font-medium'>
                         <div className='flex gap-2 my-2 minDesktop:my-0'>
                             <div>{announceIcon()}</div>
                             <p>63 Successful campaigns</p>
