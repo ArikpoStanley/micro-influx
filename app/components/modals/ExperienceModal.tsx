@@ -16,8 +16,8 @@ export const ExperienceModal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
   return (
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
       <div className="bg-white text-primary p-4 rounded-lg">
-        <ModalHeader title="How would you rate your experience?" titleClassName=" text-center " onClose={onClose} />
-        <div className="content w-[457px] mt-4">
+        <ModalHeader title="How would you rate your experience?" titleClassName=" text-center text-[20px] w-[320px] m-auto " onClose={onClose} />
+        <div className="content md:max-w-[457px] mt-4">
           <div className="flex flex-col gap-1">
             
             
