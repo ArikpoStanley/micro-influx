@@ -3,9 +3,7 @@ import React from 'react'
 
 const BrandModalsPage = () => {
   return (
-    <div>
-      <BrandModals />
-    </div>
+    <BrandModals />
   )
 }
 
