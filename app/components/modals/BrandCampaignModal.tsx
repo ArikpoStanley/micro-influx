@@ -6,8 +6,10 @@ import ReactDOM from "react-dom";
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
+// src/components/Modal.tsx
 
 interface ModalProps {
+  
   isOpen: boolean;
   onClose: () => void;
 }

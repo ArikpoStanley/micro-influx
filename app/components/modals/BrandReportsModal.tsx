@@ -1,4 +1,5 @@
 // src/components/Modal.tsx
+// src/components/Modal.tsx
 "use client";
 import { Button } from "@/components/Button";
 import React, { ReactNode } from "react";
@@ -8,6 +9,7 @@ import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
 
 interface ModalProps {
+  
   isOpen: boolean;
   onClose: () => void;
 }

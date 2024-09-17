@@ -14,10 +14,12 @@ import BrandDetailPageBody from '../components/BrandDetailPageBody'
 import BrandReciept from '../components/BrandReceipt'
 import BrandDetailCard from '../components/BrandDetailCard'
 import BrandDetailCardHeader from '../components/BrandDetailCardHeader'
+import useGoBack from '@/hooks/useGoBack'
 
 export default function BrandDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find((campaign: CampaignProps) => campaign.id === +id);
+  const goBack = useGoBack();
 
   const chatHeaderData = {
     influencerName: "Influencer's Name",
@@ -25,7 +27,6 @@ export default function BrandDetailPage() {
     image: "/images/campaign1.png",
     price: "$3,500"
   };
-
 
   const brandfooterData = {
     influencer: "Hired Influencers",
@@ -37,13 +38,13 @@ export default function BrandDetailPage() {
     <>
       <div className="flex justify-between items-center">
         <div className="flex items-center gap-2">
-          <a className='minDesktop:hidden' href='/campaigns'>{tailedBackArrowSm()}</a>
-           <a className='hidden minDesktop:block' href='/campaigns'>{tailedBackArrow()}</a>
+          <div className='minDesktop:hidden cursor-pointer' onClick={goBack}>{tailedBackArrowSm()}</div>
+          <div className='hidden minDesktop:block cursor-pointer' onClick={goBack}>{tailedBackArrow()}</div>
           <h4 className='text-2xl font-medium text-primary hidden minDesktop:block'>{campaign?.status} Campaigns /</h4><span className='text-lg font-normal'>{campaign?.title}</span>
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === 'ongoing' && <div className='hidden minDesktop:block'>
-          <SquareButton text="" onClick={() => {}}/>
+          <SquareButton text="" onClick={() => { }} />
         </div>}
       </div>
       {campaign && <div className='mt-4'>
@@ -55,17 +56,17 @@ export default function BrandDetailPage() {
       </div>}
       <div className='flex flex-col gap-8'>
         <div className='mt-4'>
-      <BrandDetailCardHeader data={brandfooterData}/>
-      </div>
+          <BrandDetailCardHeader data={brandfooterData} />
+        </div>
         <div>
-      <BrandDetailCard data={chatHeaderData}/>
-      </div>
-      <div>
-      <BrandDetailCard data={chatHeaderData}/>
-      </div>
-      <div>
-      <BrandDetailCard data={chatHeaderData}/>
-      </div>
+          <BrandDetailCard data={chatHeaderData} />
+        </div>
+        <div>
+          <BrandDetailCard data={chatHeaderData} />
+        </div>
+        <div>
+          <BrandDetailCard data={chatHeaderData} />
+        </div>
 
       </div>
     </>

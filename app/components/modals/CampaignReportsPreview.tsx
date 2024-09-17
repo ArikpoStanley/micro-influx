@@ -8,6 +8,7 @@ import { ModalHeader } from "./ModalHeader";
 import Image from "next/image";
 
 
+
 interface ModalProps {
   isOpen: boolean;
   onClose: () => void;
