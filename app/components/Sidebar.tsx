@@ -13,7 +13,7 @@ import { Heading } from './texts'
 import { forwardsOrBackwards } from '@/(influx)/layout'
 import LinkTransition from './LinkTransition'
 
-export default function Sidebar({ updateMainTransition }: { updateMainTransition: (direction: forwardsOrBackwards) => void }) {
+export default function Sidebar() {
   const pathName = usePathname();
   const currentPage = pathName.substring(1);
 
@@ -24,20 +24,6 @@ export default function Sidebar({ updateMainTransition }: { updateMainTransition
     earning: { name: 'Earning History', icon: earningIcon(), active: currentPage === 'earning-history' || isRequiredPage(pathName, '/earning-history'), path: '/earning-history', hasVariant: false },
     transaction: { name: 'Transaction History', icon: earningIcon(), active: currentPage.startsWith('transaction-history'), path: '/transaction-history', hasVariant: true },
     settings: { name: 'Settings', icon: settingsIcon(), active: currentPage == 'settings', path: '/settings', hasVariant: false },
-  }
-  function onSideBarClicked(option: string, isActiveOption: boolean) {
-    const order = ['dashboard', 'campaigns', 'messages', 'earning', 'transaction', 'settings']
-    console.log(currentPage)
-    console.log(option)
-    const indexOfCurrent = order.findIndex(item => currentPage.startsWith(item));
-    console.log(indexOfCurrent)
-    const indexOfOption = order.findIndex(item => item === option);
-    console.log(indexOfOption)
-    if (indexOfCurrent < indexOfOption) {
-      updateMainTransition('forwards');
-    } else if (indexOfCurrent > indexOfOption) {
-      updateMainTransition('backwards');
-    }
   }
   return (
     <aside className='hidden minDesktop:block px-4 py-10 minDesktop:p-10 shadow-md rounded-r-2xl minDesktop:rounded-none max-w-80 overflow-y-auto minDesktop:max-h-screen chat scrollbar-none'>
@@ -61,10 +47,8 @@ export default function Sidebar({ updateMainTransition }: { updateMainTransition
 
       {/* Pages */}
       <div className='mt-6'>
-        {Object.entries(SidebarOptions).map(([key, option], idx) => (
-          <div onClick={(e) => onSideBarClicked(key, option.active)} key={idx}>
-            <SideBarBtn option={option} />
-          </div>
+        {Object.values(SidebarOptions).map((option, idx) => (
+          <SideBarBtn option={option} key={idx} />
         ))}
       </div>
 

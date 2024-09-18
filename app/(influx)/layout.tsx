@@ -10,14 +10,10 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [mainClass, setMainClass] = useState<forwardsOrBackwards>('forwards');
-  function updateMainTransition(type: forwardsOrBackwards) {
-    setMainClass(type);
-  }
   return (
     <div className='mx-auto w-full max-w-screen minDesktop:max-w-[1440px] flex'>
-      <Sidebar updateMainTransition={updateMainTransition}/>
-      <main className={cn('px-2 minDesktop:mx-auto w-full py-4 minDesktop:py-10 ipadMiniAbove:px-6 bg-white md:bg-whiteLightHover overflow-y-auto minDesktop:max-h-screen main', `main-${mainClass}`)}>
+      <Sidebar/>
+      <main className='px-2 minDesktop:mx-auto w-full py-4 minDesktop:py-10 ipadMiniAbove:px-6 bg-white md:bg-whiteLightHover overflow-y-auto minDesktop:max-h-screen main'>
         {children}
       </main>
     </div>

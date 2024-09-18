@@ -22,7 +22,7 @@ const LinkTransition = ({ children, href, className, ...props }: TransitionLinkP
     }
   }
   return (
-    <Link onClick={handleClick} href={href} {...props}>
+    <Link prefetch onClick={handleClick} href={href} {...props}>
       <div className={className}>
       {children}
       </div>
