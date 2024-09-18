@@ -6,14 +6,14 @@ import React from 'react'
 
 export default function CampaignCardList({ campaign }: { campaign: CampaignProps }) {
     return (
-        <div className='my-4 rounded-2xl shadow-md p-6 hidden minDesktop:block'>
+        <div className='my-4 rounded-2xl shadow-md p-6 hidden minDesktop:block bg-white'>
             <div className='flex justify-between items-start'>
                 <div className='flex items-center'>
                     <Image height={64} width={64} src={campaign.image} alt={campaign.title} />
                     <div>
                         <h5 className='text-xl font-bold text-primary'>{campaign.title}</h5>
                         
-                        <div className='flex items-center gap-2 font-medium text-[#595959]'>
+                        <div className='flex items-center gap-2 font-medium font-base text-whiteDarker'>
                             <p>{campaign.brand}</p>
                             <div className='text-black'>
                                 {dot()}
