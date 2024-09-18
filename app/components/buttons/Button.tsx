@@ -27,14 +27,11 @@ function Button({ children, className, rightIcon, leftIcon, variant = 'blue', ..
                 </div>
             )}
             {children}
-
             {rightIcon && (
                 <div className='ml-2'>
                     {rightIcon}
                 </div>
             )}
-
-
         </button>
     )
 }

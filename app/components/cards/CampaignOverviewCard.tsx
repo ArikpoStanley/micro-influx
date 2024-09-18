@@ -2,6 +2,7 @@ import React from 'react'
 import CustomLink from '../texts/CustomLink'
 import Button from '@/components/buttons/Button'
 import Badge from '@/components/texts/Badge'
+import { TbExternalLink } from "react-icons/tb";
 
 function CampaignOverviewCard() {
 
@@ -27,7 +28,7 @@ function CampaignOverviewCard() {
         <div className='bg-white p-6 rounded-[16px] shadow-sm text-blueDarker'>
             <div className='flex justify-between border-b py-4 mb-6'>
                 <p className=' text-xl font-medium'>My Campaigns Overview</p>
-                <CustomLink href={'/'}>View all campaigns</CustomLink>
+                <CustomLink href={'#'} rightIcon={<TbExternalLink className='text-blueNormal size-4'/>}>View all campaigns</CustomLink>
             </div>
             <div className='flex'>
                 <div className='border-r w-1/2'>

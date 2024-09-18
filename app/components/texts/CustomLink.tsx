@@ -14,6 +14,8 @@ type CustomLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   shallow?: boolean;
   locale?: string | false;
   children: React.ReactNode;
+  rightIcon?: React.ReactNode,
+  leftIcon?: React.ReactNode,
 };
 
 const CustomLink: FC<CustomLinkProps> = ({
@@ -26,6 +28,8 @@ const CustomLink: FC<CustomLinkProps> = ({
   locale,
   className = '',
   children,
+  rightIcon,
+  leftIcon,
   ...props
 }) => {
   const pathname = usePathname();
@@ -39,10 +43,20 @@ const CustomLink: FC<CustomLinkProps> = ({
       scroll={scroll}
       shallow={shallow}
       locale={locale}
-      className={twMerge('text-blueNormal font-medium underline-animation', className)}
+      className={twMerge('text-blueNormal font-medium underline-animation flex justify-center items-center', className)}
       {...props}
     >
+      {leftIcon && (
+        <div className='mr-2'>
+          {leftIcon}
+        </div>
+      )}
       {children}
+      {rightIcon && (
+        <div className='ml-2'>
+          {rightIcon}
+        </div>
+      )}
     </Link>
   );
 };
