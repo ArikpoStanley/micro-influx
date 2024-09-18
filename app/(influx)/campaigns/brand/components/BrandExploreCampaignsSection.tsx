@@ -4,17 +4,18 @@ import React, { useState } from 'react'
 // import ExploreHeader from './components/ExploreHeader'
 import CampaignCardList from '@/(influx)/dashboard/components/CampaignCardList'
 import { Campaigns } from '@/data/dummyDatas'
-import { useViewStore } from '@/(influx)/dashboard/store/viewStore'
 import CampaignCardGrid from '@/(influx)/dashboard/components/CampaignCardGrid'
 import CampaignCardMobile from '@/(influx)/dashboard/components/CampaignCardMobile'
-import { CampaignProps, ViewStoreType } from '@/types'
+import { CampaignProps} from '@/types'
 import BrandExploreHeader from './BrandExploreHeader'
 import InfluencerApplicationCardList from '@/components/cards/InfluencerApplicationCardList'
 import InfluencerApplicationCardGrid from '@/components/cards/InfluencerApplicationCardGrid'
 import InfluencerApplicationCardMobile from '@/components/cards/InfluencerApplicationCardMobile'
+import { ViewStoreType } from '@/stores/dashboardSlice'
+import { useGlobalStore } from '@/stores/globalStore'
 
 export default function BrandExploreCampaignsSection() {
-  const { view } = useViewStore() as ViewStoreType;
+  const view = useGlobalStore((state) => state.view);
 
   return (
     <>

@@ -4,13 +4,13 @@ import React, { useState } from 'react'
 import ExploreHeader from './components/ExploreHeader'
 import CampaignCardList from './components/CampaignCardList'
 import { Campaigns } from '../../data/dummyDatas'
-import { useViewStore } from './store/viewStore'
 import CampaignCardGrid from './components/CampaignCardGrid'
-import { ViewStoreType } from '../../types'
 import CampaignCardMobile from './components/CampaignCardMobile'
+import { ViewStoreType } from '@/stores/dashboardSlice'
+import { useGlobalStore } from '@/stores/globalStore'
 
 export default function ExploreCampaignsSection() {
-  const { view } = useViewStore() as ViewStoreType;
+  const view = useGlobalStore((state) => state.view);
 
   return (
     <div>
