@@ -5,7 +5,7 @@ import React from 'react'
 
 export default function CampaignCardMobile({ campaign }: { campaign: CampaignProps }) {
     return (
-        <div className='mt-4 border-b p-2 minDesktop:hidden'>
+        <div className='mt-4 border-b p-2 minDesktop:hidden bg-white'>
             <div className='grid grid-cols-2 justify-between items-start'>
                 <div className='flex items-center gap-2'>
                     <Image height={40} width={40} src={campaign.image} alt={campaign.title} />

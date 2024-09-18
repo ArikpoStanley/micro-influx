@@ -8,7 +8,7 @@ import { Progress } from "antd";
 
 export default function ProfileInfo() {
     return (
-        <div className='p-4 rounded-2xl border border-blueDarker text-[13px]'>
+        <div className='p-4 rounded-2xl border border-blueDarker text-[13px] bg-white'>
             <div className='flex justify-between items-center border-b pb-2'>
                 <h4 className='text-xl font-medium text-blueDarker'>Profile Information</h4>
                 <button className='text-[#0D98FE]'>{linkIcon()}</button>
