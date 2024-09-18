@@ -5,6 +5,8 @@ import Logo from '@/components/logo'
 import { messageNotificationIcon, notificationIcon } from '@/helpers/svgs'
 import Image from 'next/image'
 import React from 'react'
+import { IoAdd } from "react-icons/io5";
+
 
 export default function DashboardHeaderBrand() {
     return (
@@ -13,7 +15,7 @@ export default function DashboardHeaderBrand() {
                 <p className='text-blueDarker text-[18px] font-medium'>My Dashboard</p>
                 <div className='flex justify-center items-center gap-4'>
                     <HeaderNotifBtns />
-                    <Button className='w-[232px]'>Create a New Campaign</Button>
+                    <Button className='' leftIcon={<IoAdd className='text-white size-6'/>}>Create a New Campaign</Button>
                 </div>
 
             </header>
