@@ -2,6 +2,7 @@ import React from 'react'
 import CustomLink from '../texts/CustomLink'
 import Button from '@/components/buttons/Button'
 import Badge from '@/components/texts/Badge'
+import { TbExternalLink } from "react-icons/tb";
 
 function CampaignOverviewCard() {
 
