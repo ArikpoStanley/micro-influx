@@ -9,7 +9,7 @@ export const heroManVariant = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 1, ease: 'easeOut', delay: baseDelay },
+    transition: { duration: 1, ease: "easeOut", delay: baseDelay },
   },
   hidden: { opacity: 0, y: -15 },
 };
@@ -18,7 +18,7 @@ export const avatarVariant = {
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 1, ease: 'easeInOut', delay: i * baseDelay },
+    transition: { duration: 1, ease: "easeInOut", delay: i * baseDelay },
   }),
   hidden: { opacity: 0, y: 10 },
 };
@@ -27,7 +27,7 @@ export const whySectionVariant = {
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.5, ease: 'easeOut', delay: i * 0.2 },
+    transition: { duration: 0.5, ease: "easeOut", delay: i * 0.2 },
   }),
   hidden: { opacity: 0, y: 8 },
 };

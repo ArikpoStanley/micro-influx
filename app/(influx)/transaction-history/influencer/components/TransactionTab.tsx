@@ -1,8 +1,10 @@
-import TransactionsRender from "./TransactionsRender";
-import TransactionsItem from "./table/TransactionsItem";
+import React, { useEffect, useRef, useState } from "react";
+
 import { transactionHistoryTabsData } from "@/data/dummyDatas";
 import { Campaigns } from "@/data/dummyDatas";
-import React, { useEffect, useRef, useState } from "react";
+
+import TransactionsRender from "./TransactionsRender";
+import TransactionsItem from "./table/TransactionsItem";
 
 interface TabProps {
   tabs: string[];
@@ -36,36 +38,42 @@ export default function TransactionTab({ tabs }: TabProps) {
 
   return (
     <div className="tabs-container" ref={tabsContainerRef}>
-      <ul className="flex gap-2 minDesktop:gap-14 overflow-x-auto scrollbar-none relative">
+      <ul className="relative flex gap-2 overflow-x-auto scrollbar-none minDesktop:gap-14">
         {tabs.map((tab, index) => (
           <li
             key={index}
             className={`${
               activeTab === index
-                ? "text-white minDesktop:text-primary bg-primary minDesktop:bg-transparent font-semibold rounded-md transition"
+                ? "rounded-md bg-primary font-semibold text-white transition minDesktop:bg-transparent minDesktop:text-primary"
                 : "text-grayish"
-            } text-[13px] minDesktop:text-base cursor-pointer py-2 px-[10px] minDesktop:py-3 minDesktop:px-6 flex-shrink-0 relative`}
+            } relative flex-shrink-0 cursor-pointer px-[10px] py-2 text-[13px] minDesktop:px-6 minDesktop:py-3 minDesktop:text-base`}
             onClick={() => handleTabClick(index)}
           >
             <p>{tab}</p>
           </li>
         ))}
         <hr
-          className={`absolute bottom-0 left-0 border-primary border-[1.5px] transition-transform duration-400 delay-100 ease-in hidden minDesktop:block`}
+          className={`duration-400 absolute bottom-0 left-0 hidden border-[1.5px] border-primary transition-transform delay-100 ease-in minDesktop:block`}
           style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
         />
       </ul>
-      <div className="w-full mt-4">
-        <div className="hidden minDesktop:grid grid-cols-5 gap-2 justify-between items-center text-[13px] px-6 py-4 border-t-[0.2px] border-b-[2px]">
-          <div className="font-normal text-base leading-6 col-span-2">Campaign Title</div>
-          <div className="font-normal text-base leading-6">Date</div>
-          <div className="font-normal text-base leading-6">Status</div>
-          <div className="font-normal text-base leading-6">Amount</div>
+      <div className="mt-4 w-full">
+        <div className="hidden grid-cols-5 items-center justify-between gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] minDesktop:grid">
+          <div className="col-span-2 text-base font-normal leading-6">
+            Campaign Title
+          </div>
+          <div className="text-base font-normal leading-6">Date</div>
+          <div className="text-base font-normal leading-6">Status</div>
+          <div className="text-base font-normal leading-6">Amount</div>
         </div>
         {tabs[activeTab] === "Saved" ? (
-          <TransactionsRender campaigns={transactionHistoryTabsData[tabs[activeTab]].data} />
+          <TransactionsRender
+            campaigns={transactionHistoryTabsData[tabs[activeTab]].data}
+          />
         ) : (
-          <TransactionsItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
+          <TransactionsItem
+            tabData={transactionHistoryTabsData[tabs[activeTab]]}
+          />
         )}
       </div>
     </div>

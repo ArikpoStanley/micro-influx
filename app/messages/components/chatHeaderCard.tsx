@@ -1,9 +1,8 @@
 // ChatHeaderCard.tsx
 import { Image } from "antd";
+
 import { Button } from "@/components/Button";
 import { backArrow, menuIcon } from "@/helpers/svgs";
-
-import { useState } from "react";
 
 interface ChatHeaderProps {
   data: {
@@ -11,7 +10,7 @@ interface ChatHeaderProps {
     brandName: string;
     image: string;
   };
-  setActiveChat: any;
+  setActiveChat: (chat: null) => void;
   showModal: () => void;
 }
 
@@ -21,7 +20,7 @@ export default function ChatHeaderCard({
   showModal,
 }: ChatHeaderProps) {
   return (
-    <div className="cursor-pointer flex items-center justify-between pr-4 ">
+    <div className="flex cursor-pointer items-center justify-between pr-4">
       <div className="flex items-center gap-2">
         <div className="flex items-center">
           <button
@@ -37,15 +36,15 @@ export default function ChatHeaderCard({
             preview={false}
           />
         </div>
-        <div className="pb-0 flex flex-col gap-2">
-          <p className="text-primary font-bold text-base leading-6">
+        <div className="flex flex-col gap-2 pb-0">
+          <p className="text-base font-bold leading-6 text-primary">
             {data.campaignTitle}
           </p>
-          <p className="text-grayish font-normal text-xs">{data.brandName}</p>
+          <p className="text-xs font-normal text-grayish">{data.brandName}</p>
         </div>
       </div>
 
-      <div className="w-36 hidden minDesktop:block">
+      <div className="hidden w-36 minDesktop:block">
         <Button label="Submit Report" onClick={showModal} />
       </div>
       <div className="block minDesktop:hidden">

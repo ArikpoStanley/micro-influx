@@ -1,5 +1,6 @@
 // ChatHeaderCard.tsx
 import { Image } from "antd";
+
 import { Button } from "@/components/Button";
 
 interface BrandDetailProps {
@@ -11,13 +12,13 @@ interface BrandDetailProps {
 
 export default function BrandDetailCardHeader({ data }: BrandDetailProps) {
   return (
-    <div className="cursor-pointer flex items-center justify-between px-2 pl-4 ">
-      <p className="text-primary font-medium text-2xl leading-6">
+    <div className="flex cursor-pointer items-center justify-between px-2 pl-4">
+      <p className="text-2xl font-medium leading-6 text-primary">
         {data.influencer}
       </p>
 
       <div>
-        <h1 className="text-blueDarker font-normal text-base">
+        <h1 className="text-base font-normal text-blueDarker">
           {data.influencerNumber}
         </h1>
       </div>

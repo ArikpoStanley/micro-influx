@@ -1,42 +1,65 @@
-import { activeBookmarkIcon, cashIcon, crownIcon, dot, facebookIcon, inactiveBookmarkIcon, instagramIcon, linkIcon, locatonIcon, tiktokIcon, twitterIcon, youtubeIcon } from '@/helpers/svgs'
-import { CampaignProps } from '@/types'
-import Image from 'next/image'
-import React from 'react'
+import Image from "next/image";
+import React from "react";
+
+import {
+  activeBookmarkIcon,
+  cashIcon,
+  crownIcon,
+  dot,
+  facebookIcon,
+  inactiveBookmarkIcon,
+  instagramIcon,
+  linkIcon,
+  locatonIcon,
+  tiktokIcon,
+  twitterIcon,
+  youtubeIcon,
+} from "@/helpers/svgs";
+import { CampaignProps } from "@/types";
 
 export default function InfluencerApplicationCardMobile() {
-    return (
-        <div className='mt-4 border-b p-2 minDesktop:hidden'>
-            <div className='flex justify-between items-start'>
-                <div className='flex items-center gap-2'>
-                    <Image height={40} width={40} src='/images/oliviaDp.png' alt='Influencer DP' />
-                    <div>
-                        <h5 className='font-bold text-primary'>Mike Rock</h5>
-                        <div className='flex items-center gap-2 font-medium text-[#595959] min-w-[270px]'>
-                            <p className='text-[13px]'>Guitar / Music</p>
-                            <div className='text-black'>
-                                {dot()}
-                            </div>
-                            <p className='text-[13px]'>3 hours ago</p>
-                        </div>
-                    </div>
-                </div>
-                <button className='text-[13px] text-primary'>{linkIcon()}</button>
-                {/* <div className='flex items-center gap-1'>
+  return (
+    <div className="mt-4 border-b p-2 minDesktop:hidden">
+      <div className="flex items-start justify-between">
+        <div className="flex items-center gap-2">
+          <Image
+            height={40}
+            width={40}
+            src="/images/oliviaDp.png"
+            alt="Influencer DP"
+          />
+          <div>
+            <h5 className="font-bold text-primary">Mike Rock</h5>
+            <div className="flex min-w-[270px] items-center gap-2 font-medium text-[#595959]">
+              <p className="text-[13px]">Guitar / Music</p>
+              <div className="text-black">{dot()}</div>
+              <p className="text-[13px]">3 hours ago</p>
+            </div>
+          </div>
+        </div>
+        <button className="text-[13px] text-primary">{linkIcon()}</button>
+        {/* <div className='flex items-center gap-1'>
                     
                 </div> */}
-            </div>
-            <div className='flex items-center justify-between font-bold text-navyBlueNormal mt-6 mb-4'>
-                <div className='flex items-center gap-2'>
-                    <div>{cashIcon()}</div>
-                    <p>$3500</p>
-                </div>
-
-                <div className='flex items-center gap-1 text-[13px] font-medium'>
-                    <div>{locatonIcon()}</div>
-                    <p>Abuja, Nigeria</p>
-                </div>
-            </div>
-            <p className='my-3 text-navyBlueNormal text-[13px] font-medium'><span className='text-primary font-bold'>My Bio:</span> sit lectus feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem. Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare. Lectus laoreet felis nullam tristique.</p>
+      </div>
+      <div className="mb-4 mt-6 flex items-center justify-between font-bold text-navyBlueNormal">
+        <div className="flex items-center gap-2">
+          <div>{cashIcon()}</div>
+          <p>$3500</p>
         </div>
-    )
+
+        <div className="flex items-center gap-1 text-[13px] font-medium">
+          <div>{locatonIcon()}</div>
+          <p>Abuja, Nigeria</p>
+        </div>
+      </div>
+      <p className="my-3 text-[13px] font-medium text-navyBlueNormal">
+        <span className="font-bold text-primary">My Bio:</span> sit lectus
+        feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem.
+        Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum
+        volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare.
+        Lectus laoreet felis nullam tristique.
+      </p>
+    </div>
+  );
 }

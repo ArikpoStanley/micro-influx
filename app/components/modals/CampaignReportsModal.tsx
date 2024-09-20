@@ -1,10 +1,16 @@
 // src/components/Modal.tsx
 "use client";
-import { Button } from "@/components/Button";
+
 import React, { ReactNode } from "react";
+
 import ReactDOM from "react-dom";
+
+import { Button } from "@/components/Button";
+
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
+
+// src/components/Modal.tsx
 
 interface ModalProps {
   isOpen: boolean;
@@ -17,18 +23,18 @@ export const CampaignReportsModal: React.FC<ModalProps> = ({
 }) => {
   return (
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
-      <div className="bg-white text-primary p-4 rounded-lg">
+      <div className="rounded-lg bg-white p-4 text-primary">
         <ModalHeader title="Report" onClose={onClose} />
         <div className="content mt-4">
           <div className="flex flex-col gap-1">
-            <div className="font-normal text-xs text-[#595959] leading-5 mb-4">
+            <div className="mb-4 text-xs font-normal leading-5 text-[#595959]">
               Venenatis praesent lectus mauris turpis consequat. Venenatis
               mauris justo scelerisque donec venenatis.
             </div>
 
             <label
               htmlFor="report"
-              className="block text-base font-medium text-primary mb-2"
+              className="mb-2 block text-base font-medium text-primary"
             >
               Campaign Report
             </label>
@@ -37,17 +43,17 @@ export const CampaignReportsModal: React.FC<ModalProps> = ({
               id="report"
               cols={30}
               rows={5}
-              className="w-full p-2 border-[0.5px] border-whiteDark rounded-lg resize-none placeholder:text-xs placeholder:font-normal placeholder:leading-5"
+              className="w-full resize-none rounded-lg border-[0.5px] border-whiteDark p-2 placeholder:text-xs placeholder:font-normal placeholder:leading-5"
               placeholder="Enter your Campaign Report here"
             ></textarea>
 
             <div>
-              <div className="flex font-medium md:text-[16px] text-blueDarker leading-6 tracking-tighter mb-2 mt-2">
+              <div className="mb-2 mt-2 flex font-medium leading-6 tracking-tighter text-blueDarker md:text-[16px]">
                 <div className="hidden sm:block">Add Attachements</div>
 
                 <div className="sm:hidden">Add Attachement(s)</div>
               </div>
-              <div className="flex justify-center w-[80px] h-[80px] md:w-[132px] md:h-[132px] items-center border-2 rounded-lg border-blueDarker text-3xl text-blueDarker cursor-pointer">
+              <div className="flex h-[80px] w-[80px] cursor-pointer items-center justify-center rounded-lg border-2 border-blueDarker text-3xl text-blueDarker md:h-[132px] md:w-[132px]">
                 +
               </div>
               <div className="mt-6">

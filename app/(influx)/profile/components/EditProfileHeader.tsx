@@ -1,16 +1,21 @@
-import Image from 'next/image'
+import Image from "next/image";
 
 export default function EditProfileHeader() {
-    return (
-        <div className=''>
-            <div className='h-[130px] minDesktop:h-[175px] relative minDesktop:-ml-0 w-full'>
-                <div className='bg-[url("/images/profile-page-bg.png")] bg-cover h-full m-0 minDesktop:rounded-t-xl w-full'>
-                </div>
-                <div className='rounded-full border-4 border-white absolute top-1/2 left-6'>
-                    <Image height={160} width={160} src='/images/olivia-dp.png' alt='Olivia Profile display' className='rounded-full relative w-[100px] h-[100px] minDesktop:w-[160px] minDesktop:h-[160px]' />
-                    <div className='w-[16px] h-[16px] border-2 border-white bg-[#29B0A4] rounded-full absolute bottom-5 -right-0.5 minDesktop:right-2' />
-                </div>
-            </div>
+  return (
+    <div className="">
+      <div className="relative h-[130px] w-full minDesktop:-ml-0 minDesktop:h-[175px]">
+        <div className='m-0 h-full w-full bg-[url("/images/profile-page-bg.png")] bg-cover minDesktop:rounded-t-xl'></div>
+        <div className="absolute left-6 top-1/2 rounded-full border-4 border-white">
+          <Image
+            height={160}
+            width={160}
+            src="/images/olivia-dp.png"
+            alt="Olivia Profile display"
+            className="relative h-[100px] w-[100px] rounded-full minDesktop:h-[160px] minDesktop:w-[160px]"
+          />
+          <div className="absolute -right-0.5 bottom-5 h-[16px] w-[16px] rounded-full border-2 border-white bg-[#29B0A4] minDesktop:right-2" />
         </div>
-    )
+      </div>
+    </div>
+  );
 }

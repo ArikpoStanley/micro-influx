@@ -1,9 +1,5 @@
+import Button from "./Button";
 import GoogleAuthButton from "./GoogleAuthButton";
-import Button from "./Button"
-import SignupRadioButton from './SignupRadioButton'
+import SignupRadioButton from "./SignupRadioButton";
 
-export {
-    GoogleAuthButton,
-    Button,
-    SignupRadioButton,
-}
+export { GoogleAuthButton, Button, SignupRadioButton };

@@ -1,4 +1,5 @@
 "use client";
+
 import React from "react";
 
 type SignupRadioButtonProps = {
@@ -14,18 +15,22 @@ function SignupRadioButton({
 }: SignupRadioButtonProps) {
   return (
     <div>
-      <input id={title} type="radio" className="hidden peer" name={name} />
+      <input id={title} type="radio" className="peer hidden" name={name} />
       <label
         htmlFor={title}
-        className="flex flex-col gap-[4px] hover:cursor-pointer m-0"
+        className="m-0 flex flex-col gap-[4px] hover:cursor-pointer"
       >
-        <div className="flex items-center gap-8 rounded-lg h-28 p-4 radio-border">
-          <div className="w-[32px] h-[32px] border-primary border-[2px] rounded-full flex-shrink-0 flex items-center justify-center overflow-hidden">
-            <span className="w-[20px] h-[20px] rounded-full bg-primary block radio-indicator"></span>
+        <div className="radio-border flex h-28 items-center gap-8 rounded-lg p-4">
+          <div className="flex h-[32px] w-[32px] flex-shrink-0 items-center justify-center overflow-hidden rounded-full border-[2px] border-primary">
+            <span className="radio-indicator block h-[20px] w-[20px] rounded-full bg-primary"></span>
           </div>
           <div>
-            <p className="font-medium text-[20px] text-[#053559] leading-8">{title}</p>
-            <p className="font-normal text-[14px] text-navyBlueNormal leading-6">{description}</p>
+            <p className="text-[20px] font-medium leading-8 text-[#053559]">
+              {title}
+            </p>
+            <p className="text-[14px] font-normal leading-6 text-navyBlueNormal">
+              {description}
+            </p>
           </div>
         </div>
       </label>

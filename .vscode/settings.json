@@ -1,6 +1,7 @@
 {
-  "cSpell.words": [
-    "neue",
-    "tailwindcss"
-  ]
+  "cSpell.words": ["neue", "tailwindcss"],
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always"
+  }
 }

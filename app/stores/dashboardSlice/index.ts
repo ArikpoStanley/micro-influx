@@ -1,16 +1,13 @@
-import { create, StateCreator } from 'zustand'
+import { StateCreator, create } from "zustand";
 
-export type ViewOptions = 'grid' | 'list';
+export type ViewOptions = "grid" | "list";
 
 export type ViewStoreType = {
-    view: ViewOptions;
-    setView: (value: ViewOptions) => void;
+  view: ViewOptions;
+  setView: (value: ViewOptions) => void;
 };
 
-
-export const createViewStoreSlice: StateCreator<ViewStoreType> = ((set) => ({
-  view: 'grid',
+export const createViewStoreSlice: StateCreator<ViewStoreType> = (set) => ({
+  view: "grid",
   setView: (view: ViewOptions) => set({ view }),
-}))
-
-
+});
