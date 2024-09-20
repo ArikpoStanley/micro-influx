@@ -1,12 +1,9 @@
-import { headers } from "next/headers";
-import Image from "next/image";
 import React from "react";
 
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
 import BrandItemMobile from "./BrandItemMobile";
 import TableColumn from "./TableColumn";
-import TableHeader from "./TableHeader";
 
 export default function BrandItem({
   tabData,

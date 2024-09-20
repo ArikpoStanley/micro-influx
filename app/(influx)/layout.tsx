@@ -1,9 +1,3 @@
-"use client";
-
-import { useState } from "react";
-
-import { cn } from "@/helpers/utility";
-
 import Sidebar from "../components/Sidebar";
 import "../globals.css";
 

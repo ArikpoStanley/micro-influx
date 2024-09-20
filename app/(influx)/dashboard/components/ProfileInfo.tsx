@@ -5,7 +5,7 @@ import React from "react";
 
 import { Progress } from "antd";
 
-import { linkIcon, progressBar } from "@/helpers/svgs";
+import { linkIcon } from "@/helpers/svgs";
 
 export default function ProfileInfo() {
   return (

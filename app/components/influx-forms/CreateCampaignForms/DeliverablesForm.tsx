@@ -6,9 +6,6 @@ import { GoDotFill } from "react-icons/go";
 import { Button } from "@/components/buttons";
 import { InputField, RadioButton } from "@/components/inputs";
 import { Heading } from "@/components/texts";
-import Badge from "@/components/texts/Badge";
-
-import FormSelect from "../FormSelect";
 
 type DeliverablesFormProps = {
   onClick?: () => void;

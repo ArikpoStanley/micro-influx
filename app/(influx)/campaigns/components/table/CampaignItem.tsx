@@ -1,5 +1,3 @@
-import { headers } from "next/headers";
-import Image from "next/image";
 import React from "react";
 
 import { CampaignProps, CampaignTabDataProps } from "@/types";
@@ -15,7 +13,7 @@ export default function CampaignItem({
 }) {
   return (
     <div className="w-full px-1">
-      <TableHeader headers={tabData.headers} />
+      <TableHeader />
       <div className="">
         {tabData.data.map((data: CampaignProps, index: number) => {
           return (

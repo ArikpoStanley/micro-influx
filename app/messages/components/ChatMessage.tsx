@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import { MessageBox, MessageBoxType } from "react-chat-elements";
 
 export type Message = {

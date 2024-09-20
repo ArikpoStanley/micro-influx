@@ -5,24 +5,19 @@ import { useParams } from "next/navigation";
 import React from "react";
 
 import SquareButton from "@/components/buttons/OpenMessageBtn";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { CampaignStatuses } from "@/data/appData";
 import { Campaigns } from "@/data/dummyDatas";
 import {
-  cashIcon,
   hamburgerMenu,
-  peopleIcon,
-  shapesIcon,
   tailedBackArrow,
   tailedBackArrowSm,
-  timeIcon,
 } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import CampaignDetailPageBody from "../../components/CampaignDetailPageBody";
 import CampaignDetailPageHeader from "../../components/CampaignDetailPageHeader";
 import CampaignReciept from "../../components/CampaignReciept";
-import CampaignStatus from "../../components/CampaignStatus";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 

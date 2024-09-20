@@ -17,12 +17,14 @@ const LinkTransition = ({
 }: TransitionLinkProps) => {
   const router = useRouter();
   const pathName = usePathname();
-  const handleClick = (e: any) => {
+  const handleClick = (e: unknown) => {
     if (pathName === href) return;
     if (!document.startViewTransition) {
       return;
     } else {
-      e.preventDefault();
+      if (e instanceof MouseEvent) {
+        e.preventDefault();
+      }
       document.startViewTransition(() => {
         router.push(href);
       });

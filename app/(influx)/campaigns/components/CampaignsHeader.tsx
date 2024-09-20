@@ -1,14 +1,7 @@
 import React from "react";
 
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
-import HeaderNotifBtns, {
-  HeaderNotifBtnsMobile,
-} from "@/components/buttons/HeaderNotifBtns";
-import {
-  messageNotificationIcon,
-  notificationIcon,
-  plusIcon,
-} from "@/helpers/svgs";
+import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
 export default function CampaignsHeader() {
   return (

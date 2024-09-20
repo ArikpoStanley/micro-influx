@@ -13,12 +13,7 @@ import DottedAvatar from "./DottedAvatar";
 import HomeBrandCard from "./HomeBrandCard";
 import HomeInfluencerCard from "./HomeInfluencerCard";
 import StatsCard from "./StatsCard";
-import {
-  avatarVariant,
-  baseDelay,
-  baseVariants,
-  heroManVariant,
-} from "./animConfig";
+import { avatarVariant, baseVariants, heroManVariant } from "./animConfig";
 
 export default function HeroSection() {
   const rootLandingPageImageSrc = "/images/landing_page";

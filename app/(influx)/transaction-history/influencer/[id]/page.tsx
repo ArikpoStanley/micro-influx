@@ -7,19 +7,12 @@ import React from "react";
 import TransactionsDetailPageBody from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageBody";
 import TransactionsDetailPageHeader from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageHeader";
 import TransactionsReciept from "@/(influx)/transaction-history/influencer/components/TransactionsReceipt";
-import TransactionsStatus from "@/(influx)/transaction-history/influencer/components/TransactionsStatus";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { CampaignStatuses } from "@/data/appData";
 import { Campaigns } from "@/data/dummyDatas";
 import {
-  cashIcon,
   hamburgerMenu,
-  peopleIcon,
-  shapesIcon,
   tailedBackArrow,
   tailedBackArrowSm,
-  timeIcon,
 } from "@/helpers/svgs";
 import useGoBack from "@/hooks/useGoBack";
 import { CampaignProps } from "@/types";

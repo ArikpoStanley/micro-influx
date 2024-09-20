@@ -31,7 +31,7 @@ const RadioButton = ({
         checked={checked}
         onChange={onChange}
         className={cn(
-          `size-6 cursor-pointer appearance-none rounded-full border-2 border-whiteDarker transition-all duration-200 ease-in checked:border-[8px] checked:border-blueDarker`,
+          "size-6 cursor-pointer appearance-none rounded-full border-2 border-whiteDarker transition-all duration-200 ease-in checked:border-[8px] checked:border-blueDarker",
           className
         )}
       />

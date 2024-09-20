@@ -1,15 +1,13 @@
 // src/components/Modal.tsx
 "use client";
 
-import React, { ReactNode } from "react";
-
-import ReactDOM from "react-dom";
-
 import { Button } from "@/components/Button";
 import { starFill, starOutline } from "@/helpers/svgs";
 
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
+
+// src/components/Modal.tsx
 
 // src/components/Modal.tsx
 

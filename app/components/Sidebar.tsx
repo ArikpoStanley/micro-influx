@@ -4,7 +4,6 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import React from "react";
 
-import { forwardsOrBackwards } from "@/(influx)/layout";
 import { isRequiredPage } from "@/helpers";
 
 import { CampaignShortcuts } from "../data/dummyDatas";

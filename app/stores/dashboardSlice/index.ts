@@ -1,4 +1,4 @@
-import { StateCreator, create } from "zustand";
+import { StateCreator } from "zustand";
 
 export type ViewOptions = "grid" | "list";
 

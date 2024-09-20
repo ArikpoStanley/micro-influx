@@ -1,21 +1,12 @@
-import React, { useEffect, useState } from "react";
-
-import { DownOutlined, UserOutlined } from "@ant-design/icons";
-import { Checkbox, Dropdown, Image, Menu, MenuProps, Space } from "antd";
+import Image from "next/image";
+import React, { useState } from "react";
 
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
-import {
-  closeMenu,
-  downArrow,
-  dropDownIcon,
-  plusIcon,
-  xIcon,
-} from "@/helpers/svgs";
+import { plusIcon, xIcon } from "@/helpers/svgs";
 
 import { SkillsSearchBar } from "../SearchBar";
-import CustomCheckbox from "./Checkbox";
 import CheckboxList from "./CheckboxList";
 import CustomSelectLabel from "./CustomSelectLabel";
 import FormInput from "./FormInput";
@@ -40,6 +31,13 @@ const demographics = [
   { label: "Spain", audience: 1, imagePath: "/images/flags/spain.png" },
 ];
 
+type platform = {
+  name: string;
+  rates: string[];
+  noOfFollowers: string;
+  profile: string;
+};
+
 export default function EditProfileFormInfluencer() {
   const [personalInformation, setPersonalInformation] = useState({
     firstName: "",
@@ -60,18 +58,17 @@ export default function EditProfileFormInfluencer() {
     "Podcasting",
     "Storytelling",
   ]);
-  const [selectedPlatforms, setSelectedPlatforms] = useState<any[]>([]);
+  const [selectedPlatforms, setSelectedPlatforms] = useState<platform[]>([]);
   const [selectedDemographics, setSelectedDemographics] = useState<
     Record<string, any>[]
   >([]);
   const [previousCollaborations, setPreviousCollaborations] = useState<any[]>(
     []
   );
-  const [currentCollaboration, setCurrentCollaboration] = useState({
-    title: "",
-    link: "",
+  const [newRate, setNewRate] = useState<{ name: string; rate: string }>({
+    name: "",
+    rate: "",
   });
-  const [newRate, setNewRate] = useState<any>({ name: "", rate: "" });
 
   return (
     <div>
@@ -238,7 +235,6 @@ export default function EditProfileFormInfluencer() {
                 src={`/images/socials/${platform.name}.png`}
                 alt={platform.name + " logo"}
                 className="p-1"
-                preview={false}
               />
               <p className="text-[13px] font-medium text-primary">
                 {platform.name}
@@ -256,7 +252,6 @@ export default function EditProfileFormInfluencer() {
                     src={`/images/socials/${platform.name}.png`}
                     alt={platform.name + " logo"}
                     className="p-1"
-                    preview={false}
                   />
                   <p className="text-[20px] font-semibold text-primary">
                     {platform.name}
@@ -280,7 +275,7 @@ export default function EditProfileFormInfluencer() {
                     {...{
                       value: platform.noOfFollowers,
                       name: "noOfFollowers",
-                      placeholder: `No. of Followers`,
+                      placeholder: "No. of Followers",
                       onChange: (e) => {
                         platform.noOfFollowers = e.target.value;
                         setSelectedPlatforms([...selectedPlatforms]);
@@ -356,7 +351,6 @@ export default function EditProfileFormInfluencer() {
               src={`/images/socials/${platform.name}.png`}
               alt={platform.name + " logo"}
               className="p-1"
-              preview={false}
             />
             <p className="text-[13px] font-medium text-primary">
               {platform.name}
@@ -366,7 +360,7 @@ export default function EditProfileFormInfluencer() {
       </div>
 
       <div>
-        {selectedPlatforms.map((platform: any, index: number) => {
+        {selectedPlatforms.map((platform: platform, index: number) => {
           return (
             <div key={index} className="mt-6 border-b pb-3">
               <div className="flex items-center justify-between">
@@ -375,7 +369,6 @@ export default function EditProfileFormInfluencer() {
                     src={`/images/socials/${platform.name}.png`}
                     alt={platform.name + " logo"}
                     className="p-1"
-                    preview={false}
                   />
                   <p className="text-[20px] font-semibold text-primary">
                     {platform.name}
@@ -394,7 +387,7 @@ export default function EditProfileFormInfluencer() {
                 </button>
               </div>
               <div className="">
-                {platform.rates.map((rate: any, index: number) => {
+                {platform.rates.map((rate: string, index: number) => {
                   return (
                     <div
                       className="mt-3 rounded-lg border border-primary p-3 text-primary"
@@ -409,7 +402,7 @@ export default function EditProfileFormInfluencer() {
                   {...{
                     value: newRate.name === platform.name ? newRate.rate : "",
                     name: "rate",
-                    placeholder: `Task Description {$750}`,
+                    placeholder: "Task Description {$750}",
                     onChange: (e) =>
                       setNewRate({ name: platform.name, rate: e.target.value }),
                   }}

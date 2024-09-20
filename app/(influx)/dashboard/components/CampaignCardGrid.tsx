@@ -3,16 +3,7 @@ import React from "react";
 
 import CampaignChannels from "@/components/CampaignChannels";
 import { Button } from "@/components/buttons";
-import {
-  activeBookmarkIcon,
-  dot,
-  facebookIcon,
-  inactiveBookmarkIcon,
-  instagramIcon,
-  tiktokIcon,
-  twitterIcon,
-  youtubeIcon,
-} from "@/helpers/svgs";
+import { activeBookmarkIcon, dot, inactiveBookmarkIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 export default function CampaignCardGrid({

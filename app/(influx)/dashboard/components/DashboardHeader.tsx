@@ -1,10 +1,9 @@
-import Image from "next/image";
 import React from "react";
 
-import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
+import { SearchBarMobile } from "@/components/SearchBar";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import Logo from "@/components/logo";
-import { messageNotificationIcon, notificationIcon } from "@/helpers/svgs";
+import { notificationIcon } from "@/helpers/svgs";
 
 export default function DashboardHeader() {
   return (

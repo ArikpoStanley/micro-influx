@@ -4,11 +4,6 @@ import { GrAdd } from "react-icons/gr";
 import { IoIosNotifications } from "react-icons/io";
 
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
-import {
-  messageNotificationIcon,
-  notificationIcon,
-  plusIcon,
-} from "@/helpers/svgs";
 
 import ExportButton from "./ExportButton";
 

@@ -1,5 +1,5 @@
 import BarChart from "@/components/BarChart/BarChart";
-import { dot, linkIcon } from "@/helpers/svgs";
+import { linkIcon } from "@/helpers/svgs";
 
 export default function StatSection() {
   return (

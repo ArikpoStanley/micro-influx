@@ -2,7 +2,6 @@
 
 import React, { useEffect, useRef, useState } from "react";
 
-import CampaignRender from "@/(influx)/campaigns/components/CampaignRender";
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
 type CampaignData = {
@@ -58,7 +57,9 @@ export default function Tab({
           </li>
         ))}
         <hr
-          className={`absolute bottom-0 left-0 hidden border-[1.5px] border-primary transition-transform duration-300 ease-out minDesktop:block`}
+          className={
+            "absolute bottom-0 left-0 hidden border-[1.5px] border-primary transition-transform duration-300 ease-out minDesktop:block"
+          }
           style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
         />
       </ul>

@@ -9,5 +9,5 @@ export const createCurrentPageSlice: StateCreator<CurrentPageSlice> = (
   set
 ) => ({
   currentPage: "",
-  setCurrentPage: (page: string) => set((state) => ({ currentPage: page })),
+  setCurrentPage: (page: string) => set(() => ({ currentPage: page })),
 });

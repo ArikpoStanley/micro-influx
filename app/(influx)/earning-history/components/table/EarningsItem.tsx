@@ -1,12 +1,9 @@
-import { headers } from "next/headers";
-import Image from "next/image";
 import React from "react";
 
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
 import EarningsItemMobile from "./EarningsItemMobile";
 import TableColumn from "./TableColumn";
-import TableHeader from "./TableHeader";
 
 export default function EarningsItem({
   tabData,

@@ -1,7 +1,6 @@
 import React from "react";
 
 import { doubleCheckMarkIcon } from "@/helpers/svgs";
-import { CampaignStatusProps } from "@/types";
 
 type StatusClassMap = {
   [key in statusVariant]: string;

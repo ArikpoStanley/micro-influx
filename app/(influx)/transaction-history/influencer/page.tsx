@@ -1,6 +1,3 @@
-"use client";
-
-import { useState } from "react";
 import React from "react";
 
 import TransactionTab from "@/(influx)/transaction-history/influencer/components/TransactionTab";

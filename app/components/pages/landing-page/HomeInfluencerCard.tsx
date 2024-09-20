@@ -1,8 +1,6 @@
 import Image from "next/image";
 import React from "react";
 
-import { motion } from "framer-motion";
-
 import DottedCard from "./DottedCard";
 
 type CardDotPosition =
@@ -15,7 +13,6 @@ const HomeInfluencerCard = ({
   dotPosition = "top-left",
   dotSize = 15,
   customClassName = "",
-  ...props
 }: {
   image: string;
   dotPosition?: CardDotPosition;

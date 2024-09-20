@@ -1,21 +1,7 @@
 import Image from "next/image";
 import React from "react";
 
-import {
-  activeBookmarkIcon,
-  cashIcon,
-  crownIcon,
-  dot,
-  facebookIcon,
-  inactiveBookmarkIcon,
-  instagramIcon,
-  linkIcon,
-  locatonIcon,
-  tiktokIcon,
-  twitterIcon,
-  youtubeIcon,
-} from "@/helpers/svgs";
-import { CampaignProps } from "@/types";
+import { cashIcon, dot, linkIcon, locatonIcon } from "@/helpers/svgs";
 
 export default function InfluencerApplicationCardMobile() {
   return (

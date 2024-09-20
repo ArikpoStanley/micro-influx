@@ -1,7 +1,6 @@
 import React from "react";
 
 import { Button } from "@/components/buttons";
-import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import Badge from "@/components/texts/Badge";
 

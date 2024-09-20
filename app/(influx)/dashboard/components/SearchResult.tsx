@@ -4,7 +4,6 @@ import CategoryDropdownBtn from "@/components/CategoryDropdownBtn";
 import { SearchBar2 } from "@/components/SearchBar";
 import FilterBtn from "@/components/buttons/FilterBtn";
 import { gridIcon, tilesIcon } from "@/helpers/svgs";
-import { ViewStoreType } from "@/stores/dashboardSlice";
 import { useGlobalStore } from "@/stores/globalStore";
 
 type Props = {

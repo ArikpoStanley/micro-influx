@@ -1,16 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
-
-import CampaignCardGrid from "@/(influx)/dashboard/components/CampaignCardGrid";
-// import ExploreHeader from './components/ExploreHeader'
-import CampaignCardList from "@/(influx)/dashboard/components/CampaignCardList";
-import CampaignCardMobile from "@/(influx)/dashboard/components/CampaignCardMobile";
 import InfluencerApplicationCardGrid from "@/components/cards/InfluencerApplicationCardGrid";
 import InfluencerApplicationCardList from "@/components/cards/InfluencerApplicationCardList";
 import InfluencerApplicationCardMobile from "@/components/cards/InfluencerApplicationCardMobile";
 import { Campaigns } from "@/data/dummyDatas";
-import { ViewStoreType } from "@/stores/dashboardSlice";
 import { useGlobalStore } from "@/stores/globalStore";
 import { CampaignProps } from "@/types";
 

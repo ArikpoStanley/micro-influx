@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 
-import { ViewStoreType } from "@/stores/dashboardSlice";
 import { useGlobalStore } from "@/stores/globalStore";
 
 import { Campaigns } from "../../data/dummyDatas";

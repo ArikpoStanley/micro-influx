@@ -1,4 +1,3 @@
-import Image from "next/image";
 import React from "react";
 
 import { GoDotFill } from "react-icons/go";
@@ -8,10 +7,6 @@ import { Button } from "@/components/buttons";
 import { InputField, RadioButton } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import Badge from "@/components/texts/Badge";
-
-import UKflag from "../../../../public/images/flags/uk.png";
-import FormSelect from "../FormSelect";
-import FormTextArea from "../FormTextArea";
 
 type TargetAudienceFormProps = {
   onClick?: () => void;
@@ -23,19 +18,19 @@ const preferredChannles = [
 ];
 
 function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
-  const selectedCountries: string[] = [
-    "United Kingdom",
-    "India",
-    "Israel",
-    "Turkey",
-    "South Africa",
-  ];
+  // const selectedCountries: string[] = [
+  //   "United Kingdom",
+  //   "India",
+  //   "Israel",
+  //   "Turkey",
+  //   "South Africa",
+  // ];
 
-  function handleDeselect(item: string) {
-    selectedCountries.filter((selectedCountry) => {
-      return selectedCountry !== item;
-    });
-  }
+  // function handleDeselect(item: string) {
+  //   selectedCountries.filter((selectedCountry) => {
+  //     return selectedCountry !== item;
+  //   });
+  // }
 
   function BulbIcon() {
     return (

@@ -35,7 +35,6 @@ function PasswordField({
         {showPassword ? <HiMiniLockOpen /> : <HiMiniLockClosed />}
       </div>
     );
-    return null;
   };
   return (
     <div className="flex flex-col gap-2">
@@ -59,7 +58,7 @@ function PasswordField({
             inputClass
           )}
         />
-        <div className={`absolute right-5 top-1/2 -translate-y-1/2 transform`}>
+        <div className="absolute right-5 top-1/2 -translate-y-1/2 transform">
           {renderIcon()}
         </div>
       </div>

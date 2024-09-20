@@ -456,7 +456,7 @@ export function inactiveBookmarkIcon() {
   );
 }
 
-export function instagramIcon(size: string = "24") {
+export function instagramIcon() {
   return (
     <svg
       width="24"

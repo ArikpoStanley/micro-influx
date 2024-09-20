@@ -1,6 +1,3 @@
-// ChatHeaderCard.tsx
-import { useState } from "react";
-
 import { Image } from "antd";
 
 import { Button } from "@/components/Button";

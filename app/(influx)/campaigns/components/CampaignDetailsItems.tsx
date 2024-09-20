@@ -1,12 +1,6 @@
 import React from "react";
 
-import {
-  peopleIcon,
-  shapesIcon,
-  shareIcon,
-  tailedBackArrow,
-  timeIcon,
-} from "@/helpers/svgs";
+import { peopleIcon, shapesIcon, timeIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 export default function CampaignDetailsItems({

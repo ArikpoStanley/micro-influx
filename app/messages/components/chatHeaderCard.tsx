@@ -4,6 +4,7 @@ import { Image } from "antd";
 import { Button } from "@/components/Button";
 import { backArrow, menuIcon } from "@/helpers/svgs";
 
+// when setActiveChat is clicked, it will set the current chat to active
 interface ChatHeaderProps {
   data: {
     campaignTitle: string;

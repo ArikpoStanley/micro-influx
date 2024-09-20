@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 
 import { transactionHistoryTabsData } from "@/data/dummyDatas";
-import { Campaigns } from "@/data/dummyDatas";
 
 import BrandRender from "./BrandRender";
 import BrandItem from "./table/BrandItem";
@@ -53,7 +52,9 @@ export default function BrandTab({ tabs }: TabProps) {
           </li>
         ))}
         <hr
-          className={`duration-400 absolute bottom-0 left-0 hidden border-[1.5px] border-primary transition-transform delay-100 ease-in minDesktop:block`}
+          className={
+            "duration-400 absolute bottom-0 left-0 hidden border-[1.5px] border-primary transition-transform delay-100 ease-in minDesktop:block"
+          }
           style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
         />
       </ul>

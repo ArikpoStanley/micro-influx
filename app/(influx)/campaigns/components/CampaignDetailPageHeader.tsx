@@ -2,12 +2,10 @@
 import React from "react";
 
 import { Button } from "@/components/buttons";
-import SquareButton, {
-  OpenMessageButton,
-} from "@/components/buttons/OpenMessageBtn";
+import { OpenMessageButton } from "@/components/buttons/OpenMessageBtn";
 import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
 import { CampaignStatuses } from "@/data/appData";
-import { cashIcon, downArrow, downArrowIcon, shareIcon } from "@/helpers/svgs";
+import { cashIcon, downArrowIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import CampaignStatus from "../components/CampaignStatus";
@@ -22,7 +20,7 @@ export default function CampaignDetailPageHeader({
 }) {
   return (
     <div
-      className={`border-b pb-6 ${userType === "brand" ? 'rounded-2xl bg-[url("/images/financialOverviewBG.png")] px-5 py-5 text-white' : ""}`}
+      className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
     >
       <div className="">
         {userType === "brand" ? (

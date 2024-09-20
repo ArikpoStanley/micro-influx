@@ -4,7 +4,6 @@ import dynamic from "next/dynamic";
 import React, { useState } from "react";
 
 import { FaTelegramPlane } from "react-icons/fa";
-import ReactQuill from "react-quill";
 import "react-quill/dist/quill.snow.css";
 
 const DynamicQuill = dynamic(() => import("react-quill"));

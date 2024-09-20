@@ -1,12 +1,9 @@
-import { headers } from "next/headers";
-import Image from "next/image";
 import React from "react";
 
 import TransactionsItemMobile from "@/(influx)/transaction-history/influencer/components/table/TransactionsItemMobile";
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
 import TableColumn from "./TableColumn";
-import TableHeader from "./TableHeader";
 
 export default function TransactionsItem({
   tabData,

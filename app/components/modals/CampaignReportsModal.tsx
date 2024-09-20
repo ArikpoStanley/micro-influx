@@ -1,14 +1,12 @@
 // src/components/Modal.tsx
 "use client";
 
-import React, { ReactNode } from "react";
-
-import ReactDOM from "react-dom";
-
 import { Button } from "@/components/Button";
 
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
+
+// src/components/Modal.tsx
 
 // src/components/Modal.tsx
 

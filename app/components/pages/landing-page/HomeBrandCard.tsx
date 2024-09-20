@@ -3,17 +3,13 @@
 import Image from "next/image";
 import React, { useEffect, useRef } from "react";
 
-import { cn } from "@/helpers/utility";
-
 import DottedCard, { CardDotPosition } from "./DottedCard";
 
 const HomeBrandCard = ({
-  image,
   dotPosition = "top-left",
   dotSize = 15,
   customClassName = "",
   position = "left",
-  ...props
 }: {
   image: string;
   dotPosition?: CardDotPosition;
@@ -24,13 +20,13 @@ const HomeBrandCard = ({
   const icons = [IgIcon, TwitterIcon, TikTokIcon, YoutubeIcon, FbIcon];
   const cardRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    function removeRunning(_: MouseEvent) {
+    function removeRunning() {
       cardItems?.forEach((_, index) => {
         cardItems[index].classList.remove("running");
       });
     }
 
-    function handleMouseover(_: MouseEvent) {
+    function handleMouseover() {
       cardItems?.forEach((_, index) => {
         cardItems[index].classList.add("running");
       });

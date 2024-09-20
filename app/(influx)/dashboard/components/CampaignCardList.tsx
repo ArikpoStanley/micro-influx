@@ -2,16 +2,7 @@ import Image from "next/image";
 import React from "react";
 
 import CampaignChannels from "@/components/CampaignChannels";
-import {
-  activeBookmarkIcon,
-  dot,
-  facebookIcon,
-  inactiveBookmarkIcon,
-  instagramIcon,
-  tiktokIcon,
-  twitterIcon,
-  youtubeIcon,
-} from "@/helpers/svgs";
+import { activeBookmarkIcon, dot, inactiveBookmarkIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 export default function CampaignCardList({

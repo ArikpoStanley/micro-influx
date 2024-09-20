@@ -1,7 +1,7 @@
 import React from "react";
 
 import { Button } from "../buttons";
-import { InputField, PasswordField } from "../inputs";
+import { PasswordField } from "../inputs";
 
 function ResetPasswordForm() {
   return (

@@ -1,5 +1,3 @@
-import { getImageProps } from "next/image";
-
 export interface SideButtonProps {
   name: string;
   icon: JSX.Element;

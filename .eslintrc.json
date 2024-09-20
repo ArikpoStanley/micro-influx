@@ -3,6 +3,7 @@
   "rules": {
     "prefer-arrow-callback": "error",
     "quotes": ["error", "double"],
-    "semi": ["error"]
+    "semi": ["error"],
+    "@typescript-eslint/no-explicit-any": "off"
   }
 }

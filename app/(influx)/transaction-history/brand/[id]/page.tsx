@@ -5,17 +5,11 @@ import { useParams } from "next/navigation";
 import React from "react";
 
 import SquareButton from "@/components/buttons/OpenMessageBtn";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { CampaignStatuses } from "@/data/appData";
 import { Campaigns } from "@/data/dummyDatas";
 import {
-  cashIcon,
   hamburgerMenu,
-  peopleIcon,
-  shapesIcon,
   tailedBackArrow,
   tailedBackArrowSm,
-  timeIcon,
 } from "@/helpers/svgs";
 import useGoBack from "@/hooks/useGoBack";
 import { CampaignProps } from "@/types";
@@ -25,6 +19,10 @@ import BrandDetailCardHeader from "../components/BrandDetailCardHeader";
 import BrandDetailPageBody from "../components/BrandDetailPageBody";
 import BrandDetailPageHeader from "../components/BrandDetailPageHeader";
 import BrandReciept from "../components/BrandReceipt";
+
+/* eslint-disable @next/next/no-img-element */
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 

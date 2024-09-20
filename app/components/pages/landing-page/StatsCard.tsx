@@ -2,7 +2,6 @@ import React from "react";
 
 import { motion } from "framer-motion";
 
-import { YoutubeIconColored } from "@/helpers/svgs";
 import { cn } from "@/helpers/utility";
 
 import { statsVariants } from "./animConfig";

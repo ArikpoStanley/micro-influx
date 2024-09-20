@@ -4,7 +4,6 @@ import { Button } from "../buttons";
 import CustomSelectLabel from "./CustomSelectLabel";
 import FormInput from "./FormInput";
 import FormSelect from "./FormSelect";
-import FormSubmitBtn from "./FormSubmitBtn";
 
 export default function EditProfileFormBrand() {
   const [personalInformation, setPersonalInformation] = useState({

@@ -1,7 +1,6 @@
 import React, { useEffect, useRef } from "react";
 
-import { languages, legals } from "@/data/appData";
-import { closeMenu, languageIcon } from "@/helpers/svgs";
+import { closeMenu } from "@/helpers/svgs";
 import { ButtonOptionProps, LinkProps } from "@/types";
 
 import AuthButton from "./buttons/AuthButton";
@@ -17,7 +16,7 @@ export default function MobileSideMenu({
   showMenu,
 }: {
   links: Array<LinkProps>;
-  setShowMenu: Function;
+  setShowMenu: (value: boolean) => void;
   showMenu: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);

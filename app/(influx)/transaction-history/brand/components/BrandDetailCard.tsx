@@ -1,8 +1,6 @@
 // ChatHeaderCard.tsx
 import { Image } from "antd";
 
-import { Button } from "@/components/Button";
-
 interface BrandCardProps {
   data: {
     influencerName: string;

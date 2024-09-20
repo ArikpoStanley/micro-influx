@@ -4,7 +4,6 @@ import Image from "next/image";
 import React from "react";
 
 import { motion } from "framer-motion";
-import { Moirai_One } from "next/font/google";
 
 import HowCard from "@/components/cards/HowCard";
 import { hows } from "@/data/appData";

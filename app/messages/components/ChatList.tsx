@@ -6,8 +6,6 @@ import "react-chat-elements/dist/main.css";
 import { chats } from "@/data/dummyDatas";
 import { chatMessageIcon, pinIcon, searchIcon } from "@/helpers/svgs";
 
-import ConversationCard from "./ConversationCard";
-
 type Props = {
   activeChat: any;
   setActiveChat: any;
