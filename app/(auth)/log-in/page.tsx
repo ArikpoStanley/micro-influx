@@ -4,7 +4,7 @@ import React from "react";
 function page() {
     return (
         <>
-            <header className="mb-[50px]">
+            <header className="mb-[40px]">
                 <p className="text-[18px] minDesktop:text-[24px] mb-[10px] text-primary font-medium">
                     Log In
                 </p>
