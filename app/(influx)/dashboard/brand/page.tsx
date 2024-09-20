@@ -6,10 +6,14 @@ import FavouriteInfluencersSection from "../../../components/FavouriteInfluencer
 import InfluencerReviewSection from "../../../components/InfluencerReviewSection";
 import StatSection from "../../../components/StatSection";
 import CampaignOverviewCard from "../../../components/cards/CampaignOverviewCard";
+import DashboardHeaderBrand from "../components/DashboardHeaderBrand";
 
-export default function ProfiePage() {
+export default function page() {
   return (
     <>
+      <div className="mb-6">
+        <DashboardHeaderBrand />
+      </div>
       <CampaignOverviewCard />
       <div className="grid-cols-3 gap-4 minDesktop:grid">
         <StatSection />

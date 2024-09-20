@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import React, { AnchorHTMLAttributes, FC } from "react";
 
 import { twMerge } from "tailwind-merge";
@@ -16,6 +15,8 @@ type CustomLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   shallow?: boolean;
   locale?: string | false;
   children: React.ReactNode;
+  rightIcon?: React.ReactNode;
+  leftIcon?: React.ReactNode;
 };
 
 const CustomLink: FC<CustomLinkProps> = ({
@@ -28,10 +29,10 @@ const CustomLink: FC<CustomLinkProps> = ({
   locale,
   className = "",
   children,
+  rightIcon,
+  leftIcon,
   ...props
 }) => {
-  const pathname = usePathname();
-
   return (
     <Link
       href={href}
@@ -42,12 +43,14 @@ const CustomLink: FC<CustomLinkProps> = ({
       shallow={shallow}
       locale={locale}
       className={twMerge(
-        "underline-animation font-medium text-blueNormal",
+        "underline-animation flex items-center justify-center font-medium text-blueNormal",
         className
       )}
       {...props}
     >
+      {leftIcon && <div className="mr-2">{leftIcon}</div>}
       {children}
+      {rightIcon && <div className="ml-2">{rightIcon}</div>}
     </Link>
   );
 };

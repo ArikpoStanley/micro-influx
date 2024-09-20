@@ -7,12 +7,16 @@ import { cn } from "@/helpers/utility";
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   className?: string;
   children: React.ReactNode;
+  rightIcon?: React.ReactNode;
+  leftIcon?: React.ReactNode;
   variant?: "blue" | "white" | "pink" | "disabled";
 };
 
 function Button({
   children,
   className,
+  rightIcon,
+  leftIcon,
   variant = "blue",
   ...props
 }: ButtonProps) {
@@ -20,7 +24,7 @@ function Button({
     <button
       {...props}
       className={cn(
-        "w-full rounded-[8px] px-6 py-3 text-base font-medium text-white transition duration-200 ease-in",
+        "flex w-full items-center justify-center rounded-[8px] px-6 py-3 text-base font-medium text-white transition duration-200 ease-in",
         {
           "bg-blueDarker hover:bg-navyBlueNormal": variant === "blue",
           "border border-blueDarker bg-white text-blueDarker hover:bg-whiteDark":
@@ -31,7 +35,9 @@ function Button({
         className
       )}
     >
+      {leftIcon && <div className="mr-2">{leftIcon}</div>}
       {children}
+      {rightIcon && <div className="ml-2">{rightIcon}</div>}
     </button>
   );
 }

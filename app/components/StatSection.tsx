@@ -1,5 +1,8 @@
+import { TbExternalLink } from "react-icons/tb";
+
 import BarChart from "@/components/BarChart/BarChart";
-import { dot, linkIcon } from "@/helpers/svgs";
+
+import { CustomLink } from "./texts";
 
 export default function StatSection() {
   return (
@@ -8,12 +11,12 @@ export default function StatSection() {
         <h1 className="font-medium text-primary minDesktop:text-xl">
           Financial Overview
         </h1>
-        <a className="flex items-center gap-2 text-[#0D98FE]" href="#">
-          <p className="text-[13px] minDesktop:text-base">
-            View All Transaction
-          </p>
-          <div>{linkIcon()}</div>
-        </a>
+        <CustomLink
+          href={"#"}
+          rightIcon={<TbExternalLink className="size-4 text-blueNormal" />}
+        >
+          View All Transaction
+        </CustomLink>
       </div>
       <BarChart />
     </div>

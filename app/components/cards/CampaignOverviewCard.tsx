@@ -1,6 +1,5 @@
 import React from "react";
 
-import Button from "@/components/buttons/Button";
 import Badge from "@/components/texts/Badge";
 
 import CustomLink from "../texts/CustomLink";

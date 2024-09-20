@@ -5,7 +5,7 @@ import ForgotPasswordForm from "@/components/influx-forms/ForgotPasswordForm";
 function page() {
   return (
     <>
-      <header className="mb-[28px] minDesktop:mb-[40px]">
+      <header className="mb-[40px] minDesktop:mb-[40px]">
         <p className="mb-[10px] text-[18px] font-medium text-primary minDesktop:text-[24px]">
           Forgot Password
         </p>

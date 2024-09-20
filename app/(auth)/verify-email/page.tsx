@@ -34,7 +34,7 @@ const Page: React.FC = () => {
 
   return (
     <>
-      <header className="mb-[50px]">
+      <header className="mb-[40px]">
         <p className="mb-[10px] text-[18px] font-medium leading-5 text-primary">
           Verify Email
         </p>
@@ -64,23 +64,25 @@ const Page: React.FC = () => {
           ))}
         </div>
 
-        <div className="flex flex-col minDesktop:hidden">
-          <InputField
-            label="OTP*"
-            placeholder="Enter OTP sent to you here"
-            type="password"
-          />
-        </div>
+        <div className="flex flex-col gap-[40px]">
+          <div className="md:hidden">
+            <InputField
+              label="OTP*"
+              placeholder="Enter OTP sent to you here"
+              type="password"
+            />
+          </div>
 
-        <Button>Verify</Button>
+          <Button>Verify</Button>
+        </div>
       </form>
-      <div className="w-full text-center">
+      <div className="flex w-full items-center justify-center gap-1 text-center">
         <span className="text-[14px] font-medium text-primary">
           Yet to an email?{" "}
-          <CustomLink href={""} className="cursor-pointer text-[#0D99FE]">
-            Resend Email
-          </CustomLink>
         </span>
+        <CustomLink href={""} className="cursor-pointer text-[#0D99FE]">
+          Resend Email
+        </CustomLink>
       </div>
     </>
   );
