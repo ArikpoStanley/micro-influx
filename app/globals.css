@@ -1,4 +1,4 @@
-@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@ html {
 }
 
 .sfPro-display {
-  font-family: 'SF Pro Display', sans-serif;
+  font-family: "SF Pro Display", sans-serif;
 }
 
 /* Add this to your global CSS file or in a <style> tag */
@@ -29,7 +29,7 @@ html {
 }
 
 .underline-animation::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 100%;
   transform: scaleX(0);
@@ -90,31 +90,40 @@ html {
 }
 
 @keyframes fade-in {
-  from { opacity: 0; }
+  from {
+    opacity: 0;
+  }
 }
 
 @keyframes fade-out {
-  to { opacity: 0; }
+  to {
+    opacity: 0;
+  }
 }
 
 @keyframes slide-from-right {
-  from { transform: translateX(30px); }
+  from {
+    transform: translateX(30px);
+  }
 }
 
 @keyframes slide-to-left {
-  to { transform: translateX(-30px); }
+  to {
+    transform: translateX(-30px);
+  }
 }
 
 ::view-transition-old(main) {
-  animation: 90ms cubic-bezier(0.4, 0, 1, 1) both fade-out,
+  animation:
+    90ms cubic-bezier(0.4, 0, 1, 1) both fade-out,
     300ms cubic-bezier(0.4, 0, 0.2, 1) both slide-to-left;
 }
 
 ::view-transition-new(main) {
-  animation: 210ms cubic-bezier(0, 0, 0.2, 1) 90ms both fade-in,
+  animation:
+    210ms cubic-bezier(0, 0, 0.2, 1) 90ms both fade-in,
     300ms cubic-bezier(0.4, 0, 0.2, 1) both slide-from-right;
 }
-
 
 /* .page-header {
   view-transition-name: page-header;
@@ -150,8 +159,8 @@ html {
   border: none;
 }
 
-.ant-select{
-  border-color: transparent !important;;
+.ant-select {
+  border-color: transparent !important;
 }
 .ant-select-selector {
   /* blueDarker */
@@ -185,7 +194,9 @@ input:checked ~ label .radio-border {
 input ~ label .radio-indicator {
   opacity: 0;
   transform: translateY(10%);
-  transition: opacity 0.3s ease-in-out 0.01s, transform 0.3s ease-in-out 0.01s;
+  transition:
+    opacity 0.3s ease-in-out 0.01s,
+    transform 0.3s ease-in-out 0.01s;
 }
 input ~ label .radio-border {
   @apply border-[1px] transition;
@@ -472,15 +483,15 @@ input ~ label .radio-border {
 
 /* header scroll related */
 .header-initial {
-  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4;
+  @apply px-4 pb-2 pt-2 minDesktop:px-10 minDesktop:pt-4;
   position: relative;
 }
 
 .header-scrolled {
-  @apply px-4 minDesktop:px-10 pt-2 pb-2 minDesktop:pt-4 fixed top-0 backdrop-blur-sm z-40 left-0 w-full bg-white/80;
+  @apply fixed left-0 top-0 z-40 w-full bg-white/80 px-4 pb-2 pt-2 backdrop-blur-sm minDesktop:px-10 minDesktop:pt-4;
   mix-blend-mode: revert;
   animation: header-in 0.5s;
-  animation-timing-function: cubic-bezier(0.545, 0.840, 0.000, 1.060);
+  animation-timing-function: cubic-bezier(0.545, 0.84, 0, 1.06);
 }
 
 .header-scrolled ~ div > main {

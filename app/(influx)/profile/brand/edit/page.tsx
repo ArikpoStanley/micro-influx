@@ -1,42 +1,44 @@
-'use client'
+"use client";
 
-import React from 'react'
-import EditProfileHeader from '../../components/EditProfileHeader'
-import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
-import EditProfileSideInfo from '../../components/EditProfileSideInfo'
-import EditProfileFormBrand from '@/components/influx-forms/EditProfileFormBrand'
-import { tailedBackArrow } from '@/helpers/svgs'
-import { useRouter } from 'next/navigation'
+import { useRouter } from "next/navigation";
+import React from "react";
+
+import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
+import EditProfileFormBrand from "@/components/influx-forms/EditProfileFormBrand";
+import { tailedBackArrow } from "@/helpers/svgs";
+
+import EditProfileHeader from "../../components/EditProfileHeader";
+import EditProfileSideInfo from "../../components/EditProfileSideInfo";
 
 export default function ProfieEditPage() {
   const router = useRouter();
   return (
     <>
-      <header className='hidden minDesktop:flex justify-between'>
-        <div className='flex gap-2'>
-          <button onClick={() => router.back()}>{tailedBackArrow()}</button >
-          <h3 className='text-primary text-[31px] font-medium'>Edit Profile</h3>
+      <header className="hidden justify-between minDesktop:flex">
+        <div className="flex gap-2">
+          <button onClick={() => router.back()}>{tailedBackArrow()}</button>
+          <h3 className="text-[31px] font-medium text-primary">Edit Profile</h3>
         </div>
         <HeaderNotifBtns />
       </header>
 
       {/* Mobile Header */}
-      <header className='pr-1'>
-        <div className='minDesktop:hidden flex justify-between'>
-          <div className='rounded-md bg-[url("/images/think.png")] bg-cover h-8 w-8'></div>
-          <h3 className='text-primary font-medium'>Edit Profile</h3>
+      <header className="pr-1">
+        <div className="flex justify-between minDesktop:hidden">
+          <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
+          <h3 className="font-medium text-primary">Edit Profile</h3>
           <HeaderNotifBtns />
         </div>
       </header>
-      <div className='midDesktop:grid grid-cols-5 gap-4'>
-        <EditProfileSideInfo userType='brand' />
-        <div className='col-span-3 bg-white'>
+      <div className="grid-cols-5 gap-4 midDesktop:grid">
+        <EditProfileSideInfo userType="brand" />
+        <div className="col-span-3 bg-white">
           <EditProfileHeader />
-          <div className='mt-16 minDesktop:mt-24 minDesktop:px-6'>
+          <div className="mt-16 minDesktop:mt-24 minDesktop:px-6">
             <EditProfileFormBrand />
           </div>
         </div>
       </div>
     </>
-  )
+  );
 }

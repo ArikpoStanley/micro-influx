@@ -1,10 +1,9 @@
-import BrandModals from '@/components/pages/brand-modals/page'
-import React from 'react'
+import React from "react";
+
+import BrandModals from "@/components/pages/brand-modals/page";
 
 const BrandModalsPage = () => {
-  return (
-    <BrandModals />
-  )
-}
+  return <BrandModals />;
+};
 
-export default BrandModalsPage
+export default BrandModalsPage;

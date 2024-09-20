@@ -1,23 +1,44 @@
-import { starFill, starOutline } from '@/helpers/svgs'
-import { TestimonialProps } from '@/types'
-import React from 'react'
+import React from "react";
 
-export default function TestimonialCard({ testimonial }: { testimonial: TestimonialProps }) {
+import { starFill, starOutline } from "@/helpers/svgs";
+import { TestimonialProps } from "@/types";
+
+export default function TestimonialCard({
+  testimonial,
+}: {
+  testimonial: TestimonialProps;
+}) {
   return (
-    <li className='font-sf p-6 minDesktop:p-8 w-[300px] fold:w-[322px] minDesktop:w-[370px] border hover:border-transparent transition ease-out rounded-2xl hover:shadow-xl hover:-translate-y-[2px] flex-shrink-0 my-4'>
-      <div className='flex justify-between items-center'>
-        <p className='font-bold text-blueNormal'>{testimonial.name}</p>
-        <div className='hidden minDesktop:flex'>
-          {Array(testimonial.rating).fill(0).map((_, index: number) => (<div key={index}>{starFill()}</div>))}
-          {Array(5 - testimonial.rating).fill(0).map((_, index: number) => (<div key={index}>{starOutline()}</div>))}
+    <li className="my-4 w-[300px] flex-shrink-0 rounded-2xl border p-6 font-sf transition ease-out hover:-translate-y-[2px] hover:border-transparent hover:shadow-xl fold:w-[322px] minDesktop:w-[370px] minDesktop:p-8">
+      <div className="flex items-center justify-between">
+        <p className="font-bold text-blueNormal">{testimonial.name}</p>
+        <div className="hidden minDesktop:flex">
+          {Array(testimonial.rating)
+            .fill(0)
+            .map((_, index: number) => (
+              <div key={index}>{starFill()}</div>
+            ))}
+          {Array(5 - testimonial.rating)
+            .fill(0)
+            .map((_, index: number) => (
+              <div key={index}>{starOutline()}</div>
+            ))}
         </div>
       </div>
-      <p className='text-whiteDarker mt-1'>{testimonial.country}</p>
-      <p className='mt-4 text-whiteDarker'>{testimonial.review}</p>
-      <div className='flex minDesktop:hidden mt-4'>
-        {Array(testimonial.rating).fill(0).map((_, index: number) => (<div key={index}>{starFill()}</div>))}
-        {Array(5 - testimonial.rating).fill(0).map((_, index: number) => (<div key={index}>{starOutline()}</div>))}
+      <p className="mt-1 text-whiteDarker">{testimonial.country}</p>
+      <p className="mt-4 text-whiteDarker">{testimonial.review}</p>
+      <div className="mt-4 flex minDesktop:hidden">
+        {Array(testimonial.rating)
+          .fill(0)
+          .map((_, index: number) => (
+            <div key={index}>{starFill()}</div>
+          ))}
+        {Array(5 - testimonial.rating)
+          .fill(0)
+          .map((_, index: number) => (
+            <div key={index}>{starOutline()}</div>
+          ))}
       </div>
     </li>
-  )
+  );
 }

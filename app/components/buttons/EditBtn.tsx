@@ -1,10 +1,13 @@
-import { ButtonOptionProps } from '@/types'
+import { ButtonOptionProps } from "@/types";
 
-export default function EditBtn({options}: {options: ButtonOptionProps}) {
+export default function EditBtn({ options }: { options: ButtonOptionProps }) {
   return (
-    <a href={options.path} className='bg-primary text-[13px] minDesktop:text-base flex gap-2 items-center justify-center text-white py-2 px-3 rounded-md'>
-        <div>{options.icon}</div>
-        <p>Edit Profile</p>
+    <a
+      href={options.path}
+      className="flex items-center justify-center gap-2 rounded-md bg-primary px-3 py-2 text-[13px] text-white minDesktop:text-base"
+    >
+      <div>{options.icon}</div>
+      <p>Edit Profile</p>
     </a>
-  )
+  );
 }

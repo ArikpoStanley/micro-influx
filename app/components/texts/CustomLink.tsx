@@ -1,9 +1,10 @@
-'use client'
-import { usePathname } from 'next/navigation';
-import Link from 'next/link';
-import { UrlObject } from 'url';
-import React, { AnchorHTMLAttributes, FC } from 'react';
-import { twMerge } from 'tailwind-merge';
+"use client";
+
+import Link from "next/link";
+import React, { AnchorHTMLAttributes, FC } from "react";
+
+import { twMerge } from "tailwind-merge";
+import { UrlObject } from "url";
 
 type CustomLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   href: string | UrlObject;
@@ -14,8 +15,8 @@ type CustomLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   shallow?: boolean;
   locale?: string | false;
   children: React.ReactNode;
-  rightIcon?: React.ReactNode,
-  leftIcon?: React.ReactNode,
+  rightIcon?: React.ReactNode;
+  leftIcon?: React.ReactNode;
 };
 
 const CustomLink: FC<CustomLinkProps> = ({
@@ -26,14 +27,12 @@ const CustomLink: FC<CustomLinkProps> = ({
   scroll = true,
   shallow,
   locale,
-  className = '',
+  className = "",
   children,
   rightIcon,
   leftIcon,
   ...props
 }) => {
-  const pathname = usePathname();
-
   return (
     <Link
       href={href}
@@ -43,20 +42,15 @@ const CustomLink: FC<CustomLinkProps> = ({
       scroll={scroll}
       shallow={shallow}
       locale={locale}
-      className={twMerge('text-blueNormal font-medium underline-animation flex justify-center items-center', className)}
+      className={twMerge(
+        "underline-animation flex items-center justify-center font-medium text-blueNormal",
+        className
+      )}
       {...props}
     >
-      {leftIcon && (
-        <div className='mr-2'>
-          {leftIcon}
-        </div>
-      )}
+      {leftIcon && <div className="mr-2">{leftIcon}</div>}
       {children}
-      {rightIcon && (
-        <div className='ml-2'>
-          {rightIcon}
-        </div>
-      )}
+      {rightIcon && <div className="ml-2">{rightIcon}</div>}
     </Link>
   );
 };

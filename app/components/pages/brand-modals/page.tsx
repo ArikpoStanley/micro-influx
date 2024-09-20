@@ -1,8 +1,9 @@
 "use client";
-import { BrandReportsModal } from "@/components/modals/BrandReportsModal";
-import BrandHeaderCard from "@/messages/components/BrandHeaderCard";
 
 import React, { useState } from "react";
+
+import { BrandReportsModal } from "@/components/modals/BrandReportsModal";
+import BrandHeaderCard from "@/messages/components/BrandHeaderCard";
 
 const BrandModals = () => {
   const chatHeaderData = {

@@ -16,6 +16,5 @@ export const authPages = [
 ];
 
 export function isAuthPage(pathname: string) {
-  
   return authPages.includes(pathname);
 }

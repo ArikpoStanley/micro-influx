@@ -1,12 +1,12 @@
 // const today = new Date();
 const daysOfWeek = [
-  'Sunday',
-  'Monday',
-  'Tuesday',
-  'Wednesday',
-  'Thursday',
-  'Friday',
-  'Saturday',
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
 ];
 
 export function formatDate(date: number | Date): string {
@@ -18,7 +18,7 @@ export function formatDate(date: number | Date): string {
     today.getMonth() === givenDate.getMonth() &&
     today.getDate() === givenDate.getDate();
 
-  return isToday ? 'Today' : getRelativeDate(givenDate, today);
+  return isToday ? "Today" : getRelativeDate(givenDate, today);
 }
 
 function getRelativeDate(date: Date, today: Date): string {
@@ -35,11 +35,11 @@ function getRelativeDate(date: Date, today: Date): string {
       newDate.setDate(passedInDate.getDate() - i);
       result =
         newDate.toLocaleDateString() === yesterday.toLocaleDateString()
-          ? 'yesterday'
+          ? "yesterday"
           : daysOfWeek[passedInDate.getDay()];
     }
   }
   return result; //
 }
 
-getRelativeDate(new Date('2024-07-29'), new Date());
+getRelativeDate(new Date("2024-07-29"), new Date());
