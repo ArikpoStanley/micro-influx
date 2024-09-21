@@ -1,25 +1,29 @@
-'use client'
+"use client";
 
-import React from 'react'
-import ProfileHeader from '../../components/ProfileHeader'
-import InfluencerReviewSection from '../../components/InfluencerReviewSection'
-import { Heading } from '@/components/texts'
+import React from "react";
+
+import { Heading } from "@/components/texts";
+
+import InfluencerReviewSection from "../../components/InfluencerReviewSection";
+import ProfileHeader from "../../components/ProfileHeader";
 
 export default function ProfiePage() {
   return (
     <>
-      <header className='hidden minDesktop:flex justify-between'>
-        <div className='flex items-center'>
+      <header className="hidden justify-between minDesktop:flex">
+        <div className="flex items-center">
           <Heading>Ongoing Campaigns /</Heading>
-          <Heading className='text-xl'>TechGuru Tech Review Series / Profile</Heading>
+          <Heading className="text-xl">
+            TechGuru Tech Review Series / Profile
+          </Heading>
         </div>
       </header>
-      <div className='mb-4'>
+      <div className="mb-4">
         <ProfileHeader editOption={false} />
       </div>
-      <div className=''>
+      <div className="">
         <InfluencerReviewSection />
       </div>
     </>
-  )
+  );
 }

@@ -7,6 +7,6 @@ export const ROUTES = {
   VERIFY_EMAIL: "/verify-email",
   VERIFIED: "/verify",
   DASHBOARD: "/dashboard",
-  SIGNUP_BUSINESS: '/sign-up/business',
-  SIGNUP_INFLUENCER: '/sign-up/influencer',
+  SIGNUP_BUSINESS: "/sign-up/business",
+  SIGNUP_INFLUENCER: "/sign-up/influencer",
 };

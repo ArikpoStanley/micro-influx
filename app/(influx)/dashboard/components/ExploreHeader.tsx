@@ -1,15 +1,19 @@
-import SearchBar from '@/components/SearchBar'
-import React from 'react'
-import SearchResult from './SearchResult'
+import React from "react";
+
+import SearchBar from "@/components/SearchBar";
+
+import SearchResult from "./SearchResult";
 
 export default function ExploreHeader() {
   return (
     <div>
-        <div className='flex justify-between items-center'>
-            <h4 className='text-[18px] text-blueDarker font-medium'>Explore Campaigns</h4>
-            <SearchBar />
-        </div>
-        <SearchResult />
+      <div className="flex items-center justify-between">
+        <h4 className="text-[18px] font-medium text-blueDarker">
+          Explore Campaigns
+        </h4>
+        <SearchBar />
+      </div>
+      <SearchResult />
     </div>
-  )
+  );
 }

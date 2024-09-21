@@ -1,8 +1,14 @@
-import { Progress } from 'antd'
-import React from 'react'
+import React from "react";
 
-export default function CircularProgressBar({percent}: {percent: number}) {
+import { Progress } from "antd";
+
+export default function CircularProgressBar({ percent }: { percent: number }) {
   return (
-     <Progress strokeColor='#053559' type='circle' percent={percent} className='text-primary font-bold' />
-  )
+    <Progress
+      strokeColor="#053559"
+      type="circle"
+      percent={percent}
+      className="font-bold text-primary"
+    />
+  );
 }

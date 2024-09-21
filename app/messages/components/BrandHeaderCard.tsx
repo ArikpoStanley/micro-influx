@@ -1,9 +1,7 @@
-// ChatHeaderCard.tsx
 import { Image } from "antd";
+
 import { Button } from "@/components/Button";
 import { backArrow, menuIcon } from "@/helpers/svgs";
-
-import { useState } from "react";
 
 interface ChatHeaderProps {
   data: {
@@ -14,19 +12,12 @@ interface ChatHeaderProps {
   showModal: () => void;
 }
 
-export default function BrandHeaderCard({
-  data,
-  showModal,
-}: ChatHeaderProps) {
+export default function BrandHeaderCard({ data, showModal }: ChatHeaderProps) {
   return (
-    <div className="cursor-pointer flex items-center justify-between pr-4 ">
+    <div className="flex cursor-pointer items-center justify-between pr-4">
       <div className="flex items-center gap-2">
         <div className="flex items-center">
-          <button
-            className="minDesktop:hidden"
-          >
-            {backArrow()}
-          </button>
+          <button className="minDesktop:hidden">{backArrow()}</button>
           <Image
             src={data.image}
             alt={data.campaignTitle}
@@ -34,17 +25,16 @@ export default function BrandHeaderCard({
             preview={false}
           />
         </div>
-        <div className="pb-0 flex flex-col gap-2">
-          <p className="text-primary font-bold text-base leading-6">
+        <div className="flex flex-col gap-2 pb-0">
+          <p className="text-base font-bold leading-6 text-primary">
             {data.campaignTitle}
           </p>
-          <p className="text-grayish font-normal text-xs">{data.brandName}</p>
+          <p className="text-xs font-normal text-grayish">{data.brandName}</p>
         </div>
       </div>
 
-      <div className="w-[185px] hidden minDesktop:block">
+      <div className="hidden w-[185px] minDesktop:block">
         <Button label="Preview Campaign Report" onClick={showModal} />
-        
       </div>
       <div className="block minDesktop:hidden">
         <button className="text-primary" onClick={showModal}>

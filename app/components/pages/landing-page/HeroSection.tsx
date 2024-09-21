@@ -1,75 +1,146 @@
-'use client'
-import MediumBtn from '@/components/buttons/MediumBtn'
-import React from 'react'
-import { GetStartedBtnOptions } from '@/data/appData';
-import { motion } from 'framer-motion'
-import HomeInfluencerCard from './HomeInfluencerCard';
-import HomeBrandCard from './HomeBrandCard';
-import Image from 'next/image';
-import DottedAvatar from './DottedAvatar';
-import StatsCard from './StatsCard';
-import { InstagramIconColored, YoutubeIconColored } from '@/helpers/svgs';
-import { avatarVariant, baseDelay, baseVariants, heroManVariant } from './animConfig';
+"use client";
+
+import Image from "next/image";
+import React from "react";
+
+import { motion } from "framer-motion";
+
+import MediumBtn from "@/components/buttons/MediumBtn";
+import { GetStartedBtnOptions } from "@/data/appData";
+import { InstagramIconColored, YoutubeIconColored } from "@/helpers/svgs";
+
+import DottedAvatar from "./DottedAvatar";
+import HomeBrandCard from "./HomeBrandCard";
+import HomeInfluencerCard from "./HomeInfluencerCard";
+import StatsCard from "./StatsCard";
+import { avatarVariant, baseVariants, heroManVariant } from "./animConfig";
 
 export default function HeroSection() {
-  const rootLandingPageImageSrc = '/images/landing_page'
+  const rootLandingPageImageSrc = "/images/landing_page";
 
   return (
-    <motion.div variants={baseVariants} initial="hidden" animate="visible" className='relative hero-section'>
+    <motion.div
+      variants={baseVariants}
+      initial="hidden"
+      animate="visible"
+      className="hero-section relative"
+    >
       <div className="hero-images relative">
-        <motion.div variants={avatarVariant} initial="hidden" animate="visible" custom={3}>
-          <DottedAvatar imageSrc={`${rootLandingPageImageSrc}/circle-1.jpeg`} customClassName='hero_circle_right hero_circle' />
+        <motion.div
+          variants={avatarVariant}
+          initial="hidden"
+          animate="visible"
+          custom={3}
+        >
+          <DottedAvatar
+            imageSrc={`${rootLandingPageImageSrc}/circle-1.jpeg`}
+            customClassName="hero_circle_right hero_circle"
+          />
         </motion.div>
 
-        <motion.div variants={avatarVariant} initial="hidden" animate="visible" custom={2}>
-          <DottedAvatar imageSrc={`${rootLandingPageImageSrc}/circle-2.jpeg`} customClassName='hero_circle_left hero_circle' />
+        <motion.div
+          variants={avatarVariant}
+          initial="hidden"
+          animate="visible"
+          custom={2}
+        >
+          <DottedAvatar
+            imageSrc={`${rootLandingPageImageSrc}/circle-2.jpeg`}
+            customClassName="hero_circle_left hero_circle"
+          />
         </motion.div>
 
-        <motion.div variants={heroManVariant} initial="hidden" animate="visible">
+        <motion.div
+          variants={heroManVariant}
+          initial="hidden"
+          animate="visible"
+        >
           <HeroMan />
         </motion.div>
 
-        <HomeInfluencerCard dotPosition='bottom-right' image={`${rootLandingPageImageSrc}/ric_home.png`} customClassName="hero-left_influencer hero_influencer" />
+        <HomeInfluencerCard
+          dotPosition="bottom-right"
+          image={`${rootLandingPageImageSrc}/ric_home.png`}
+          customClassName="hero-left_influencer hero_influencer"
+        />
 
-        <HomeInfluencerCard dotPosition='top-left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_influencer hero_influencer" />
+        <HomeInfluencerCard
+          dotPosition="top-left"
+          image={`${rootLandingPageImageSrc}/female_influencer.png`}
+          customClassName="hero-right_influencer hero_influencer"
+        />
 
-        <HomeBrandCard dotPosition='top-right' position='right' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-left_brand hero_brand" />
+        <HomeBrandCard
+          dotPosition="top-right"
+          position="right"
+          image={`${rootLandingPageImageSrc}/female_influencer.png`}
+          customClassName="hero-left_brand hero_brand"
+        />
 
-        <HomeBrandCard dotPosition='bottom-left' position='left' image={`${rootLandingPageImageSrc}/female_influencer.png`} customClassName="hero-right_brand hero_brand" />
+        <HomeBrandCard
+          dotPosition="bottom-left"
+          position="left"
+          image={`${rootLandingPageImageSrc}/female_influencer.png`}
+          customClassName="hero-right_brand hero_brand"
+        />
 
-        <StatsCard customClassName='stats-left hero_stats left-[150px] left-[10px]' delayBy={1}>
+        <StatsCard
+          customClassName="stats-left hero_stats left-[150px] left-[10px]"
+          delayBy={1}
+        >
           <YoutubeIconColored />
         </StatsCard>
-        <StatsCard customClassName='stats-right hero_stats' delayBy={2}>
+        <StatsCard customClassName="stats-right hero_stats" delayBy={2}>
           <InstagramIconColored />
         </StatsCard>
-        <StatsCard customClassName='stats-right hero_stats hidden stats-right-2' delayBy={2}>
+        <StatsCard
+          customClassName="stats-right hero_stats hidden stats-right-2"
+          delayBy={2}
+        >
           <InstagramIconColored />
         </StatsCard>
       </div>
-      <div className='flex flex-col gap-4 justify-center items-center w-full mx-auto relative hero-header'>
-        <p className='text-primary font-semibold bg-[#E7F5FF] py-2 px-4 minDesktop:px-6 rounded-full shadow text-[12px] text-center minDesktop:text-[16px]'>Micro-Influx: Connect, Collaborate, Influence</p>
-        <h1 className='text-[30px] fold:text-[35px] midDesktop:text-[48px]  text-primary text-center'>Your Gateway to Influencer <br className='hidden minDesktop:block' /> Marketing Success</h1>
-        <p className='text-[#737373] minDesktop:text-xl text-center'>Discover a world of possibilities with Micro-Influx, where influencers and brands come together for seamless collaborations and impactful marketing campaigns.</p>
-        <div className='mt-4'>
+      <div className="hero-header relative mx-auto flex w-full flex-col items-center justify-center gap-4">
+        <p className="rounded-full bg-[#E7F5FF] px-4 py-2 text-center text-[12px] font-semibold text-primary shadow minDesktop:px-6 minDesktop:text-[16px]">
+          Micro-Influx: Connect, Collaborate, Influence
+        </p>
+        <h1 className="text-center text-[30px] text-primary fold:text-[35px] midDesktop:text-[48px]">
+          Your Gateway to Influencer <br className="hidden minDesktop:block" />{" "}
+          Marketing Success
+        </h1>
+        <p className="text-center text-[#737373] minDesktop:text-xl">
+          Discover a world of possibilities with Micro-Influx, where influencers
+          and brands come together for seamless collaborations and impactful
+          marketing campaigns.
+        </p>
+        <div className="mt-4">
           <MediumBtn options={GetStartedBtnOptions} />
         </div>
       </div>
     </motion.div>
-  )
+  );
 }
 
 const HeroMan = () => {
-  return <div className="hero_man">
-    <svg width='0' height='0' xmlns="http://www.w3.org/2000/svg">
-      <clipPath id="hero">
-        <path d="M255.916 80.9025C278.896 88.1567 303.44 84.0248 326.896 89.5539C353.565 95.8404 377.358 108.792 403.853 115.775C455.548 129.401 532.067 104.22 558.608 150.628C581.887 191.331 500.156 227.51 494.367 274.041C488.735 319.312 563.178 377.765 526.908 405.436C479.807 441.371 411.476 374.971 352.668 382.147C326.834 385.299 314.035 415.769 295.182 433.711C261.187 466.063 241.636 541.845 195.897 531.345C149.674 520.734 178.711 434.385 146.497 399.58C122.613 373.774 66.6012 398.732 46.4724 369.9C27.109 342.166 46.1964 302.355 56.0217 269.988C64.2226 242.972 104.512 225.518 98.6869 197.892C84.7807 131.941 -20.9335 84.6249 3.70844 21.89C23.2715 -27.9149 109.619 25.2236 161.721 37.4147C195.767 45.3808 222.573 70.3774 255.916 80.9025Z" />
-      </clipPath>
-    </svg>
-    <div className="bg"></div>
-    <div className="image relative w-[100%] h-[100%]">
-      <Image priority fill objectFit='cover' src='/images/landing_page/hero_man.png' alt='micro influx hero' sizes="(max-width: 768px) 70vw, (max-width: 500px) 70vw" />
+  return (
+    <div className="hero_man">
+      <svg width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+        <clipPath id="hero">
+          <path d="M255.916 80.9025C278.896 88.1567 303.44 84.0248 326.896 89.5539C353.565 95.8404 377.358 108.792 403.853 115.775C455.548 129.401 532.067 104.22 558.608 150.628C581.887 191.331 500.156 227.51 494.367 274.041C488.735 319.312 563.178 377.765 526.908 405.436C479.807 441.371 411.476 374.971 352.668 382.147C326.834 385.299 314.035 415.769 295.182 433.711C261.187 466.063 241.636 541.845 195.897 531.345C149.674 520.734 178.711 434.385 146.497 399.58C122.613 373.774 66.6012 398.732 46.4724 369.9C27.109 342.166 46.1964 302.355 56.0217 269.988C64.2226 242.972 104.512 225.518 98.6869 197.892C84.7807 131.941 -20.9335 84.6249 3.70844 21.89C23.2715 -27.9149 109.619 25.2236 161.721 37.4147C195.767 45.3808 222.573 70.3774 255.916 80.9025Z" />
+        </clipPath>
+      </svg>
+      <div className="bg"></div>
+      <div className="image relative h-[100%] w-[100%]">
+        <Image
+          priority
+          fill
+          objectFit="cover"
+          src="/images/landing_page/hero_man.png"
+          alt="micro influx hero"
+          sizes="(max-width: 768px) 70vw, (max-width: 500px) 70vw"
+        />
+      </div>
+      <div className="bg-white"></div>
     </div>
-    <div className="bg-white"></div>
-  </div>
-}
+  );
+};

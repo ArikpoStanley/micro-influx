@@ -1,11 +1,14 @@
-import { downloadIcon } from '@/helpers/svgs'
-import React from 'react'
+import React from "react";
+
+import { downloadIcon } from "@/helpers/svgs";
 
 export default function DownloadReceiptBtn() {
-    return (
-        <button className='bg-white flex justify-center text-primary py-3 px-4 gap-2 items-center rounded-lg w-full'>
-            <div>{downloadIcon()}</div>
-            <p className='font-bold text-[12px] minDesktop:text-[16px]'>Download Receipt</p>
-        </button>
-    )
+  return (
+    <button className="flex w-full items-center justify-center gap-2 rounded-lg bg-white px-4 py-3 text-primary">
+      <div>{downloadIcon()}</div>
+      <p className="text-[12px] font-bold minDesktop:text-[16px]">
+        Download Receipt
+      </p>
+    </button>
+  );
 }

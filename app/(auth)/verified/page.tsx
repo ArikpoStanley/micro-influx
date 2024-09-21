@@ -1,12 +1,13 @@
-import React from "react";
 import Image from "next/image";
+import React from "react";
+
 import { Button } from "@/components/buttons";
 
 function page() {
   return (
     <>
       <header className="mb-[50px] text-center">
-        <div className="grid place-items-center mb-6 md:mb-10">
+        <div className="mb-6 grid place-items-center md:mb-10">
           <Image
             src="/images/verified.png"
             alt="Verified image"
@@ -15,10 +16,10 @@ function page() {
             height={102}
           />
         </div>
-        <p className="text-[25px] mb-[8px] text-blueDarker font-medium">
+        <p className="mb-[8px] text-[25px] font-medium text-blueDarker">
           Email Verification Successful{" "}
         </p>
-        <p className="text-[14px] md:text-[16px] font-normal text-blueDarker ">
+        <p className="text-[14px] font-normal text-blueDarker md:text-[16px]">
           Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
           rhoncus neque tortor euismod in sed.
         </p>

@@ -1,5 +1,5 @@
-import ClientsReviewSection from "@/components/pages/landing-page/ClientsReviewSection";
 import CTASection from "@/components/pages/landing-page/CTASection";
+import ClientsReviewSection from "@/components/pages/landing-page/ClientsReviewSection";
 import FAQSection from "@/components/pages/landing-page/FAQSection";
 import HeroSection from "@/components/pages/landing-page/HeroSection";
 import HowSection from "@/components/pages/landing-page/HowSection";
