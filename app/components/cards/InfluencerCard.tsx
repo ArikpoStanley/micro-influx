@@ -11,7 +11,7 @@ import { dot } from '@/helpers/svgs'
 
 function InfluencerCard() {
     return (
-        <div className='bg-white rounded-2xl p-6 my-2'>
+        <div className='bg-white rounded-2xl p-6 mb-4'>
             <div className='flex items-center justify-between'>
                 <div className='flex items-center gap-4'>
                     <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />
