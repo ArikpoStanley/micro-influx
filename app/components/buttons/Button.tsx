@@ -12,7 +12,7 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 function Button({ children, className, rightIcon, leftIcon, variant = 'blue', ...props }: ButtonProps) {
     return (
-        <button {...props} className={cn('py-3 px-6 rounded-[8px] flex justify-center items-center font-medium text-base transition ease-in duration-200 text-white w-full',
+        <button {...props} className={cn('py-3 px-6 rounded-[8px] flex justify-center items-center font-medium whitespace-nowrap text-base transition ease-in duration-200 text-white w-full',
             {
                 "bg-blueDarker hover:bg-navyBlueNormal": variant === 'blue',
                 'bg-white text-blueDarker border border-blueDarker hover:bg-whiteDark': variant === 'white',
