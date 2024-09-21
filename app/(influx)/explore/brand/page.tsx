@@ -1,13 +1,9 @@
 import React from 'react'
 import BrandExploreCampaignsSection from 'components/headers/BrandExplorePageHeader'
 import Badge from '@/components/texts/Badge'
-import { dot } from '@/helpers/svgs'
 import { IoGridOutline } from "react-icons/io5";
 import { IoIosList } from "react-icons/io";
-import Image from 'next/image'
-import { Button } from '@/components/buttons';
-import { FiSend } from "react-icons/fi";
-import { IoBookmarkOutline } from "react-icons/io5";
+import InfluencerCardSection from '@/components/cards/InfluencerCardSection';
 
 export default function Dashboard() {
 
@@ -44,36 +40,7 @@ export default function Dashboard() {
                 </div>
             </div>
             {/* influencer card section */}
-            <div>
-                {/* influencer card */}
-                <div>
-                    <div className='flex items-center justify-between'>
-                        <div className='flex items-center gap-4'>
-                            <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />
-                            <div>
-                                <p className='text-xl font-bold text-blueDarker'>Influencer Name</p>
-
-                                <div className='flex items-center gap-2 font-medium font-base text-whiteDarker'>
-                                    <p>Category</p>
-                                    <div className='text-black'>
-                                        {dot()}
-                                    </div>
-                                    <p>Niche</p>
-                                </div>
-                            </div>
-
-                        </div>
-
-                        <div className='flex gap-4'>
-                            <Button leftIcon={<IoBookmarkOutline className='size-4' />} variant='white' className='h-12 text-sm'>Add to Favorite</Button>
-                            <Button leftIcon={<FiSend className='size-4' />} className='h-12 text-sm'>Send Campaign Invite</Button>
-                        </div>
-
-
-                    </div>
-
-                </div>
-            </div>
+            <InfluencerCardSection/>
         </>
     )
 }
