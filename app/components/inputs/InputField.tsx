@@ -1,5 +1,6 @@
-import React, { Fragment, InputHTMLAttributes } from 'react';
-import { cn } from '@/helpers/utility';
+import React, { Fragment, InputHTMLAttributes } from "react";
+
+import { cn } from "@/helpers/utility";
 
 type InputFieldProps = InputHTMLAttributes<HTMLInputElement> & {
   label?: string;
@@ -24,8 +25,11 @@ function InputField({
   ...props
 }: InputFieldProps) {
   return (
-    <div className="flex flex-col ">
-      <label htmlFor="" className={cn('text-blueDarker font-medium text-base', labelClass)}>
+    <div className="flex flex-col">
+      <label
+        htmlFor=""
+        className={cn("text-base font-medium text-blueDarker", labelClass)}
+      >
         {label}
       </label>
       <input
@@ -34,17 +38,18 @@ function InputField({
         placeholder={placeholder}
         style={{ width: width, height: height }}
         className={cn(
-          'rounded-[8px] px-3 placeholder-whiteDark py-3 border focus:outline-none focus:ring-[0.2px] transition border-whiteDark focus:ring-blueDarker focus:border-blueDarker text-blueDarker',
+          "rounded-[8px] border border-whiteDark px-3 py-3 text-blueDarker placeholder-whiteDark transition focus:border-blueDarker focus:outline-none focus:ring-[0.2px] focus:ring-blueDarker",
           {
-            'border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error': hasError,
+            "border-error placeholder-pinkLight focus:border-error focus:ring-[0.2px] focus:ring-error":
+              hasError,
           },
-          'placeholder:text-sm', 
+          "placeholder:text-sm",
           inputClass
         )}
       />
       {!!hasError && (
         <Fragment>
-          <p className="text-error text-sm">{helperText}</p>
+          <p className="text-sm text-error">{helperText}</p>
         </Fragment>
       )}
     </div>

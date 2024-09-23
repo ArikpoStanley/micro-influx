@@ -1,12 +1,19 @@
-import FAQCard from '@/components/cards/FAQCard'
-import { FAQs } from '@/data/appData'
-import React from 'react'
+import React from "react";
+
+import FAQCard from "@/components/cards/FAQCard";
+import { FAQs } from "@/data/appData";
 
 export default function FAQSection() {
   return (
-    <div className='flex flex-col items-center max-w-[814px] mx-auto'>
-        <h5 className='text-primary text-3xl  mb-10 text-center minDesktop:text-left'>Frequently Asked Questions</h5>
-        <div className='flex flex-col gap-4 w-full'>{FAQs.map((faq, index) => (<FAQCard key={index} faq={faq} />))}</div>
+    <div className="mx-auto flex max-w-[814px] flex-col items-center">
+      <h5 className="mb-10 text-center text-3xl text-primary minDesktop:text-left">
+        Frequently Asked Questions
+      </h5>
+      <div className="flex w-full flex-col gap-4">
+        {FAQs.map((faq, index) => (
+          <FAQCard key={index} faq={faq} />
+        ))}
+      </div>
     </div>
-  )
+  );
 }

@@ -1,8 +1,14 @@
-import React from 'react'
-import { ButtonOptionProps } from '@/types'
+import React from "react";
 
-export default function BigBtn({options}: {options: ButtonOptionProps}) {
+import { ButtonOptionProps } from "@/types";
+
+export default function BigBtn({ options }: { options: ButtonOptionProps }) {
   return (
-    <a href={options.path} className={`bg-${options.type} py-4 px-10 w-[212px] flex justify-center rounded-full text-white text-lg font-medium`}>{options.name}</a>
-  )
+    <a
+      href={options.path}
+      className={`bg-${options.type} flex w-[212px] justify-center rounded-full px-10 py-4 text-lg font-medium text-white`}
+    >
+      {options.name}
+    </a>
+  );
 }

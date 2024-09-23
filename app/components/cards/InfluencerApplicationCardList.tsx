@@ -1,3 +1,6 @@
+import Image from "next/image";
+import React from "react";
+
 import {
   cashIcon,
   crownIcon,
@@ -5,13 +8,11 @@ import {
   linkIcon,
   locatonIcon,
 } from "@/helpers/svgs";
-import Image from "next/image";
-import React from "react";
 
 export default function InfluencerApplicationCardList() {
   return (
-    <div className="px-6 pt-6 hidden minDesktop:block">
-      <div className="flex justify-between items-start">
+    <div className="hidden px-6 pt-6 minDesktop:block">
+      <div className="flex items-start justify-between">
         <div className="flex items-center gap-4">
           <Image
             height={48}
@@ -34,7 +35,7 @@ export default function InfluencerApplicationCardList() {
           </button>
         </div>
       </div>
-      <div className="flex items-center justify-between font-bold text-navyBlueNormal mt-6">
+      <div className="mt-6 flex items-center justify-between font-bold text-navyBlueNormal">
         <div className="flex items-center gap-2">
           <div>{cashIcon()}</div>
 
@@ -52,7 +53,7 @@ export default function InfluencerApplicationCardList() {
         </div>
       </div>
       <p className="my-6 text-navyBlueNormal">
-        <span className="text-primary font-bold">My Bio:</span> sit lectus
+        <span className="font-bold text-primary">My Bio:</span> sit lectus
         feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem.
         Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum
         volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare.

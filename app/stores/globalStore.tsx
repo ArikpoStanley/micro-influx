@@ -1,10 +1,13 @@
-import { create } from 'zustand'
-import { createUserTypeSlice, UserTypeSlice } from './userTypeSlice'
-import { createCurrentPageSlice, CurrentPageSlice } from './currentPageSlice'
-import {createViewStoreSlice,ViewStoreType} from "./dashboardSlice";
+import { create } from "zustand";
 
-export const useGlobalStore = create<UserTypeSlice & CurrentPageSlice & ViewStoreType>((...args) => ({
+import { CurrentPageSlice, createCurrentPageSlice } from "./currentPageSlice";
+import { ViewStoreType, createViewStoreSlice } from "./dashboardSlice";
+import { UserTypeSlice, createUserTypeSlice } from "./userTypeSlice";
+
+export const useGlobalStore = create<
+  UserTypeSlice & CurrentPageSlice & ViewStoreType
+>((...args) => ({
   ...createUserTypeSlice(...args),
   ...createCurrentPageSlice(...args),
   ...createViewStoreSlice(...args),
-}))
+}));

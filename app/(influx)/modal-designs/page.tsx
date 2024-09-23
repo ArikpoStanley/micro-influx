@@ -1,15 +1,14 @@
 "use client";
+
 import { Button } from "@/components/Button";
 import { BrandActiveModal } from "@/components/modals/BrandActiveModal";
 import { BrandCampaignModal } from "@/components/modals/BrandCampaignModal";
 import { BrandReportsModal } from "@/components/modals/BrandReportsModal";
-import { BrandSuccessfulModal } from "@/components/modals/BrandSuccessfulModal";
 import { BrandSuccessModal } from "@/components/modals/BrandSuccessModal";
+import { BrandSuccessfulModal } from "@/components/modals/BrandSuccessfulModal";
 import { CampaignReportsModal } from "@/components/modals/CampaignReportsModal";
 import { CampaignReportsPreview } from "@/components/modals/CampaignReportsPreview";
 import { ExperienceModal } from "@/components/modals/ExperienceModal";
-
-
 import useModal from "@/hooks/useModalHook";
 
 const Page = () => {
@@ -55,7 +54,6 @@ const Page = () => {
     closeModal: closeSuccessfulReportModal,
   } = useModal();
 
-
   const {
     isOpen: isActiveModalOpen,
     openModal: openActiveModal,
@@ -75,19 +73,22 @@ const Page = () => {
         </div>
 
         <p>Successful Modal (Brand)</p>
-        <BrandSuccessfulModal isOpen={isSuccessfulModalOpen} onClose={closeSuccessfulReportModal} />
+        <BrandSuccessfulModal
+          isOpen={isSuccessfulModalOpen}
+          onClose={closeSuccessfulReportModal}
+        />
         <div className="w-40">
           <Button label="click" onClick={openSuccessfulModal} />
         </div>
 
-        
         <p>Brand Active Modal (Brand)</p>
-        <BrandActiveModal isOpen={isActiveModalOpen} onClose={closeActiveModal}/>
+        <BrandActiveModal
+          isOpen={isActiveModalOpen}
+          onClose={closeActiveModal}
+        />
         <div className="w-40">
           <Button label="click" onClick={openActiveModal} />
         </div>
-
-
 
         <p>Reports Modal (Brand)</p>
         <BrandReportsModal

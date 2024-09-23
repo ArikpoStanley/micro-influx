@@ -1,7 +1,9 @@
-import { CampaignProps, TableHeaderProps } from "@/types";
 import Image from "next/image";
 import React from "react";
+
 import { CampaignStatuses } from "@/data/appData";
+import { CampaignProps, TableHeaderProps } from "@/types";
+
 import EarningsStatus from "../EarningsStatus";
 
 export default function EarningsItemMobile({
@@ -14,12 +16,11 @@ export default function EarningsItemMobile({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="flex gap-20 minDesktop:hidden items-center justify-between  border-t py-5">
+    <div className="flex items-center justify-between gap-20 border-t py-5 minDesktop:hidden">
       <div>
-        <div className="flex gap-2 ">
-          
+        <div className="flex gap-2">
           <Image height={64} width={64} src={data.image} alt={data.title} />
-      
+
           <div>
             <a
               href={`campaigns/${data.id}`}
@@ -53,7 +54,7 @@ export default function EarningsItemMobile({
             strokeLinejoin="round"
           />
         </svg>
-        <p className="text-[13px] text-primary font-medium">
+        <p className="text-[13px] font-medium text-primary">
           {data[headers[3].key as keyof CampaignProps]}
         </p>
       </div>

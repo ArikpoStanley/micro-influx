@@ -1,11 +1,6 @@
 import InputField from "./InputField";
 import PasswordField from "./PasswordField";
-import RichTextEditor from "./RichTextEditor";
 import RadioButton from "./RadioButton";
+import RichTextEditor from "./RichTextEditor";
 
-export {
-    InputField,
-    PasswordField,
-    RichTextEditor,
-    RadioButton
-}
+export { InputField, PasswordField, RichTextEditor, RadioButton };
