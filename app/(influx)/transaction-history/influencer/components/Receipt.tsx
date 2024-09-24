@@ -4,7 +4,7 @@ import React from "react";
 import DownloadReceiptBtn from "@/components/buttons/DownloadReceiptBtn";
 import { CampaignProps } from "@/types";
 
-export default function TransactionsReciept({
+export default function Reciept({
   campaign,
 }: {
   campaign: CampaignProps;

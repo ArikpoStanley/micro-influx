@@ -9,6 +9,8 @@ import { BrandSuccessfulModal } from "@/components/modals/BrandSuccessfulModal";
 import { CampaignReportsModal } from "@/components/modals/CampaignReportsModal";
 import { CampaignReportsPreview } from "@/components/modals/CampaignReportsPreview";
 import { ExperienceModal } from "@/components/modals/ExperienceModal";
+import { TransactionReceipt } from "@/components/modals/TransactionReceipt";
+
 import useModal from "@/hooks/useModalHook";
 
 const Page = () => {
@@ -58,6 +60,12 @@ const Page = () => {
     isOpen: isActiveModalOpen,
     openModal: openActiveModal,
     closeModal: closeActiveModal,
+  } = useModal();
+
+  const {
+    isOpen: isTransactionReceipt,
+    openModal: openTransactionReceipt,
+    closeModal: closeTransactionReceipt,
   } = useModal();
 
   return (
@@ -135,6 +143,15 @@ const Page = () => {
         />
         <div className="w-40">
           <Button label="click" onClick={openExperienceModal} />
+        </div>
+
+
+        <p>Transaction Receipt (influencer)</p>
+        <TransactionReceipt isOpen={isTransactionReceipt}
+          onClose={closeTransactionReceipt}/>
+        
+        <div className="w-40">
+          <Button label="click" onClick={openTransactionReceipt} />
         </div>
       </div>
     </div>

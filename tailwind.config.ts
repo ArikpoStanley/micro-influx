@@ -18,7 +18,8 @@ const config: Config = {
         blueish: "#E7F5FF",
         //***** */ correct naming convention
         //******* */ This is preferred because the names are descriptive and they match what is on Figma
-        blueDarker: "#053559", 
+        blueDarker: "#053559",
+        whiteLight: "#FFFFFF",
         greyLight: "#E9E9E9",
         lightGrey: "#B9B9B9",
         navyBlueNormal: "#0D1821",
@@ -33,16 +34,16 @@ const config: Config = {
         lightBlue: "#DBF0FF",
         cyanLight: "#EAF9F8",
         cyanNormal: "#259D92",
-        whiteLightHover: '#FAFAFA'
+        whiteLightHover: "#FAFAFA",
       },
       screens: {
         fold: "360px",
         minDesktop: "1050px",
         midDesktop: "1100px",
         maxDesktop: "1300px",
-        tablet: {min: '500px', max: '759px'},
-        tabletMini: {min: '361px', max: '499px'},
-        ipadMiniAbove: '760px',
+        tablet: { min: "500px", max: "759px" },
+        tabletMini: { min: "361px", max: "499px" },
+        ipadMiniAbove: "760px",
         ipadAir: { min: "820px", max: "1180px" },
       },
       fontFamily: {
