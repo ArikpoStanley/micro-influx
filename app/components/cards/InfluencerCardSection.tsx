@@ -16,7 +16,7 @@ function InfluencerCardSection() {
     const advancedFilters = [
         {
             name: 'Category',
-            description: 'Tech Influencer'
+            description: 'All'
         },
         {
             name: 'Location',
@@ -28,7 +28,7 @@ function InfluencerCardSection() {
 
         <>
             <div className='flex justify-between items-center my-4'>
-                <div className='flex md:flex-row gap-4 items-center flex-col'>
+                <div className='flex md:flex-row gap-4 md:items-center flex-col px-4'>
                     <p className='text-base text-blueDarker font-normal'>Advance Filter:</p>
                     <div className='flex justify-center items-center gap-2 flex-wrap'>
                         {advancedFilters.map((item, idx) => (
