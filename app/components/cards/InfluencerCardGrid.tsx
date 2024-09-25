@@ -7,7 +7,7 @@ import { MdLocationOn } from "react-icons/md";
 
 function InfluencerCardGrid() {
     return (
-        <div className='bg-white rounded-2xl p-6 mb-4 shadow'>
+        <div className='bg-white md:rounded-2xl p-4 md:p-6 mb-4 md:shadow border-b-2 '>
             <div className='flex items-center justify-between'>
                 <div className='flex items-center gap-4'>
                     <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />

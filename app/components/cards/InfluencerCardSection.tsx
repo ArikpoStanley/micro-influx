@@ -39,10 +39,19 @@ function InfluencerCardSection() {
                 <ViewSwitch toggleView={handleViewModeChange} />
             </div>
 
-            <div className={`${viewMode === "grid" ? "grid grid-cols-2 md:grid-cols-2 2xl:grid-cols-3 " : 'flex flex-col'} gap-4`}>
+            <div className={`${viewMode === "grid" ? "md:grid grid-cols-2 md:grid-cols-2 2xl:grid-cols-3 " : 'md:flex flex-col'} gap-4 hidden`}>
                 {
                     Array(5).fill(0).map((item, idx) => viewMode === "grid" ? (<InfluencerCardGrid key={idx} />) : (<InfluencerCard key={idx} />))
                 }
+            </div>
+
+            {/* mobile screen */}
+            <div className="mt-4 md:hidden flex flex-col">
+                <div className="mt-4">
+                    {
+                        Array(5).fill(0).map((item, idx) => (<InfluencerCardGrid key={idx} />))
+                    }
+                </div>
             </div>
         </>
     )
