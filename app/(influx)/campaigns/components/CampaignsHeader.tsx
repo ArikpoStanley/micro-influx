@@ -1,15 +1,15 @@
-import React from "react";
 
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
+import { Heading } from "@/components/texts";
 
 export default function CampaignsHeader() {
   return (
     <div>
       <header className="hidden justify-between minDesktop:flex">
-        <h3 className="page-header text-[31px] font-medium text-primary">
+        <Heading className=" text-[18px] font-medium">
           Campaigns
-        </h3>
+        </Heading>
         <SearchBar />
         <HeaderNotifBtns />
       </header>

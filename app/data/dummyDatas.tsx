@@ -723,6 +723,41 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
     data: Campaigns.slice(0, 10),
   },
 };
+export const campaignTabsDataBrand: { [key: string]: CampaignTabDataProps } = {
+  "Active Campaigns": {
+    headers: [
+      { title: "Name", key: title },
+      { title: "Date", key: "date" },
+      { title: "Status", key: "status" },
+      { title: "Campaign Fee", key: "fee" },
+    ],
+    data: Campaigns.filter((campaign) => campaign.status === "Ongoing"),
+  },
+  "Completed Applications": {
+    headers: [
+      { title: "Name", key: title },
+      { title: "Date", key: "date" },
+      { title: "Status", key: "status" },
+      { title: "Campaign Fee", key: "fee" },
+    ],
+    data: Campaigns.filter((campaign) =>
+      ["Submitted", "Approved", "Rejected"].includes(campaign.status)
+    ),
+  },
+  "Campaigns Under Review": {
+    headers: [
+      { title: "Name", key: title },
+      { title: "Date Completed", key: "date" },
+      { title: "Status", key: "status" },
+      { title: "Revenue", key: "revenue" },
+    ],
+    data: Campaigns.filter((campaign) => campaign.status === "Completed"),
+  },
+  Draft: {
+    headers: [],
+    data: Campaigns.slice(0, 10),
+  },
+};
 
 export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
   "All Campaigns": {
