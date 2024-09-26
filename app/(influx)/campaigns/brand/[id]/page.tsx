@@ -2,7 +2,6 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import React from "react";
 
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
