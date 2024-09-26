@@ -24,7 +24,7 @@ function Button({
     <button
       {...props}
       className={cn(
-        "flex w-full items-center justify-center rounded-[8px] px-6 py-3 text-base font-medium text-white transition duration-200 ease-in",
+        "flex w-full items-center justify-center rounded-[8px] px-6 py-3 text-base font-medium text-white transition duration-200 ease-in text-nowrap",
         {
           "bg-blueDarker hover:bg-navyBlueNormal": variant === "blue",
           "border border-blueDarker bg-white text-blueDarker hover:bg-whiteDark":

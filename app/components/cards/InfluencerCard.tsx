@@ -1,24 +1,22 @@
-import React from 'react'
-import Badge from '@/components/texts/Badge'
-import Image from 'next/image'
 import { Button } from '@/components/buttons';
+import Badge from '@/components/texts/Badge';
+import { dot } from '@/helpers/svgs';
+import Image from 'next/image';
+import { FaCrown, FaMoneyBills } from "react-icons/fa6";
 import { FiSend } from "react-icons/fi";
 import { IoBookmarkOutline } from "react-icons/io5";
-import { FaMoneyBills } from "react-icons/fa6";
-import { FaCrown } from "react-icons/fa6";
 import { MdLocationOn } from "react-icons/md";
-import { dot } from '@/helpers/svgs'
 
 function InfluencerCard() {
     return (
-        <div className='bg-white rounded-2xl p-6 mb-4'>
+        <div className='bg-white rounded-2xl p-6 mb-4 shadow'>
             <div className='flex items-center justify-between'>
                 <div className='flex items-center gap-4'>
                     <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />
                     <div>
                         <p className='text-xl font-bold text-blueDarker'>Influencer Name</p>
 
-                        <div className='flex items-center gap-2 font-medium font-base text-whiteDarker'>
+                        <div className='flex items-center gap-2 font-medium text-base text-whiteDarker'>
                             <p>Category</p>
                             <div className='text-black'>
                                 {dot()}
@@ -29,19 +27,19 @@ function InfluencerCard() {
                 </div>
 
                 <div className='flex gap-4'>
-                    <Button leftIcon={<IoBookmarkOutline className='size-4' />} variant='white' className='h-12 text-sm'>Add to Favorite</Button>
+                    <Button leftIcon={<IoBookmarkOutline className='size-4 text-blueDarker' />} variant='white' className='h-12 text-sm'>Add to Favorite</Button>
                     <Button leftIcon={<FiSend className='size-4' />} className='h-12 text-sm'>Send Campaign Invite</Button>
                 </div>
 
             </div>
             <div className='text-blueDarker flex justify-between items-center my-6'>
-                <div className='flex items-center gap-2'><FaMoneyBills className='text-blueNormal size-6' /> <p className='text-xl font-bold '>$450k+  <span className='text-whiteDarker text-sm'>$450k+</span> </p> </div>
+                <div className='flex items-center gap-2'><FaMoneyBills className='text-blueNormal size-6' /> <p className='text-xl font-bold '>Earned  <span className='text-whiteDarker text-sm'>$450k+</span> </p> </div>
                 <div className='flex items-center gap-2'><FaCrown className='text-blueNormal size-6' />91% Job success</div>
                 <div className='flex items-center gap-2'><MdLocationOn className='text-blueNormal size-6' />Lagos, Nigeria.</div>
             </div>
 
             <div>
-                <p className='text-navyBlueNormal text-base font-medium'>
+                <p className='text-navyBlueNormal text-base font-normal'>
                     <span className='font-bold text-blueDarker'>
                         My Bio:
                     </span>
