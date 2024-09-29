@@ -1,9 +1,8 @@
 "use client";
 
-import React from "react";
 
 import Tab from "@/components/tab/Tab";
-import { campaignTabNames } from "@/data/appData";
+import { campaignTabNamesBrand } from "@/data/appData";
 import { campaignTabsData } from "@/data/dummyDatas";
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
@@ -17,7 +16,7 @@ export default function CampaignsPage() {
       <CampaignsHeader />
       <div className="mt-6">
         <Tab
-          tabs={campaignTabNames}
+          tabs={campaignTabNamesBrand}
           tabData={campaignTabsData}
           renderSavedTab={(tabData: CampaignProps[]) => {
             return <CampaignRender campaigns={tabData} />;

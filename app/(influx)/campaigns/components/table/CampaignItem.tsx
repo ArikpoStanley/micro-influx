@@ -1,4 +1,3 @@
-import React from "react";
 
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
@@ -15,7 +14,7 @@ export default function CampaignItem({
     <div className="w-full px-1">
       <TableHeader />
       <div className="">
-        {tabData.data.map((data: CampaignProps, index: number) => {
+        {tabData?.data?.map((data: CampaignProps, index: number) => {
           return (
             <div key={index} className="">
               <TableColumn data={data} headers={tabData.headers} />
