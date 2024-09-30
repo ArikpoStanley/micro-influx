@@ -1,0 +1,42 @@
+import React from "react";
+
+import { instagramIcon } from "@/helpers/svgs";
+
+export default function RateCard() {
+  return (
+    <div className="border- w-[187px] rounded-lg border-[1px] p-4">
+      <div className="flex gap-2">
+        {instagramIcon()}
+        <h1 className="text-[14px] font-bold text-blueDarker">
+          Instagram Rates
+        </h1>
+      </div>
+      <div className="mt-1">
+        <div className="flex items-center justify-between">
+          <p className="text-[14px] font-normal text-navyBlueNormal">
+            Post Image
+          </p>{" "}
+          <p className="text-[14px] font-medium text-blueDarker">$100</p>
+        </div>
+        <div className="flex items-center justify-between">
+          <p className="text-[14px] font-normal text-navyBlueNormal">
+            Story
+          </p>{" "}
+          <p className="text-[14px] font-medium text-blueDarker">$100</p>
+        </div>
+        <div className="flex items-center justify-between">
+          <p className="text-[14px] font-normal text-navyBlueNormal">
+            Reel/Video
+          </p>{" "}
+          <p className="text-[14px] font-medium text-blueDarker">$100</p>
+        </div>
+        <div className="flex items-center justify-between">
+          <p className="text-[14px] font-normal text-navyBlueNormal">
+            Link in Bio
+          </p>{" "}
+          <p className="text-[14px] font-medium text-blueDarker">$100</p>
+        </div>
+      </div>
+    </div>
+  );
+}
