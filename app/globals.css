@@ -505,3 +505,9 @@ input ~ label .radio-border {
     transform: translateY(-30px);
   }
 }
+
+.custom-table .ant-table-thead > tr > th {
+  background-color: white;   
+  color: black;              
+  border-bottom: 1px solid #f0f0f0;  
+}
