@@ -4,15 +4,15 @@ import { instagramIcon } from "@/helpers/svgs";
 
 export default function RateCard() {
   return (
-    <div className="minDesktop:max-w-[187px]rounded-lg border-[1px] p-2">
+    <div className="flex flex-col gap-4 minDesktop:max-w-[187px]rounded-lg border-[0.5px] rounded-lg border-blueDarker p-4">
       <div className="flex gap-2">
         {instagramIcon()}
         <h1 className="text-[14px] font-bold text-blueDarker">
           Instagram Rates
         </h1>
       </div>
-      <div className="mt-1">
-        <div className="flex items-center justify-between">
+      <div className=" flex flex-col gap-2">
+        <div className="flex items-center gap-2 justify-between">
           <p className="text-[14px] font-normal text-navyBlueNormal">
             Post Image
           </p>{" "}
