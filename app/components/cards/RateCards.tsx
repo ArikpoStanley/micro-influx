@@ -4,7 +4,7 @@ import { instagramIcon } from "@/helpers/svgs";
 
 export default function RateCard() {
   return (
-    <div className="border- w-[187px] rounded-lg border-[1px] p-4">
+    <div className="minDesktop:max-w-[187px]rounded-lg border-[1px] p-2">
       <div className="flex gap-2">
         {instagramIcon()}
         <h1 className="text-[14px] font-bold text-blueDarker">

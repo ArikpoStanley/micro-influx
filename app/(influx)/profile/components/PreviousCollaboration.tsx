@@ -4,7 +4,7 @@ import React from "react";
 
 export default function PreviousCollaboration() {
   return (
-    <div className="col-span-1 mx-0 my-2 h-[396px] bg-white px-6 md:-mx-5 minDesktop:mx-0 minDesktop:rounded-lg minDesktop:py-4 minDesktop:shadow">
+    <div className="col-span-1 mx-0 my-2 minDesktop:max-h-[396px] bg-white px-6 md:-mx-5 minDesktop:mx-0 minDesktop:rounded-lg minDesktop:py-4 minDesktop:shadow">
       <div className="mb-6 flex items-center justify-between border-b py-4">
         <h1 className="font-medium text-primary minDesktop:text-xl">
           Previous Collaborations

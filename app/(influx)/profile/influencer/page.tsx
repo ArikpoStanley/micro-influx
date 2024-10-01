@@ -26,7 +26,7 @@ export default function ProfiePage() {
 
       <ProfileHeader />
       
-      <div className="flex gap-2">
+      <div className="flex flex-col gap-2">
         <BioSection />
         <SpecialSkillsSection />
       </div>
@@ -39,7 +39,7 @@ export default function ProfiePage() {
       <RateCardSection/>
       </div>
       
-      <div className="grid-cols-3 gap-2 minDesktop:grid">
+      <div className="flex flex-col-reverse gap-2 minDesktop:grid">
         <InfluencerReviewSection />
         <PreviousCollaboration/>
       </div>
