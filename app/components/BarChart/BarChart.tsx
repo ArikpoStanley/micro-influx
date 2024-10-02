@@ -104,7 +104,7 @@ export default function BarChart() {
         </div>
       </div>
       <Bar options={options} data={data} />
-      <div className="mt-6 flex flex-col gap-4 border-t py-6 pr-4 text-[12px] minDesktop:flex-row minDesktop:items-center">
+      <div className="mt-6 flex flex-col gap-2 border-t py-6 pr-4 text-[12px] minDesktop:flex-row minDesktop:items-center">
         <h6 className="font-bold text-primary">January Summary:</h6>
         <div className="flex items-center justify-between gap-2">
           <p className="text-[#595959]">Total Payout</p>
