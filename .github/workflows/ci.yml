@@ -5,7 +5,7 @@ name: Build the project on every pull request to staging.
 
 on:
   pull_request:
-    branches: [ "main", "staging" ]
+    branches: [ "main", "staging", "development" ]
 
 jobs:
   build:
