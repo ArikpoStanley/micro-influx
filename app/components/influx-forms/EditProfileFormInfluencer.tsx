@@ -233,6 +233,8 @@ export default function EditProfileFormInfluencer() {
             >
               <Image
                 src={`/images/socials/${platform.name}.png`}
+                width={30}
+                height={20}
                 alt={platform.name + " logo"}
                 className="p-1"
               />
@@ -250,6 +252,8 @@ export default function EditProfileFormInfluencer() {
                 <div className="flex items-center gap-2">
                   <Image
                     src={`/images/socials/${platform.name}.png`}
+                    width={40}
+                    height={40}
                     alt={platform.name + " logo"}
                     className="p-1"
                   />
@@ -349,6 +353,8 @@ export default function EditProfileFormInfluencer() {
           >
             <Image
               src={`/images/socials/${platform.name}.png`}
+              width={40}
+              height={40}
               alt={platform.name + " logo"}
               className="p-1"
             />
@@ -367,6 +373,8 @@ export default function EditProfileFormInfluencer() {
                 <div className="flex items-center gap-2">
                   <Image
                     src={`/images/socials/${platform.name}.png`}
+                    width={40}
+                    height={40}
                     alt={platform.name + " logo"}
                     className="p-1"
                   />
