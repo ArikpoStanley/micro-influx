@@ -6,6 +6,7 @@ export const env = createEnv({
     NODE_ENV: z.enum(["development", "production"]),
     API_URL: z.string().url(),
   },
+  // eslint-disable-next-line no-process-env
   experimental__runtimeEnv: process.env,
   emptyStringAsUndefined: true,
   onValidationError: (error: ZodError) => {
