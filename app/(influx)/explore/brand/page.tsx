@@ -1,5 +1,5 @@
-import InfluencerCardSection from '@/components/cards/InfluencerCardSection';
-import BrandExploreCampaignsSection from 'components/headers/BrandExplorePageHeader';
+import InfluencerCardSection from "@/components/cards/InfluencerCardSection";
+import BrandExploreCampaignsSection from "components/headers/BrandExplorePageHeader";
 
 export default function Dashboard() {
     return (
@@ -7,5 +7,5 @@ export default function Dashboard() {
             <BrandExploreCampaignsSection />
             <InfluencerCardSection />
         </>
-    )
+    );
 }

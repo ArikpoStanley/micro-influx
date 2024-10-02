@@ -1,6 +1,6 @@
-import Badge from '@/components/texts/Badge';
-import { dot } from '@/helpers/svgs';
-import Image from 'next/image';
+import Badge from "@/components/texts/Badge";
+import { dot } from "@/helpers/svgs";
+import Image from "next/image";
 import { FaMoneyBills } from "react-icons/fa6";
 import { IoBookmarkOutline } from "react-icons/io5";
 import { MdLocationOn } from "react-icons/md";
@@ -10,7 +10,7 @@ function InfluencerCardGrid() {
         <div className='bg-white md:rounded-2xl p-4 md:p-6 mb-4 md:shadow border-b-2 '>
             <div className='flex items-center justify-between'>
                 <div className='flex items-center gap-4'>
-                    <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />
+                    <Image height={48} width={48} alt={"the"} src={"/images/campaign3.png"} />
                     <div>
                         <p className='text-xl font-bold text-blueDarker'>Influencer Name</p>
 
@@ -39,7 +39,7 @@ function InfluencerCardGrid() {
                     <span className='font-bold text-blueDarker'>
                         My Bio:
                     </span>
-                    {' '}
+                    {" "}
                     lectus feugiat. Sed ultrices duis interdum at odio suspendisse id metus sem. Senectus eu faucibus egestas faucibus dolor tortor ante. Consequat ipsum volutpat arcu est nam tristique. Eget in faucibus massa morbi ornare. Lectus justo id laoreet felis nullam tristique.
                 </p>
             </div>
@@ -54,7 +54,7 @@ function InfluencerCardGrid() {
             </div>
         </div>
 
-    )
+    );
 }
 
-export default InfluencerCardGrid
+export default InfluencerCardGrid;

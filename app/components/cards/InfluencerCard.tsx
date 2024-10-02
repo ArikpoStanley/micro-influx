@@ -1,7 +1,7 @@
-import { Button } from '@/components/buttons';
-import Badge from '@/components/texts/Badge';
-import { dot } from '@/helpers/svgs';
-import Image from 'next/image';
+import { Button } from "@/components/buttons";
+import Badge from "@/components/texts/Badge";
+import { dot } from "@/helpers/svgs";
+import Image from "next/image";
 import { FaCrown, FaMoneyBills } from "react-icons/fa6";
 import { FiSend } from "react-icons/fi";
 import { IoBookmarkOutline } from "react-icons/io5";
@@ -12,7 +12,7 @@ function InfluencerCard() {
         <div className='bg-white rounded-2xl p-6 mb-4 shadow'>
             <div className='flex items-center justify-between'>
                 <div className='flex items-center gap-4'>
-                    <Image height={48} width={48} alt={'the'} src={'/images/campaign3.png'} />
+                    <Image height={48} width={48} alt={"the"} src={"/images/campaign3.png"} />
                     <div>
                         <p className='text-xl font-bold text-blueDarker'>Influencer Name</p>
 
@@ -58,7 +58,7 @@ function InfluencerCard() {
             </div>
         </div>
 
-    )
+    );
 }
 
-export default InfluencerCard
+export default InfluencerCard;
