@@ -7,10 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "format": "prettier app/ --write"
+    "format": "prettier app/ --write",
+    "buildEnv": "cp .env.example .env.local"
   },
   "dependencies": {
     "@ant-design/charts": "^2.1.1",
+    "@t3-oss/env-nextjs": "^0.11.1",
     "@types/dom-view-transitions": "^1.0.5",
     "antd": "^5.18.0",
     "chart.js": "^4.4.3",
@@ -25,6 +27,7 @@
     "react-quill": "^2.0.0",
     "tailwind-merge": "^2.3.0",
     "tailwind-scrollbar": "^3.1.0",
+    "zod": "^3.23.8",
     "zustand": "^4.5.2"
   },
   "devDependencies": {
@@ -36,6 +39,7 @@
     "eslint": "^8",
     "eslint-config-next": "14.2.13",
     "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-n": "^17.10.3",
     "eslint-plugin-prettier": "^5.2.1",
     "postcss": "^8",
     "prettier": "^3.3.3",
