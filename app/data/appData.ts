@@ -8,16 +8,6 @@ import {
   WhyProps,
 } from "@/types";
 
-export const SidebarPages: Array<string> = [
-  "/dashboard",
-  "/campaigns",
-  "/messages",
-  "/earning-history",
-  "/transaction-history",
-  "/settings",
-  "/profile",
-]; // Pages that should have a sidebar
-
 export const whys: Array<WhyProps> = [
   {
     title: "Diverse Network",

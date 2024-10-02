@@ -8,12 +8,11 @@ import {
 } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
-
-
-function page() {
+function Page() {
     const campaign = Campaigns.find(
         (campaign: CampaignProps) => campaign.id === 1
     );
+
     return (
         <>
             <div className="flex items-center justify-between mb-5">
@@ -28,27 +27,30 @@ function page() {
                 </div>
                 <button className="md:hidden">{hamburgerMenu()}</button>
             </div>
-            <InfluencerApplicationHeader campaign={campaign} userType="brand" />
+
+            {/* Conditionally render the header if campaign exists */}
+            {campaign ? (
+                <InfluencerApplicationHeader campaign={campaign} userType="brand" />
+            ) : (
+                <p>No campaign found.</p> // Optional fallback UI if campaign is undefined
+            )}
+
             <div className="md:shadow-cardShadow mt-4 bg-white px-4 py-4 md:flex md:gap-[100px] md:rounded-2xl md:px-20 md:py-10">
-
-
                 <div className="flex gap-16 md:w-[45%]">
                     <div>
                         <Heading className="text-[18px] font-medium">Let’s Start with a strong title and campaign type.</Heading>
                         <p className="text-whiteDarker text-base font-normal">
-                            This helps your job post stand out to the right candidates. it’s the first thing they’ll see, so make it count!
+                            This helps your job post stand out to the right candidates. It’s the first thing they’ll see, so make it count!
                         </p>
                     </div>
                 </div>
 
-                <div className="">
+                <div>
                     <InfluencerApplicationForm />
                 </div>
-
             </div>
-
         </>
-    )
+    );
 }
 
-export default page
+export default Page;
