@@ -1,6 +1,6 @@
-import SearchBar, { SearchBarMobile } from '@/components/SearchBar'
-import HeaderNotifBtns from '@/components/buttons/HeaderNotifBtns'
-import { hamburgerMenu } from '@/helpers/svgs'
+import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
+import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
+import { hamburgerMenu } from "@/helpers/svgs";
 
 export default function DashboardHeader() {
   return (
@@ -23,5 +23,5 @@ export default function DashboardHeader() {
         <SearchBarMobile />
       </header>
     </div>
-  )
+  );
 }

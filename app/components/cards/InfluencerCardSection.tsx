@@ -1,28 +1,28 @@
-'use client'
-import { useState } from 'react'
-import ViewSwitch from '../buttons/ViewSwitch'
-import Badge from '../texts/Badge'
-import InfluencerCard from './InfluencerCard'
-import InfluencerCardGrid from './InfluencerCardGrid'
+"use client";
+import { useState } from "react";
+import ViewSwitch from "../buttons/ViewSwitch";
+import Badge from "../texts/Badge";
+import InfluencerCard from "./InfluencerCard";
+import InfluencerCardGrid from "./InfluencerCardGrid";
 
-type View = 'list' | 'grid'
+type View = "list" | "grid"
 
 function InfluencerCardSection() {
-    const [viewMode, setViewMode] = useState<View>('list');
+    const [viewMode, setViewMode] = useState<View>("list");
     const handleViewModeChange = (newView: View) => {
         setViewMode(newView);
     };
 
     const advancedFilters = [
         {
-            name: 'Category',
-            description: 'All'
+            name: "Category",
+            description: "All"
         },
         {
-            name: 'Location',
-            description: 'World Wide'
+            name: "Location",
+            description: "World Wide"
         },
-    ]
+    ];
 
     return (
 
@@ -39,7 +39,7 @@ function InfluencerCardSection() {
                 <ViewSwitch toggleView={handleViewModeChange} />
             </div>
 
-            <div className={`${viewMode === "grid" ? "md:grid grid-cols-2 md:grid-cols-2 2xl:grid-cols-3 " : 'md:flex flex-col'} gap-4 hidden`}>
+            <div className={`${viewMode === "grid" ? "md:grid grid-cols-2 md:grid-cols-2 2xl:grid-cols-3 " : "md:flex flex-col"} gap-4 hidden`}>
                 {
                     Array(5).fill(0).map((item, idx) => viewMode === "grid" ? (<InfluencerCardGrid key={idx} />) : (<InfluencerCard key={idx} />))
                 }
@@ -54,7 +54,7 @@ function InfluencerCardSection() {
                 </div>
             </div>
         </>
-    )
+    );
 }
 
-export default InfluencerCardSection
+export default InfluencerCardSection;

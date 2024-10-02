@@ -6,7 +6,7 @@ import React from "react";
 
 import TransactionsDetailPageBody from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageBody";
 import TransactionsDetailPageHeader from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageHeader";
-import TransactionsReciept from "@/(influx)/transaction-history/influencer/components/TransactionsReceipt";
+import Receiept from "@/(influx)/transaction-history/influencer/components/Receipt";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
 import {
@@ -54,7 +54,7 @@ export default function TransactionDetailPage() {
       {campaign && (
         <div className="mt-4">
           {campaign.status.toLowerCase() === "completed" && (
-            <TransactionsReciept campaign={campaign} />
+            <Receiept campaign={campaign} />
           )}
           <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg">
             <TransactionsDetailPageHeader campaign={campaign} />
