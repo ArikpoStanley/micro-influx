@@ -147,6 +147,12 @@ export const campaignTabNames: Array<string> = [
   "Completed Campaigns",
   "Saved",
 ];
+export const campaignTabNamesBrand: Array<string> = [
+  "Active Campaigns",
+  "Completed Campaigns",
+  "Campaigns Under Review",
+  "Draft",
+];
 
 export const historyTabNames: Array<string> = [
   "All Campaigns",

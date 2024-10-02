@@ -1,6 +1,5 @@
 // ChatHeaderCard.tsx
 import { Image } from "antd";
-import { Button } from "@/components/Button";
 
 interface BrandCardProps {
   data: {
@@ -13,7 +12,7 @@ interface BrandCardProps {
 
 export default function BrandDetailCard({ data }: BrandCardProps) {
   return (
-    <div className="cursor-pointer flex items-center justify-between px-2 border-b-[0.5px] border-whiteDark pb-4">
+    <div className="flex cursor-pointer items-center justify-between border-b-[0.5px] border-whiteDark px-2 pb-4">
       <div className="flex items-center gap-2">
         <Image
           src={data.image}
@@ -21,16 +20,15 @@ export default function BrandDetailCard({ data }: BrandCardProps) {
           width={60}
           preview={false}
         />
-        <div className="pb-0 flex flex-col gap-2">
-          <p className="text-primary font-bold text-xl leading-6">
+        <div className="flex flex-col gap-2 pb-0">
+          <p className="text-xl font-bold leading-6 text-primary">
             {data.influencerName}
           </p>
           <div className="flex items-center gap-2">
-           
-            <p className="text-grayish font-medium text-base">{data.niche}</p> 
-           
+            <p className="text-base font-medium text-grayish">{data.niche}</p>
+
             <div className="h-[4px] w-[4px] rounded-full bg-whiteDarker"></div>
-            
+
             <svg
               width="14"
               height="14"
@@ -43,13 +41,13 @@ export default function BrandDetailCard({ data }: BrandCardProps) {
                 fill="#FFD700"
               />
             </svg>
-            <div className="font-medium text-base">4.7</div>
+            <div className="text-base font-medium">4.7</div>
           </div>
         </div>
       </div>
 
       <div>
-        <h1 className="text-blueDarker font-bold text-xl">{data.price}</h1>
+        <h1 className="text-xl font-bold text-blueDarker">{data.price}</h1>
       </div>
     </div>
   );

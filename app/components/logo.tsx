@@ -1,9 +1,11 @@
-import React from 'react'
+import React from "react";
 
 function Logo() {
-    return (
-        <h1 className='text-[25px] md:text-[31px] text-[#053559] font-bold font-neue w-fit'>Micro-Influx</h1>
-    )
+  return (
+    <h1 className="w-fit font-neue text-[25px] font-bold text-[#053559] md:text-[31px]">
+      Micro-Influx
+    </h1>
+  );
 }
 
-export default Logo
+export default Logo;

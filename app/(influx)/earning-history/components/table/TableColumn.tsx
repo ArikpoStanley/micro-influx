@@ -1,8 +1,9 @@
-import { CampaignProps, TableHeaderProps } from "@/types";
 import Image from "next/image";
 import React from "react";
-import { CampaignStatuses } from "@/data/appData";
+
 import EarningsStatus from "@/(influx)/earning-history/components/EarningsStatus";
+import { CampaignStatuses } from "@/data/appData";
+import { CampaignProps, TableHeaderProps } from "@/types";
 
 export default function TableColumn({
   data,
@@ -14,19 +15,19 @@ export default function TableColumn({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="hidden minDesktop:grid grid-cols-5 gap-2 justify-between items-center text-[13px] px-6 py-4 border-t-[0.2px] border-b-[2px]">
-      <div className="flex items-center col-span-2 gap-2">
+    <div className="hidden grid-cols-5 items-center justify-between gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] minDesktop:grid">
+      <div className="col-span-2 flex items-center gap-2">
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <div className="flex flex-col gap-4">
           <a
             href={`/earning-history/${data.id}`}
-            className="text-primary font-bold text-base leading-6"
+            className="text-base font-bold leading-6 text-primary"
           >
             {data.title}
           </a>
           <a
             href={`/earning-history/${data.id}`}
-            className="text-grayish font-normal text-base"
+            className="text-base font-normal text-grayish"
           >
             {data.title}
           </a>

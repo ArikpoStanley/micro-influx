@@ -1,17 +1,24 @@
-import BarChart from '@/components/BarChart/BarChart'
-import { dot, linkIcon } from '@/helpers/svgs'
+import { TbExternalLink } from "react-icons/tb";
+
+import BarChart from "@/components/BarChart/BarChart";
+
+import { CustomLink } from "./texts";
 
 export default function StatSection() {
   return (
-    <div className='col-span-2 bg-white minDesktop:my-2 -mx-5 minDesktop:mx-0 minDesktop:shadow minDesktop:rounded-2xl py-2 minDesktop:py-4 px-6'>
-          <div className='flex justify-between items-center mb-6 py-4 border-b'>
-            <h1 className='text-primary minDesktop:text-xl font-medium'>Financial Overview</h1>
-            <a className='text-[#0D98FE] flex items-center gap-2' href="#">
-              <p className='text-[13px] minDesktop:text-base'>View All Transaction</p>
-              <div>{linkIcon()}</div>
-            </a>
-          </div>
-          <BarChart />
-        </div>
-  )
+    <div className="col-span-2 -mx-5 bg-white px-6 py-2 minDesktop:mx-0 minDesktop:my-2 minDesktop:rounded-2xl minDesktop:py-4 minDesktop:shadow">
+      <div className="mb-6 flex items-center justify-between border-b py-4">
+        <h1 className="font-medium text-primary minDesktop:text-xl">
+          Financial Overview
+        </h1>
+        <CustomLink
+          href={"#"}
+          rightIcon={<TbExternalLink className="size-4 text-blueNormal" />}
+        >
+          View All Transaction
+        </CustomLink>
+      </div>
+      <BarChart />
+    </div>
+  );
 }

@@ -1,6 +1,8 @@
-"use client"
+"use client";
+
 import React, { useState } from "react";
-import { HiMiniLockOpen, HiMiniLockClosed } from "react-icons/hi2";
+
+import { HiMiniLockClosed, HiMiniLockOpen } from "react-icons/hi2";
 
 interface TextFieldProps {
   placeholder?: string;
@@ -17,7 +19,7 @@ export const TextField = ({
   icon = "",
   alignIcon = "right",
   width,
-  height
+  height,
 }: TextFieldProps) => {
   const [showPassword, setShowPassword] = useState(false);
 
@@ -29,11 +31,7 @@ export const TextField = ({
     if (icon === "eye") {
       return (
         <div onClick={toggleVisibility} className="cursor-pointer">
-          {showPassword ? (
-            <HiMiniLockOpen />
-          ) : (
-            <HiMiniLockClosed />
-          )}
+          {showPassword ? <HiMiniLockOpen /> : <HiMiniLockClosed />}
         </div>
       );
     }
@@ -44,15 +42,16 @@ export const TextField = ({
     <div className="relative w-full">
       <input
         type={type === "password" && showPassword ? "text" : type}
-        className="border-[1px] border-whiteDark rounded-lg w-full px-3 py-3 font-normal text-base"
+        className="w-full rounded-lg border-[1px] border-whiteDark px-3 py-3 text-base font-normal"
         placeholder={placeholder}
         width={width}
         height={height}
       />
       {icon && (
         <div
-          className={`absolute top-1/2 transform -translate-y-1/2 ${alignIcon === "left" ? "left-[20px]" : "right-[20px]"
-            }`}
+          className={`absolute top-1/2 -translate-y-1/2 transform ${
+            alignIcon === "left" ? "left-[20px]" : "right-[20px]"
+          }`}
         >
           {renderIcon(icon)}
         </div>
