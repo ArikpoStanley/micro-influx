@@ -4,7 +4,19 @@ import React, { useState } from "react";
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
-import { plusIcon, xIcon } from "@/helpers/svgs";
+import {
+  DiscordColourIcon,
+  InstagramColourIcon,
+  SnapChatColourIcon,
+  TwitchColourIcon,
+  XColoredIcon,
+  YoutubeColourIcon,
+  facebookIcon,
+  linkedInIcon,
+  plusIcon,
+  tikTokColoredIcon,
+  xIcon,
+} from "@/helpers/svgs";
 
 import { SkillsSearchBar } from "../SearchBar";
 import CheckboxList from "./CheckboxList";
@@ -229,15 +241,17 @@ export default function EditProfileFormInfluencer() {
                 }
               }}
               key={index}
-              className={`flex items-center gap-2 rounded-lg border px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
+              className={`flex items-center gap-2 rounded-lg border border-primary px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
             >
-              <Image
-                src={`/images/socials/${platform.name}.png`}
-                width={30}
-                height={20}
-                alt={platform.name + " logo"}
-                className="p-1"
-              />
+              {platform.name === "Twitch" && TwitchColourIcon()}
+              {platform.name === "Discord" && DiscordColourIcon()}
+              {platform.name === "Snapchat" && SnapChatColourIcon()}
+              {platform.name === "X" && XColoredIcon()}
+              {platform.name === "Youtube" && YoutubeColourIcon()}
+              {platform.name === "TikTok" && tikTokColoredIcon()}
+              {platform.name === "Facebook" && facebookIcon()}
+              {platform.name === "Instagram" && InstagramColourIcon()}
+              {platform.name === "LinkedIn" && linkedInIcon()}
               <p className="text-[13px] font-medium text-primary">
                 {platform.name}
               </p>
@@ -349,15 +363,25 @@ export default function EditProfileFormInfluencer() {
               }
             }}
             key={index}
-            className={`flex items-center gap-2 rounded-lg border px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
+            className={`flex items-center gap-2 rounded-lg border border-primary px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
           >
-            <Image
+            {/* <Image
               src={`/images/socials/${platform.name}.png`}
               width={40}
               height={40}
               alt={platform.name + " logo"}
               className="p-1"
-            />
+            /> */}
+
+            {platform.name === "Twitch" && TwitchColourIcon()}
+            {platform.name === "Discord" && DiscordColourIcon()}
+            {platform.name === "Snapchat" && SnapChatColourIcon()}
+            {platform.name === "X" && XColoredIcon()}
+            {platform.name === "Youtube" && YoutubeColourIcon()}
+            {platform.name === "TikTok" && tikTokColoredIcon()}
+            {platform.name === "Facebook" && facebookIcon()}
+            {platform.name === "Instagram" && InstagramColourIcon()}
+            {platform.name === "LinkedIn" && linkedInIcon()}
             <p className="text-[13px] font-medium text-primary">
               {platform.name}
             </p>
@@ -378,6 +402,7 @@ export default function EditProfileFormInfluencer() {
                     alt={platform.name + " logo"}
                     className="p-1"
                   />
+
                   <p className="text-[20px] font-semibold text-primary">
                     {platform.name}
                   </p>
