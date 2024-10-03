@@ -1,6 +1,7 @@
 import Badge from "@/components/texts/Badge";
 import { Table } from "antd";
 import { PiChatCircleTextDuotone } from "react-icons/pi";
+import ImageAndNameComponent from "../image-and-name-component";
 
 
 
@@ -74,6 +75,8 @@ function ActiveCampaignsTable() {
             title: 'Campaign Title',
             dataIndex: 'title',
             key: 'title',
+            render: (() => <ImageAndNameComponent imageUrl={"/images/campaign1.png"} name={"TechGuru PM Review Series"} />)
+
         },
         {
             title: 'Date Published',

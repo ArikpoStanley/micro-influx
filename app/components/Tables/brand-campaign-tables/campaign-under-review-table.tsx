@@ -1,5 +1,6 @@
 import Badge from "@/components/texts/Badge";
 import { Table } from "antd";
+import ImageAndNameComponent from "../image-and-name-component";
 
 
 
@@ -77,6 +78,7 @@ function CampaignsUnderReviewTable() {
             title: 'Campaign Title',
             dataIndex: 'title',
             key: 'title',
+            render: (() => <ImageAndNameComponent imageUrl={"/images/campaign1.png"} name={"TechGuru PM Review Series"} />)
         },
         {
             title: 'Date Submitted',
