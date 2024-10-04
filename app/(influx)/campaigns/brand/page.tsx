@@ -26,6 +26,7 @@ export default function CampaignsPage() {
       <CampaignsHeader />
       <div className="mt-6">
         <Tabs
+          className='custom-tab'
           defaultActiveKey="1"
           onChange={onChange}
           tabBarStyle={{
