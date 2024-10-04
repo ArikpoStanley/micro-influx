@@ -75,10 +75,11 @@ function SuccessForm() {
       <Button
         variant={buttonState ? "blue" : "disabled"}
         onClick={proceedToDashboard}
+        className="text-whiteLight"
       >
         Proceed to Dashboard
       </Button>
-    </div>
+    </ div>
   );
 }
 

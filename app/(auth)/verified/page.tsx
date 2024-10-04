@@ -23,7 +23,7 @@ function page() {
           Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
           rhoncus neque tortor euismod in sed.
         </p>
-        <Button className="mt-10">Proceed to Dashboard</Button>
+        <Button className="mt-10 text-whiteLight">Proceed to Dashboard</Button>
       </header>
     </>
   );
