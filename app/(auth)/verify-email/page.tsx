@@ -73,7 +73,7 @@ const Page: React.FC = () => {
             />
           </div>
 
-          <Button>Verify</Button>
+          <Button className="text-whiteLight">Verify</Button>
         </div>
       </form>
       <div className="flex w-full items-center justify-center gap-1 text-center">

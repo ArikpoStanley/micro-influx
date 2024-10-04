@@ -20,7 +20,7 @@ function ResetPasswordForm() {
           placeholder="Enter your password"
         />
       </div>
-      <Button>Reset Password</Button>
+      <Button className="text-whiteLight">Reset Password</Button>
     </form>
   );
 }

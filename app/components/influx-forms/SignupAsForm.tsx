@@ -27,7 +27,7 @@ function SignupAsForm() {
           />
         </div>
         <div>
-          <Button>Continue</Button>
+          <Button className="text-whiteLight">Continue</Button>
         </div>
       </div>
       <div className="w-full text-center">
