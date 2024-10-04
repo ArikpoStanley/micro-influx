@@ -5,12 +5,12 @@ import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import {
-  DiscordColourIcon,
-  InstagramColourIcon,
-  SnapChatColourIcon,
-  TwitchColourIcon,
-  XColoredIcon,
-  YoutubeColourIcon,
+  discordColourIcon,
+  instagramColourIcon,
+  snapChatColourIcon,
+  twitchColourIcon,
+  xColoredIcon,
+  youtubeColourIcon,
   facebookIcon,
   linkedInIcon,
   plusIcon,
@@ -243,14 +243,14 @@ export default function EditProfileFormInfluencer() {
               key={index}
               className={`flex items-center gap-2 rounded-lg border border-primary px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
             >
-              {platform.name === "Twitch" && TwitchColourIcon()}
-              {platform.name === "Discord" && DiscordColourIcon()}
-              {platform.name === "Snapchat" && SnapChatColourIcon()}
-              {platform.name === "X" && XColoredIcon()}
-              {platform.name === "Youtube" && YoutubeColourIcon()}
+              {platform.name === "Twitch" && twitchColourIcon()}
+              {platform.name === "Discord" && discordColourIcon()}
+              {platform.name === "Snapchat" && snapChatColourIcon()}
+              {platform.name === "X" && xColoredIcon()}
+              {platform.name === "Youtube" && youtubeColourIcon()}
               {platform.name === "TikTok" && tikTokColoredIcon()}
               {platform.name === "Facebook" && facebookIcon()}
-              {platform.name === "Instagram" && InstagramColourIcon()}
+              {platform.name === "Instagram" && instagramColourIcon()}
               {platform.name === "LinkedIn" && linkedInIcon()}
               <p className="text-[13px] font-medium text-primary">
                 {platform.name}
@@ -373,14 +373,14 @@ export default function EditProfileFormInfluencer() {
               className="p-1"
             /> */}
 
-            {platform.name === "Twitch" && TwitchColourIcon()}
-            {platform.name === "Discord" && DiscordColourIcon()}
-            {platform.name === "Snapchat" && SnapChatColourIcon()}
-            {platform.name === "X" && XColoredIcon()}
-            {platform.name === "Youtube" && YoutubeColourIcon()}
+            {platform.name === "Twitch" && twitchColourIcon()}
+            {platform.name === "Discord" && discordColourIcon()}
+            {platform.name === "Snapchat" && snapChatColourIcon()}
+            {platform.name === "X" && xColoredIcon()}
+            {platform.name === "Youtube" && youtubeColourIcon()}
             {platform.name === "TikTok" && tikTokColoredIcon()}
             {platform.name === "Facebook" && facebookIcon()}
-            {platform.name === "Instagram" && InstagramColourIcon()}
+            {platform.name === "Instagram" && instagramColourIcon()}
             {platform.name === "LinkedIn" && linkedInIcon()}
             <p className="text-[13px] font-medium text-primary">
               {platform.name}

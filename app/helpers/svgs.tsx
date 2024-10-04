@@ -1308,7 +1308,7 @@ export function tikTokColoredIcon() {
   );
 }
 
-export function XColoredIcon() {
+export function xColoredIcon() {
   return (
     <svg
       width="24"
@@ -1325,7 +1325,7 @@ export function XColoredIcon() {
   );
 }
 
-export function YoutubeColourIcon() {
+export function youtubeColourIcon() {
   return (
     <svg
       width="24"
@@ -1351,7 +1351,7 @@ export function YoutubeColourIcon() {
   );
 }
 
-export function SnapChatColourIcon() {
+export function snapChatColourIcon() {
   return (
     <svg
       width="24"
@@ -1376,7 +1376,7 @@ export function SnapChatColourIcon() {
 }
 
 
-export function DiscordColourIcon() {
+export function discordColourIcon() {
   return (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <g clip-path="url(#clip0_8134_45273)">
@@ -1400,7 +1400,7 @@ export function DiscordColourIcon() {
 
 
 
-export function TwitchColourIcon() {
+export function twitchColourIcon() {
   return (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M2.5003 1L1 4.82617V20.129H6.49854V23H9.50042L12.4995 20.129H16.9992L23 14.3923V1H2.5003ZM4.49912 2.91185H21.0002V13.4338L17.4992 16.7821H12L9.0019 19.6493V16.7822H4.49912V2.91185ZM9.9998 12.4785H12V6.74008H9.9998V12.4785ZM15.4995 12.4785H17.4993V6.74008H15.4995V12.4785Z" fill="#5A3E85"/>
@@ -1411,7 +1411,7 @@ export function TwitchColourIcon() {
 }
 
 
-export function InstagramColourIcon() {
+export function instagramColourIcon() {
   return (
     <svg
       width="24"
