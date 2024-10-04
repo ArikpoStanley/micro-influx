@@ -20,7 +20,7 @@ const sideOptions = {
 
 export default function EditProfileSideInfo(props: Props) {
   return (
-    <div className="col-span-2 my-1 hidden midDesktop:mt-4 midDesktop:block">
+    <div className="col-span-2 my-1 hidden midDesktop:block">
       <div className="mb-6 flex items-center gap-4 rounded-2xl bg-blueLight p-6 px-4 shadow">
         <CircularProgressBar percent={75} />
         <div className="text-primary">
