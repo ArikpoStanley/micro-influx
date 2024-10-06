@@ -3,7 +3,7 @@ import { facebookIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } fro
 function SocialMediaIconTray() {
     return (
         <div className="mb-3">
-            <p className="mb-1 text-base font-medium text-blueDarker">Campaign Channels</p>
+            <p className="mb-1 text-base font-bold text-blueDarker">Campaign Channels</p>
             <div className="flex items-center gap-2">
                 {instagramIcon()}
                 {tiktokIcon()}
