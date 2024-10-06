@@ -1,3 +1,4 @@
+import SocialMediaIconTray from "./social-media-icon-tray"
 import { Heading } from "./texts"
 
 function CampaignGoalsAndObjectives() {
@@ -5,7 +6,7 @@ function CampaignGoalsAndObjectives() {
         <div className="flex flex-col gap-6">
             <div>
                 <Heading className="text-base font-bold">Campaign Goals and Objective</Heading>
-                <p className="text-navyBlueNormal font-normal">
+                <p className="text-navyBlueNormal font-normal text-justify">
                     Increase brand awareness and trust in TechGuru's latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.
                     Enim nulla cursus non mauris vulputate amet tellus amet dui. Enim vel risus vel tincidunt interdum
 
@@ -36,10 +37,8 @@ function CampaignGoalsAndObjectives() {
             </div>
 
             <div>
+                <SocialMediaIconTray />
             </div>
-
-
-
         </div>
     )
 }
