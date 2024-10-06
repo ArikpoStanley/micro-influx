@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element */
-import React from "react";
 
 import { Button } from "@/components/buttons";
 import { OpenMessageButton } from "@/components/buttons/OpenMessageBtn";
