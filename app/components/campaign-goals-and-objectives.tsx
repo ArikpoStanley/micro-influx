@@ -1,5 +1,5 @@
-import SocialMediaIconTray from "./social-media-icon-tray"
-import { Heading } from "./texts"
+import SocialMediaIconTray from "./social-media-icon-tray";
+import { Heading } from "./texts";
 
 function CampaignGoalsAndObjectives() {
     return (
@@ -7,7 +7,7 @@ function CampaignGoalsAndObjectives() {
             <div>
                 <Heading className="text-base font-bold">Campaign Goals and Objective</Heading>
                 <p className="text-navyBlueNormal font-normal text-justify">
-                    Increase brand awareness and trust in TechGuru's latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.
+                    Increase brand awareness and trust in TechGuru&apos;s latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.
                     Enim nulla cursus non mauris vulputate amet tellus amet dui. Enim vel risus vel tincidunt interdum
 
                     Cursus diam vestibulum orci eleife
@@ -40,7 +40,7 @@ function CampaignGoalsAndObjectives() {
                 <SocialMediaIconTray />
             </div>
         </div>
-    )
+    );
 }
 
-export default CampaignGoalsAndObjectives
+export default CampaignGoalsAndObjectives;

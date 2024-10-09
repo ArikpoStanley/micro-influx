@@ -1,4 +1,4 @@
-import { facebookIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from "@/helpers/svgs"
+import { facebookIcon, instagramIcon, tiktokIcon, twitterIcon, youtubeIcon } from "@/helpers/svgs";
 
 function SocialMediaIconTray() {
     return (
@@ -14,7 +14,7 @@ function SocialMediaIconTray() {
             </div>
         </div>
 
-    )
+    );
 }
 
-export default SocialMediaIconTray
+export default SocialMediaIconTray;
