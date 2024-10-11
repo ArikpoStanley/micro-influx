@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import { ROUTES } from "@/routes";
 
@@ -70,7 +69,7 @@ function SignUpForm({ company }: SignUpFormProps) {
 
       <div className="flex flex-col gap-4">
         <div className="md:mt-4">
-          <Button className="text-whiteLight">Sign Up </Button>
+          <Button className="">Sign Up </Button>
         </div>
         <div className="w-full text-center">
           <span className="text-sm font-light text-whiteDarker">

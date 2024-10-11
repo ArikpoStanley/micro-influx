@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 
 import { ROUTES } from "@/routes";
 
@@ -27,7 +26,7 @@ function SignupAsForm() {
           />
         </div>
         <div>
-          <Button className="text-whiteLight">Continue</Button>
+          <Button className="">Continue</Button>
         </div>
       </div>
       <div className="w-full text-center">

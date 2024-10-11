@@ -1,4 +1,3 @@
-import React from "react";
 
 import { Button } from "../buttons";
 import { PasswordField } from "../inputs";
@@ -20,7 +19,7 @@ function ResetPasswordForm() {
           placeholder="Enter your password"
         />
       </div>
-      <Button className="text-whiteLight">Reset Password</Button>
+      <Button className="">Reset Password</Button>
     </form>
   );
 }
