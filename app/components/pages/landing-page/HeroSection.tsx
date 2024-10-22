@@ -15,7 +15,6 @@ import HomeInfluencerCard from "./HomeInfluencerCard";
 import StatsCard from "./StatsCard";
 import { avatarVariant, baseVariants, heroManVariant } from "./animConfig";
 
-
 export default function HeroSection() {
   const rootLandingPageImageSrc = "/images/landing_page";
 

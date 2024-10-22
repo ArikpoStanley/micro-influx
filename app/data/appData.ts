@@ -138,6 +138,7 @@ export const campaignTabNames: Array<string> = [
   "Saved",
 ];
 export const campaignTabNamesBrand: Array<string> = [
+  // this is where tab names are gotten on the brand campaign page
   "Active Campaigns",
   "Completed Campaigns",
   "Campaigns Under Review",

@@ -35,7 +35,7 @@ const Page: React.FC = () => {
   return (
     <>
       <header className="mb-[40px]">
-        <p className="mb-[10px] text-sm md:text-xl font-medium text-blueDarker">
+        <p className="mb-[10px] text-sm font-medium text-blueDarker md:text-xl">
           Verify Email
         </p>
         <p className="text-nav font-normal">

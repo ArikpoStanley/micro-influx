@@ -1,4 +1,3 @@
-
 import ForgotPasswordForm from "@/components/influx-forms/ForgotPasswordForm";
 
 function page() {

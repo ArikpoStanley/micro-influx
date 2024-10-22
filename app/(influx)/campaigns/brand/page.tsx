@@ -1,30 +1,61 @@
 "use client";
 
+import { useState } from "react";
 
-import Tab from "@/components/tab/Tab";
-import { campaignTabNamesBrand } from "@/data/appData";
-import { campaignTabsData } from "@/data/dummyDatas";
-import { CampaignProps, CampaignTabDataProps } from "@/types";
+import { Tabs } from "antd";
+import { FaPlus } from "react-icons/fa6";
 
-import CampaignRender from "../components/CampaignRender";
+import ActiveCampaignsTable from "@/components/Tables/brand-campaign-tables/active-campaigns-table";
+import CampaignDraftTable from "@/components/Tables/brand-campaign-tables/campaign-draft-table";
+import CampaignsUnderReviewTable from "@/components/Tables/brand-campaign-tables/campaign-under-review-table";
+import CompletedCampaignsTable from "@/components/Tables/brand-campaign-tables/completed-campaigns-table";
+import { Button } from "@/components/buttons";
+
 import CampaignsHeader from "../components/CampaignsHeader";
-import CampaignItem from "../components/table/CampaignItem";
 
 export default function CampaignsPage() {
+  const [, setActiveKey] = useState("1");
+
+  const onChange = (key: string) => {
+    setActiveKey(key);
+  };
+
+  const { TabPane } = Tabs;
+
   return (
     <>
       <CampaignsHeader />
       <div className="mt-6">
-        <Tab
-          tabs={campaignTabNamesBrand}
-          tabData={campaignTabsData}
-          renderSavedTab={(tabData: CampaignProps[]) => {
-            return <CampaignRender campaigns={tabData} />;
+        <Tabs
+          className="custom-tab"
+          defaultActiveKey="1"
+          onChange={onChange}
+          tabBarStyle={{
+            color: "#999",
+            fontSize: "16px",
           }}
-          renderTableTab={(tabData: CampaignTabDataProps) => {
-            return <CampaignItem tabData={tabData} />;
-          }}
-        />
+          tabBarExtraContent={
+            <Button
+              leftIcon={<FaPlus />}
+              className="relative right-[20px] hidden w-[230px] md:flex"
+            >
+              Create a new Campaign
+            </Button>
+          }
+        >
+          <TabPane tab="Active Campaigns" key="1">
+            <ActiveCampaignsTable />
+          </TabPane>
+          <TabPane tab="Completed Campaigns" key="2">
+            <CompletedCampaignsTable />
+          </TabPane>
+          <TabPane tab="Campaigns Under Review" key="3">
+            <CampaignsUnderReviewTable />
+          </TabPane>
+          <TabPane tab="Draft" key="4">
+            <CampaignDraftTable />
+          </TabPane>
+        </Tabs>
       </div>
     </>
   );

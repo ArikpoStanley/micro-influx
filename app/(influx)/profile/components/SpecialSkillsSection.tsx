@@ -8,35 +8,76 @@ export default function SpecialSkillsSection() {
           Special skills
         </h1>
       </div>
-        
-        <div className="flex flex-col gap-2">
-      <ul className="flex items-center gap-2">
-        <li className="text-[16px] font-medium text-navyBlueNormal">Photography</li> {dot()}
-        <li className="text-[16px] font-medium text-navyBlueNormal">videography</li> {dot()} <li className="text-[16px] font-medium text-navyBlueNormal">Live Streaming</li>
-      </ul>
-      <ul className="flex items-center gap-2">
-        <li className="text-[16px] font-medium text-navyBlueNormal">Podcasting</li> {dot()}
-        <li className="text-[16px] font-medium text-navyBlueNormal">Storytelling</li> {dot()} <li className="text-[16px] font-medium text-navyBlueNormal">Photography</li>
-      </ul>
-      <ul className="flex items-center gap-2">
-        <li className="text-[16px] font-medium text-navyBlueNormal">Videography</li> {dot()}
-        <li className="text-[16px] font-medium text-navyBlueNormal">Live Stream</li> {dot()} <li className="text-[16px] font-medium text-navyBlueNormal">Podcasting</li>
-      </ul>
 
-      <ul className="flex items-center gap-2">
-        <li className="text-[16px] font-medium text-navyBlueNormal">Videography</li> {dot()}
-        <li className="text-[16px] font-medium text-navyBlueNormal">Live Stream</li> {dot()} <li className="text-[16px] font-medium text-navyBlueNormal">Podcasting</li>
-      </ul>
+      <div className="flex flex-col gap-2">
+        <ul className="flex items-center gap-2">
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Photography
+          </li>{" "}
+          {dot()}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            videography
+          </li>{" "}
+          {dot()}{" "}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Live Streaming
+          </li>
+        </ul>
+        <ul className="flex items-center gap-2">
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Podcasting
+          </li>{" "}
+          {dot()}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Storytelling
+          </li>{" "}
+          {dot()}{" "}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Photography
+          </li>
+        </ul>
+        <ul className="flex items-center gap-2">
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Videography
+          </li>{" "}
+          {dot()}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Live Stream
+          </li>{" "}
+          {dot()}{" "}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Podcasting
+          </li>
+        </ul>
 
-      <ul className="flex items-center gap-2">
-        <li className="text-[16px] font-medium text-navyBlueNormal">Videography</li> {dot()}
-        <li className="text-[16px] font-medium text-navyBlueNormal">Live Stream</li> {dot()} <li className="text-[16px] font-medium text-navyBlueNormal">Podcasting</li>
-      </ul>
+        <ul className="flex items-center gap-2">
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Videography
+          </li>{" "}
+          {dot()}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Live Stream
+          </li>{" "}
+          {dot()}{" "}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Podcasting
+          </li>
+        </ul>
 
+        <ul className="flex items-center gap-2">
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Videography
+          </li>{" "}
+          {dot()}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Live Stream
+          </li>{" "}
+          {dot()}{" "}
+          <li className="text-[16px] font-medium text-navyBlueNormal">
+            Podcasting
+          </li>
+        </ul>
       </div>
-
-
-    
     </div>
   );
 }

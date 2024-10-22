@@ -1,4 +1,3 @@
-
 import ResetPasswordForm from "@/components/influx-forms/ResetPasswordForm";
 
 function page() {

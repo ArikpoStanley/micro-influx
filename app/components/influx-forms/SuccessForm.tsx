@@ -79,7 +79,7 @@ function SuccessForm() {
       >
         Proceed to Dashboard
       </Button>
-    </ div>
+    </div>
   );
 }
 

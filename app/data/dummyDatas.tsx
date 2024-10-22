@@ -1,5 +1,4 @@
-import { title } from "process";
-
+// import { title } from "process";
 import {
   CampaignProps,
   CampaignShortcutProps,
@@ -689,9 +688,10 @@ export const testimonials: Array<TestimonialProps> = [
 ];
 
 export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
+  // data for influencer campaign pages
   "Ongoing Campaigns": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "campaign 2" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Campaign Fee", key: "fee" },
@@ -700,7 +700,7 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
   },
   "Submitted Applications": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "Campaignn" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Campaign Fee", key: "fee" },
@@ -711,7 +711,7 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
   },
   "Completed Campaigns": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "campaign 33" },
       { title: "Date Completed", key: "date" },
       { title: "Status", key: "status" },
       { title: "Revenue", key: "revenue" },
@@ -726,16 +726,16 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
 export const campaignTabsDataBrand: { [key: string]: CampaignTabDataProps } = {
   "Active Campaigns": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "title" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Campaign Fee", key: "fee" },
     ],
     data: Campaigns.filter((campaign) => campaign.status === "Ongoing"),
   },
-  "Completed Applications": {
+  "Completed Campaigns": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "th" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Campaign Fee", key: "fee" },
@@ -746,7 +746,7 @@ export const campaignTabsDataBrand: { [key: string]: CampaignTabDataProps } = {
   },
   "Campaigns Under Review": {
     headers: [
-      { title: "Name", key: title },
+      { title: "Name", key: "hhh" },
       { title: "Date Completed", key: "date" },
       { title: "Status", key: "status" },
       { title: "Revenue", key: "revenue" },
@@ -762,7 +762,7 @@ export const campaignTabsDataBrand: { [key: string]: CampaignTabDataProps } = {
 export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
   "All Campaigns": {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "gh" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "fee" },
@@ -771,7 +771,7 @@ export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
   },
   Pending: {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "hj" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "fee" },
@@ -782,7 +782,7 @@ export const historyTabsData: { [key: string]: CampaignTabDataProps } = {
   },
   Completed: {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "sss" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "revenue" },
@@ -796,7 +796,7 @@ export const transactionHistoryTabsData: {
 } = {
   "All Transactions": {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "title" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "fee" },
@@ -805,7 +805,7 @@ export const transactionHistoryTabsData: {
   },
   "Upcoming Payments": {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "dhjds" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "fee" },
@@ -816,7 +816,7 @@ export const transactionHistoryTabsData: {
   },
   "Completed Transactions": {
     headers: [
-      { title: "Campaign Title", key: title },
+      { title: "Campaign Title", key: "title" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Amount", key: "revenue" },

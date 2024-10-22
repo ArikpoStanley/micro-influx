@@ -6,16 +6,16 @@ import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import {
   discordColourIcon,
-  instagramColourIcon,
-  snapChatColourIcon,
-  twitchColourIcon,
-  xColoredIcon,
-  youtubeColourIcon,
   facebookIcon,
+  instagramColourIcon,
   linkedInIcon,
   plusIcon,
+  snapChatColourIcon,
   tikTokColoredIcon,
+  twitchColourIcon,
+  xColoredIcon,
   xIcon,
+  youtubeColourIcon,
 } from "@/helpers/svgs";
 
 import { SkillsSearchBar } from "../SearchBar";

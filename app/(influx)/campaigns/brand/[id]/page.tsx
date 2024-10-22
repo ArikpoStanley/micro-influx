@@ -3,6 +3,8 @@
 
 import { useParams } from "next/navigation";
 
+import { Button } from "@/components/buttons";
+import CampaignGoalsAndObjectives from "@/components/campaign-goals-and-objectives";
 import { Campaigns } from "@/data/dummyDatas";
 import {
   hamburgerMenu,
@@ -11,10 +13,12 @@ import {
 } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
-import { Button } from "@/components/buttons";
-import CampaignGoalsAndObjectives from "@/components/campaign-goals-and-objectives";
 import CampaignDetailPageHeader from "../../components/CampaignDetailPageHeader";
 import CampaignReciept from "../../components/CampaignReciept";
+
+/* eslint-disable @next/next/no-img-element */
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -36,7 +40,9 @@ export default function CampaignDetailPage() {
           <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
             {campaign?.status} Campaigns /
           </h4>
-          <span className="text-lg font-normal text-blueDarker">{campaign?.title}</span>
+          <span className="text-lg font-normal text-blueDarker">
+            {campaign?.title}
+          </span>
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === "ongoing" && (
@@ -51,7 +57,10 @@ export default function CampaignDetailPage() {
             <CampaignReciept campaign={campaign} />
           )}
           <div className="mt-5 flex flex-col gap-4 rounded-t-2xl">
-            <CampaignDetailPageHeader campaign={campaign} userType="influencer" />
+            <CampaignDetailPageHeader
+              campaign={campaign}
+              userType="influencer"
+            />
             <CampaignGoalsAndObjectives />
           </div>
         </div>

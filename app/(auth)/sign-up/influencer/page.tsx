@@ -1,4 +1,3 @@
-
 import SignUpForm from "@/components/influx-forms/SignUpForm";
 
 function page() {

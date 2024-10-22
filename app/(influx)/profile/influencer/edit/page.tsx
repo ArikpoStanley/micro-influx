@@ -35,7 +35,6 @@ export default function ProfieEditPage() {
       <div className="grid-cols-5 gap-4 midDesktop:grid">
         <EditProfileSideInfo userType="influencer" />
         <div className="col-span-3">
-          
           <EditProfileHeader />
           <div className="mt-16 minDesktop:mt-24 minDesktop:px-6">
             <EditProfileFormInfluencer />

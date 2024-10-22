@@ -22,6 +22,10 @@ import EarningsReciept from "../components/EarningsReceipt";
 
 /* eslint-disable @next/next/no-img-element */
 
+/* eslint-disable @next/next/no-img-element */
+
+/* eslint-disable @next/next/no-img-element */
+
 export default function EarningsDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find(
