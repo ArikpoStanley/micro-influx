@@ -19,6 +19,8 @@ import { CampaignProps } from "@/types";
 
 /* eslint-disable @next/next/no-img-element */
 
+/* eslint-disable @next/next/no-img-element */
+
 export default function TransactionDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find(

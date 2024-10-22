@@ -3,7 +3,7 @@ import React from "react";
 interface ModalHeaderProps {
   title?: string;
   onClose?: () => void;
-  titleClassName?: string; 
+  titleClassName?: string;
   headerClassName?: string;
   closeButtonClassName?: string;
 }
@@ -16,10 +16,10 @@ export const ModalHeader = ({
   closeButtonClassName,
 }: ModalHeaderProps) => {
   return (
-    <div className={`header flex items-center justify-between ${headerClassName}`}>
-      <h2
-        className={`text-[20px] font-bold leading-7 ${titleClassName}`}
-      >
+    <div
+      className={`header flex items-center justify-between ${headerClassName}`}
+    >
+      <h2 className={`text-[20px] font-bold leading-7 ${titleClassName}`}>
         {title}
       </h2>
       <button

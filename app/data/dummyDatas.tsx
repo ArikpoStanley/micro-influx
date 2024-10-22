@@ -1,6 +1,4 @@
 // import { title } from "process";
-
-
 import {
   CampaignProps,
   CampaignShortcutProps,
@@ -702,7 +700,7 @@ export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
   },
   "Submitted Applications": {
     headers: [
-      { title: "Name", key: 'Campaignn' },
+      { title: "Name", key: "Campaignn" },
       { title: "Date", key: "date" },
       { title: "Status", key: "status" },
       { title: "Campaign Fee", key: "fee" },

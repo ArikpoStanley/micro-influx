@@ -1,4 +1,3 @@
-
 export default function TableHeader() {
   return (
     <div className="hidden grid-cols-5 justify-between rounded-t-2xl px-6 py-4 text-left font-medium text-primary shadow minDesktop:grid">

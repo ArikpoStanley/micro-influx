@@ -1,14 +1,9 @@
 import Image from "next/image";
-import React from "react";
 
 import DownloadReceiptBtn from "@/components/buttons/DownloadReceiptBtn";
 import { CampaignProps } from "@/types";
 
-export default function Reciept({
-  campaign,
-}: {
-  campaign: CampaignProps;
-}) {
+export default function Reciept({ campaign }: { campaign: CampaignProps }) {
   return (
     <div className='rounded-2xl bg-[url("/images/financialOverviewBG.png")] bg-cover p-6 text-white'>
       <div className="flex justify-center border-b border-[#0A72BF] pb-6 minDesktop:justify-between">

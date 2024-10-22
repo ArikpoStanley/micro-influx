@@ -1,4 +1,3 @@
-
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import { Heading } from "@/components/texts";
@@ -7,9 +6,7 @@ export default function CampaignsHeader() {
   return (
     <div>
       <header className="hidden justify-between minDesktop:flex">
-        <Heading className=" text-[18px] font-medium">
-          Campaigns
-        </Heading>
+        <Heading className="text-[18px] font-medium">Campaigns</Heading>
         <SearchBar />
         <HeaderNotifBtns />
       </header>

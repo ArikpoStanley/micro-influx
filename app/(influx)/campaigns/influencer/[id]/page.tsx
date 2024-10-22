@@ -21,6 +21,8 @@ import CampaignReciept from "../../components/CampaignReciept";
 
 /* eslint-disable @next/next/no-img-element */
 
+/* eslint-disable @next/next/no-img-element */
+
 export default function CampaignDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find(

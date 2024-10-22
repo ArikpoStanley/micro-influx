@@ -1,19 +1,20 @@
 "use client";
 
+import { useState } from "react";
 
-import { Button } from '@/components/buttons';
-import ActiveCampaignsTable from '@/components/Tables/brand-campaign-tables/active-campaigns-table';
-import CampaignDraftTable from '@/components/Tables/brand-campaign-tables/campaign-draft-table';
-import CampaignsUnderReviewTable from '@/components/Tables/brand-campaign-tables/campaign-under-review-table';
-import CompletedCampaignsTable from '@/components/Tables/brand-campaign-tables/completed-campaigns-table';
-import { Tabs } from 'antd';
-import { useState } from 'react';
+import { Tabs } from "antd";
 import { FaPlus } from "react-icons/fa6";
+
+import ActiveCampaignsTable from "@/components/Tables/brand-campaign-tables/active-campaigns-table";
+import CampaignDraftTable from "@/components/Tables/brand-campaign-tables/campaign-draft-table";
+import CampaignsUnderReviewTable from "@/components/Tables/brand-campaign-tables/campaign-under-review-table";
+import CompletedCampaignsTable from "@/components/Tables/brand-campaign-tables/completed-campaigns-table";
+import { Button } from "@/components/buttons";
+
 import CampaignsHeader from "../components/CampaignsHeader";
 
 export default function CampaignsPage() {
-
-  const [activeKey, setActiveKey] = useState("1");
+  const [, setActiveKey] = useState("1");
 
   const onChange = (key: string) => {
     setActiveKey(key);
@@ -26,7 +27,7 @@ export default function CampaignsPage() {
       <CampaignsHeader />
       <div className="mt-6">
         <Tabs
-          className='custom-tab'
+          className="custom-tab"
           defaultActiveKey="1"
           onChange={onChange}
           tabBarStyle={{
@@ -36,12 +37,13 @@ export default function CampaignsPage() {
           tabBarExtraContent={
             <Button
               leftIcon={<FaPlus />}
-              className='w-[230px] relative right-[20px] hidden md:flex'
+              className="relative right-[20px] hidden w-[230px] md:flex"
             >
               Create a new Campaign
             </Button>
-          }>
-          <TabPane tab="Active Campaigns" key="1" >
+          }
+        >
+          <TabPane tab="Active Campaigns" key="1">
             <ActiveCampaignsTable />
           </TabPane>
           <TabPane tab="Completed Campaigns" key="2">
@@ -54,9 +56,7 @@ export default function CampaignsPage() {
             <CampaignDraftTable />
           </TabPane>
         </Tabs>
-
-
       </div>
     </>
-  )
-};
+  );
+}

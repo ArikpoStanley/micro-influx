@@ -1,11 +1,10 @@
 "use client";
+
 import { downloadIcon } from "@/helpers/svgs";
+
 import { Button } from "../buttons";
 import ModalWrapper from "./BaseModal";
 import { ModalHeader } from "./ModalHeader";
-
-
-
 
 interface ModalProps {
   isOpen: boolean;
@@ -31,47 +30,90 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
         <div className="content mt-4 p-[16px] md:max-w-[505px]">
           <div className="flex flex-col gap-1">
             <div className="rounded-lg border-[1px] p-[16px]">
-              <p className="text-[14px] font-normal text-whiteDarker">Transaction ID: <span className="text-[16px] font-medium text-blueDarker">GhJkLmNpQrStUvWxYzAbCdEf</span></p>
-              <p className="text-[14px] font-normal text-whiteDarker" >Payment Method: <span className="text-[16px] font-medium text-blueDarker" > Escrow</span></p>
-              <p className="text-[14px] font-normal text-whiteDarker">Transaction Date: <span className="text-[16px] font-medium text-blueDarker" > Feb 24th, 2023.</span></p>
+              <p className="text-[14px] font-normal text-whiteDarker">
+                Transaction ID:{" "}
+                <span className="text-[16px] font-medium text-blueDarker">
+                  GhJkLmNpQrStUvWxYzAbCdEf
+                </span>
+              </p>
+              <p className="text-[14px] font-normal text-whiteDarker">
+                Payment Method:{" "}
+                <span className="text-[16px] font-medium text-blueDarker">
+                  {" "}
+                  Escrow
+                </span>
+              </p>
+              <p className="text-[14px] font-normal text-whiteDarker">
+                Transaction Date:{" "}
+                <span className="text-[16px] font-medium text-blueDarker">
+                  {" "}
+                  Feb 24th, 2023.
+                </span>
+              </p>
             </div>
 
             <div className="flex items-center gap-4 rounded-lg border-[1px] p-[16px]">
-              <div className="w-[208px] py-[1px] flex flex-col justify-center gap-1">
-                <p className="text-[14px] font-normal text-whiteDarker">Brand&apos;s Name</p>
-                <p className="text-[16px] font-medium text-blueDarker">James Micheal</p>
+              <div className="flex w-[208px] flex-col justify-center gap-1 py-[1px]">
+                <p className="text-[14px] font-normal text-whiteDarker">
+                  Brand&apos;s Name
+                </p>
+                <p className="text-[16px] font-medium text-blueDarker">
+                  James Micheal
+                </p>
               </div>
-              <div className="w-[208px] py-[1px] flex flex-col justify-center gap-1">
-                <p className="text-[14px] font-normal text-whiteDarker">Influencer&apos;s Name</p>
-                <p className="text-[16px] font-medium text-blueDarker">Olivia Jacobs</p>
+              <div className="flex w-[208px] flex-col justify-center gap-1 py-[1px]">
+                <p className="text-[14px] font-normal text-whiteDarker">
+                  Influencer&apos;s Name
+                </p>
+                <p className="text-[16px] font-medium text-blueDarker">
+                  Olivia Jacobs
+                </p>
               </div>
             </div>
 
-            <div className="border-[1px] flex flex-col gap-4 rounded-lg p-[16px]">
+            <div className="flex flex-col gap-4 rounded-lg border-[1px] p-[16px]">
               <div className="flex flex-col justify-center gap-1">
-                <p className="text-[14px] font-normal text-whiteDarker">Campaign Title</p>
-                <p className="text-[16px] font-bold text-blueDarker">TechGuru Tech Review Series</p>
+                <p className="text-[14px] font-normal text-whiteDarker">
+                  Campaign Title
+                </p>
+                <p className="text-[16px] font-bold text-blueDarker">
+                  TechGuru Tech Review Series
+                </p>
               </div>
 
-              <div >
-                <p className="text-[14px] font-normal text-whiteDarker" >Amount</p>
-                <p className="text-[25px] font-bold text-blueDarker">$2,500.00</p>
+              <div>
+                <p className="text-[14px] font-normal text-whiteDarker">
+                  Amount
+                </p>
+                <p className="text-[25px] font-bold text-blueDarker">
+                  $2,500.00
+                </p>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="w-[114px] flex flex-col justify-center gap-1">
-                  <p className="text-[14px] font-normal text-whiteDarker">Start Date</p>
-                  <p className="text-[16px] font-medium text-blueDarker whitespace-nowrap">22nd Feb, 2023.</p>
+                <div className="flex w-[114px] flex-col justify-center gap-1">
+                  <p className="text-[14px] font-normal text-whiteDarker">
+                    Start Date
+                  </p>
+                  <p className="whitespace-nowrap text-[16px] font-medium text-blueDarker">
+                    22nd Feb, 2023.
+                  </p>
                 </div>
-                <div className="w-[114px] flex flex-col justify-center gap-1 ">
-                  <p className="text-[14px] font-normal text-whiteDarker" >End Date</p>
-                  <p className="text-[16px] font-medium text-blueDarker whitespace-nowrap">24th Feb, 2023.</p>
+                <div className="flex w-[114px] flex-col justify-center gap-1">
+                  <p className="text-[14px] font-normal text-whiteDarker">
+                    End Date
+                  </p>
+                  <p className="whitespace-nowrap text-[16px] font-medium text-blueDarker">
+                    24th Feb, 2023.
+                  </p>
                 </div>
               </div>
 
-              <div className="w-[342px] md:w-[441px] flex flex-col justify-center gap-1">
-                <h6 className="text-[16px] font-normal text-whiteDarker">Campaign Description</h6>
-                <p className="text-[14px] w-[342px] text-navyBlueNormal font-normal md:w-[441px]">
+              <div className="flex w-[342px] flex-col justify-center gap-1 md:w-[441px]">
+                <h6 className="text-[16px] font-normal text-whiteDarker">
+                  Campaign Description
+                </h6>
+                <p className="w-[342px] text-[14px] font-normal text-navyBlueNormal md:w-[441px]">
                   Egestas ullamcorper aliquam odio et. Non et dignissim eget
                   congue arcu leo lectus risus integer. Id laoreet suspendisse
                   sit scelerisque venenatis sit odio. Et suspendisse praesent
@@ -85,10 +127,12 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
             </div>
 
             <div className="m-auto mt-2 w-[100%] font-medium">
-            <Button onClick={() => alert("You clicked me")}  leftIcon={downloadIcon()}>
-              Download Transaction Receipt
-            </Button>
-
+              <Button
+                onClick={() => alert("You clicked me")}
+                leftIcon={downloadIcon()}
+              >
+                Download Transaction Receipt
+              </Button>
             </div>
           </div>
         </div>
