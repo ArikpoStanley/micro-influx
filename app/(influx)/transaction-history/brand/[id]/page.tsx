@@ -28,6 +28,8 @@ import BrandReciept from "../components/BrandReceipt";
 
 /* eslint-disable @next/next/no-img-element */
 
+/* eslint-disable @next/next/no-img-element */
+
 export default function BrandDetailPage() {
   const { id } = useParams();
   const campaign = Campaigns.find(

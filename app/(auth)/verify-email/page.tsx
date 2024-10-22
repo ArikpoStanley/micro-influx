@@ -35,7 +35,7 @@ const Page: React.FC = () => {
   return (
     <>
       <header className="mb-[40px]">
-        <p className="mb-[10px] text-[18px] font-medium leading-5 text-primary">
+        <p className="mb-[10px] text-sm font-medium text-blueDarker md:text-xl">
           Verify Email
         </p>
         <p className="text-nav font-normal">
@@ -73,11 +73,11 @@ const Page: React.FC = () => {
             />
           </div>
 
-          <Button>Verify</Button>
+          <Button className="">Verify</Button>
         </div>
       </form>
       <div className="flex w-full items-center justify-center gap-1 text-center">
-        <span className="text-[14px] font-medium text-primary">
+        <span className="text-[14px] font-medium text-blueDarker">
           Yet to an email?{" "}
         </span>
         <CustomLink href={""} className="cursor-pointer text-[#0D99FE]">

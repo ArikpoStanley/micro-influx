@@ -1,5 +1,4 @@
 import Image from "next/image";
-import React from "react";
 
 import { Button } from "@/components/buttons";
 
@@ -19,7 +18,7 @@ function page() {
         <p className="mb-[8px] text-[25px] font-medium text-blueDarker">
           Email Verification Successful{" "}
         </p>
-        <p className="text-[14px] font-normal text-blueDarker md:text-[16px]">
+        <p className="text-[14px] font-normal text-navyBlueNormal md:text-[16px]">
           Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
           rhoncus neque tortor euismod in sed.
         </p>

@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 import { ROUTES } from "@/routes";
 
 import { Button, GoogleAuthButton } from "../buttons";
@@ -40,7 +38,7 @@ function SignInForm() {
       </div>
       <div className="flex flex-col gap-4">
         <div className="minDesktop:mt-5">
-          <Button className="text-lightBlue">Login </Button>
+          <Button className="text-whiteLight">Log In</Button>
         </div>
         <div className="flex w-full justify-center gap-1 text-center">
           <span className="text-[14px] font-normal text-primary minDesktop:text-[16px]">

@@ -4,7 +4,19 @@ import React, { useState } from "react";
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
-import { plusIcon, xIcon } from "@/helpers/svgs";
+import {
+  discordColourIcon,
+  facebookIcon,
+  instagramColourIcon,
+  linkedInIcon,
+  plusIcon,
+  snapChatColourIcon,
+  tikTokColoredIcon,
+  twitchColourIcon,
+  xColoredIcon,
+  xIcon,
+  youtubeColourIcon,
+} from "@/helpers/svgs";
 
 import { SkillsSearchBar } from "../SearchBar";
 import CheckboxList from "./CheckboxList";
@@ -229,13 +241,17 @@ export default function EditProfileFormInfluencer() {
                 }
               }}
               key={index}
-              className={`flex items-center gap-2 rounded-lg border px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
+              className={`flex items-center gap-2 rounded-lg border border-primary px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
             >
-              <Image
-                src={`/images/socials/${platform.name}.png`}
-                alt={platform.name + " logo"}
-                className="p-1"
-              />
+              {platform.name === "Twitch" && twitchColourIcon()}
+              {platform.name === "Discord" && discordColourIcon()}
+              {platform.name === "Snapchat" && snapChatColourIcon()}
+              {platform.name === "X" && xColoredIcon()}
+              {platform.name === "Youtube" && youtubeColourIcon()}
+              {platform.name === "TikTok" && tikTokColoredIcon()}
+              {platform.name === "Facebook" && facebookIcon()}
+              {platform.name === "Instagram" && instagramColourIcon()}
+              {platform.name === "LinkedIn" && linkedInIcon()}
               <p className="text-[13px] font-medium text-primary">
                 {platform.name}
               </p>
@@ -250,6 +266,8 @@ export default function EditProfileFormInfluencer() {
                 <div className="flex items-center gap-2">
                   <Image
                     src={`/images/socials/${platform.name}.png`}
+                    width={40}
+                    height={40}
                     alt={platform.name + " logo"}
                     className="p-1"
                   />
@@ -345,13 +363,25 @@ export default function EditProfileFormInfluencer() {
               }
             }}
             key={index}
-            className={`flex items-center gap-2 rounded-lg border px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
+            className={`flex items-center gap-2 rounded-lg border border-primary px-2 py-1 ${selectedPlatforms.includes(platform) ? "border-primary bg-[#DBF0FF]" : ""}`}
           >
-            <Image
+            {/* <Image
               src={`/images/socials/${platform.name}.png`}
+              width={40}
+              height={40}
               alt={platform.name + " logo"}
               className="p-1"
-            />
+            /> */}
+
+            {platform.name === "Twitch" && twitchColourIcon()}
+            {platform.name === "Discord" && discordColourIcon()}
+            {platform.name === "Snapchat" && snapChatColourIcon()}
+            {platform.name === "X" && xColoredIcon()}
+            {platform.name === "Youtube" && youtubeColourIcon()}
+            {platform.name === "TikTok" && tikTokColoredIcon()}
+            {platform.name === "Facebook" && facebookIcon()}
+            {platform.name === "Instagram" && instagramColourIcon()}
+            {platform.name === "LinkedIn" && linkedInIcon()}
             <p className="text-[13px] font-medium text-primary">
               {platform.name}
             </p>
@@ -367,9 +397,12 @@ export default function EditProfileFormInfluencer() {
                 <div className="flex items-center gap-2">
                   <Image
                     src={`/images/socials/${platform.name}.png`}
+                    width={40}
+                    height={40}
                     alt={platform.name + " logo"}
                     className="p-1"
                   />
+
                   <p className="text-[20px] font-semibold text-primary">
                     {platform.name}
                   </p>
