@@ -67,7 +67,7 @@ export default function Footer() {
             {languages.map((language, idx) => (
               <button
                 className={
-                  language.active ? "text-[#0D98FE]" : "text-whiteDark"
+                  language.active ? "text-[#0D98FE]" : "text-[#999999]"
                 }
                 key={idx}
               >
