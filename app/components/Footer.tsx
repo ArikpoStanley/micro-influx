@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="-mx-4 flex flex-col items-start justify-between gap-y-10 bg-blueish p-10 minDesktop:flex-row">
+      <div className="-mx-4 flex flex-col items-start justify-between gap-y-10 bg-blueish lg:p-10 p-4 minDesktop:flex-row">
         <div className="">
           <div className="mb-2 flex items-center gap-2">
             {languageIcon()}
@@ -80,7 +80,7 @@ export default function Footer() {
           <h6 className="mb-4 text-primary midDesktop:text-xl">Legal</h6>
           <div className="flex gap-8 font-thin xl:gap-10">
             {legals.map((link, idx) => (
-              <button className={"text-whiteDark"} key={idx}>
+              <button className={"text-[#999999]"} key={idx}>
                 {link.name}
               </button>
             ))}

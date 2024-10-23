@@ -23,7 +23,7 @@ export default function ClientsReviewSection() {
         <h4 className="mb-4 lg:text-3xl text-[24px] font-medium text-primary minDesktop:text-4xl midDesktop:text-5xl">
           Clients Review
         </h4>
-        <p className=" text-[#595959] lg:text-[16px] text-[14px] w-full">
+        <p className=" text-[#595959] lg:text-[16px] text-[13.5px]">
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris
         </p>

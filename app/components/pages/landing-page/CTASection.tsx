@@ -52,7 +52,7 @@ export default function CTASection() {
           initial="hidden"
           custom={3}
           whileInView={"visible"}
-          className="lg:text-[16px] text-[14px] leading-[25px] text-[#595959] minDesktop:text-[20px] minDesktop:text-base minDesktop:leading-[32px]"
+          className="lg:text-[16px] text-[13.5px] leading-[22.4px] lg:leading-[25px] text-[#595959] minDesktop:text-[20px] minDesktop:text-base minDesktop:leading-[32px]"
         >
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris justo

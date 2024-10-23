@@ -16,7 +16,7 @@ export default function WhySection() {
         <h4 className="font-neue lg:text-[32px] text-[24px] font-medium text-primary minDesktop:text-4xl">
           Why Choose Us
         </h4>
-        <p className="text-base lg:text-[16px] text-[14px] text-[#595959]  minDesktop:text-xl">
+        <p className="lg:text-[2.5vw] font-medium text-[14px] text-[#595959]  minDesktop:text-xl">
           At Micro Influx, we pride ourselves on being the catalyst for
           extraordinary brand-influencer partnerships. Our commitment to
           excellence sets us apart, and here&apos;s why you should choose us

@@ -100,15 +100,15 @@ export default function HeroSection() {
           <InstagramIconColored />
         </StatsCard>
       </div>
-      <div className="hero-header relative mx-auto flex w-full flex-col items-center justify-center gap-4">
+      <div className="hero-header relative lg:mx-auto flex w-full flex-col items-center justify-center gap-4">
         <p className="rounded-full bg-[#E7F5FF] px-4 py-2 lg:mt-0 mt-4 text-center text-[14px] font-semibold text-primary shadow minDesktop:px-6 minDesktop:text-[16px]">
           Micro-Influx: Connect, Collaborate, Influence
         </p>
-        <h1 className="text-center text-[30px] font-medium text-primary fold:text-[35px] midDesktop:text-[48px]">
+        <h1 className="text-center lg:text-[2.5vw] text-[1.875vw] lg:leading-[57.6px] leading-[43.2px] font-medium text-primary fold:text-[35px] midDesktop:text-[48px]">
           Your Gateway to Influencer <br className="hidden minDesktop:block" />{" "}
           Marketing Success
         </h1>
-        <p className="text-center text-[#737373] minDesktop:text-xl">
+        <p className="text-center text-[#595959] minDesktop:text-xl lg:text-[16px] text-[14px] lg:leading-[25.6px] leading-[22.4px]">
           Discover a world of possibilities with Micro-Influx, where influencers
           and brands come together for seamless collaborations and impactful
           marketing campaigns.
