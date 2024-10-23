@@ -16,13 +16,13 @@ export default function WhySection() {
         <h4 className="font-neue lg:text-[32px] text-[24px] font-medium text-primary minDesktop:text-4xl">
           Why Choose Us
         </h4>
-        <p className="text-base lg:text-[16px] text-[14px] text-[#595959] minDesktop:w-7/12 minDesktop:text-xl">
+        <p className="text-base lg:text-[16px] text-[14px] text-[#595959]  minDesktop:text-xl">
           At Micro Influx, we pride ourselves on being the catalyst for
           extraordinary brand-influencer partnerships. Our commitment to
           excellence sets us apart, and here&apos;s why you should choose us
         </p>
       </div>
-      <div className="mx-auto  grid justify-center gap-6 minDesktop:grid-cols-2 midDesktop:grid-cols-3 maxDesktop:grid-cols-4">
+      <div className="mx-auto  grid justify-center lg:gap-6  gap-2 minDesktop:grid-cols-2 midDesktop:grid-cols-3 maxDesktop:grid-cols-4">
         {whys.map((why, idx) => (
           <motion.div
             variants={whySectionVariant}

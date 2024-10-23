@@ -23,7 +23,7 @@ export default function Footer() {
     <div className="mt-28" id="contact-us">
       <div className="mb-12 grid-cols-2 gap-8 minDesktop:grid">
         <div className="w-full ipadMiniAbove:max-w-[300px]">
-          <h3 className="mb-2 w-fit text-[31px] font-black text-blueNormal minDesktop:text-[40px]">
+          <h3 className="mb-2 w-fit lg:text-[32px] text-[20px] font-black lg:text-[#0A7ACB] text-[#053559] minDesktop:text-[40px]">
             Micro-Influx
           </h3>
           <p className="text-whiteDarker w-full lg:text-[16px] text-[14px]">
