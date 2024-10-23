@@ -43,7 +43,7 @@ export default function CTASection() {
           initial="hidden"
           custom={2}
           whileInView={"visible"}
-          className="text-3xl font-normal leading-none text-primary minDesktop:text-4xl midDesktop:text-5xl"
+          className="lg:text-3xl text-[24px] font-medium lg:font-normal leading-none text-primary minDesktop:text-4xl midDesktop:text-5xl"
         >
           Create Campaign
         </motion.h4>
@@ -52,7 +52,7 @@ export default function CTASection() {
           initial="hidden"
           custom={3}
           whileInView={"visible"}
-          className="text-sm font-thin leading-[25px] text-grayish minDesktop:text-[20px] minDesktop:text-base minDesktop:leading-[32px]"
+          className="lg:text-[16px] text-[14px] leading-[25px] text-[#595959] minDesktop:text-[20px] minDesktop:text-base minDesktop:leading-[32px]"
         >
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris justo

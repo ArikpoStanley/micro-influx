@@ -26,7 +26,7 @@ export default function Footer() {
           <h3 className="mb-2 w-fit text-[31px] font-black text-blueNormal minDesktop:text-[40px]">
             Micro-Influx
           </h3>
-          <p className="text-whiteDarker">
+          <p className="text-whiteDarker w-full lg:text-[16px] text-[14px]">
             Influencers, showcase your unique style and achievements with
             personalized profiles that highlight your reach, engage
           </p>
@@ -46,8 +46,8 @@ export default function Footer() {
           </div>
         </div>
         <div className="w-full">
-          <h5 className="mb-6 text-2xl text-whiteDarker">Resources</h5>
-          <div className="midDesktop:text-md flex flex-col justify-between font-sf font-thin text-whiteDarker minDesktop:flex-row">
+          <h5 className="mb-6 lg:text-2xl text-[16px] lg:font-normal font-semibold text-whiteDarker">Resources</h5>
+          <div className="midDesktop:text-md flex flex-col leading-[8px] justify-between gap-[8px] font-sf font-medium text-whiteDarker minDesktop:flex-row">
             <a href="#">Plugin horizontal</a>
             <br />
             <a href="#">Figjam align</a>

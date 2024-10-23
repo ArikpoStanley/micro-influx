@@ -19,11 +19,11 @@ export default function ClientsReviewSection() {
         alt="Clients Review design"
         className="absolute -top-56 -ml-10 hidden minDesktop:block"
       />
-      <div className="mx-auto mt-16 max-w-[550px] text-center">
-        <h4 className="mb-4 text-3xl text-primary minDesktop:text-4xl midDesktop:text-5xl">
+      <div className="mx-auto lg:mt-16 mt-4 text-center">
+        <h4 className="mb-4 lg:text-3xl text-[24px] font-medium text-primary minDesktop:text-4xl midDesktop:text-5xl">
           Clients Review
         </h4>
-        <p className="font-thin text-whiteDarker">
+        <p className=" text-[#595959] lg:text-[16px] text-[14px] w-full">
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris
         </p>

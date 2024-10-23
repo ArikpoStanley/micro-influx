@@ -9,9 +9,9 @@ export default function TestimonialCard({
   testimonial: TestimonialProps;
 }) {
   return (
-    <li className="my-4 w-[300px] flex-shrink-0 rounded-2xl border p-6 font-sf transition ease-out hover:-translate-y-[2px] hover:border-transparent hover:shadow-xl fold:w-[322px] minDesktop:w-[370px] minDesktop:p-8">
+    <li className="my-4 flex-shrink-0 rounded-[8px] border lg:px-[32px] px-[16px] lg:py-[40px] py-[16px] font-sf transition ease-out hover:-translate-y-[2px] hover:border-transparent hover:shadow-xl fold:w-[322px] minDesktop:w-[370px] minDesktop:p-8">
       <div className="flex items-center justify-between">
-        <p className="font-bold text-blueNormal">{testimonial.name}</p>
+        <p className="font-bold lg:text-blueNormal text-[#053559]">{testimonial.name}</p>
         <div className="hidden minDesktop:flex">
           {Array(testimonial.rating)
             .fill(0)
@@ -26,7 +26,7 @@ export default function TestimonialCard({
         </div>
       </div>
       <p className="mt-1 text-whiteDarker">{testimonial.country}</p>
-      <p className="mt-4 text-whiteDarker">{testimonial.review}</p>
+      <p className="mt-4 text-whiteDarker lg:text-[16px] text-[14px]">{testimonial.review}</p>
       <div className="mt-4 flex minDesktop:hidden">
         {Array(testimonial.rating)
           .fill(0)

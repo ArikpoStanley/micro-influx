@@ -620,8 +620,8 @@ export function collaborateIcon() {
 export function starFill() {
   return (
     <svg
-      width="40"
-      height="40"
+      width="14"
+      height="13.5"
       viewBox="0 0 16 17"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -637,8 +637,8 @@ export function starFill() {
 export function starOutline() {
   return (
     <svg
-      width="40"
-      height="40"
+      width="14"
+      height="13.5"
       viewBox="0 0 16 17"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -721,7 +721,7 @@ export function tailedBackArrowSm() {
 export function upArrow() {
   return (
     <svg
-      width="24"
+      width="25"
       height="25"
       viewBox="0 0 24 25"
       fill="none"
@@ -729,8 +729,8 @@ export function upArrow() {
     >
       <path
         d="M5.25 16.0469L12 9.29688L18.75 16.0469"
-        stroke="#191919"
-        strokeWidth="3"
+        stroke="#053559"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -741,7 +741,7 @@ export function upArrow() {
 export function downArrow() {
   return (
     <svg
-      width="9"
+      width="25"
       height="25"
       viewBox="0 0 24 25"
       fill="none"
@@ -749,8 +749,8 @@ export function downArrow() {
     >
       <path
         d="M5.25 9.29688L12 16.0469L18.75 9.29688"
-        stroke="#191919"
-        strokeWidth="3"
+        stroke="#053559"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
