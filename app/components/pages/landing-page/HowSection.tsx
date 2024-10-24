@@ -31,7 +31,7 @@ export default function HowSection() {
         className="mx-auto mb-20 minDesktop:mx-0 minDesktop:-ml-10 minDesktop:mb-0"
       />
       <div className="mx-auto text-center minDesktop:max-w-[400px] minDesktop:text-start">
-        <h3 className="mb-8 text-3xl font-normal text-primary midDesktop:text-4xl">
+        <h3 className="mb-8 lg:text-3xl text-[24px] font-normal text-primary midDesktop:text-4xl">
           How It Works
         </h3>
         <div className="flex flex-col gap-10 midDesktop:gap-8">

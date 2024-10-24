@@ -620,8 +620,8 @@ export function collaborateIcon() {
 export function starFill() {
   return (
     <svg
-      width="40"
-      height="40"
+      width="14"
+      height="13.5"
       viewBox="0 0 16 17"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -637,8 +637,8 @@ export function starFill() {
 export function starOutline() {
   return (
     <svg
-      width="40"
-      height="40"
+      width="14"
+      height="13.5"
       viewBox="0 0 16 17"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -721,7 +721,7 @@ export function tailedBackArrowSm() {
 export function upArrow() {
   return (
     <svg
-      width="24"
+      width="25"
       height="25"
       viewBox="0 0 24 25"
       fill="none"
@@ -729,8 +729,8 @@ export function upArrow() {
     >
       <path
         d="M5.25 16.0469L12 9.29688L18.75 16.0469"
-        stroke="#191919"
-        strokeWidth="3"
+        stroke="#053559"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -741,7 +741,7 @@ export function upArrow() {
 export function downArrow() {
   return (
     <svg
-      width="9"
+      width="25"
       height="25"
       viewBox="0 0 24 25"
       fill="none"
@@ -749,8 +749,8 @@ export function downArrow() {
     >
       <path
         d="M5.25 9.29688L12 16.0469L18.75 9.29688"
-        stroke="#191919"
-        strokeWidth="3"
+        stroke="#053559"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -1555,8 +1555,8 @@ export function YoutubeIconColored() {
 export function FacebookIconColored() {
   return (
     <svg
-      width="10"
-      height="21"
+      width="25"
+      height="25"
       viewBox="0 0 10 21"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -1582,12 +1582,10 @@ export function TwitterIconColored() {
 }
 export function LinkedinIconColored() {
   return (
-    <svg viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path
-        id="linkedin"
-        d="M5.69743 1.05078V11.1666H8.83827V6.16411C8.83827 4.84411 9.0866 3.56578 10.7233 3.56578C12.3374 3.56578 12.3574 5.07495 12.3574 6.24745V11.1674H15.4999V5.61995C15.4999 2.89495 14.9133 0.800781 11.7283 0.800781C10.1991 0.800781 9.1741 1.63995 8.75493 2.43411H8.71243V1.05078H5.69743ZM0.579102 1.05078H3.72493V11.1666H0.579102V1.05078Z"
-        fill="#0D98FE"
-      />
-    </svg>
+    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.98292 7.19631C6.19132 7.19631 7.17092 6.21671 7.17092 5.00831C7.17092 3.79991 6.19132 2.82031 4.98292 2.82031C3.77452 2.82031 2.79492 3.79991 2.79492 5.00831C2.79492 6.21671 3.77452 7.19631 4.98292 7.19631Z" fill="#0D98FE"/>
+<path d="M9.23697 8.85469V20.9937H13.006V14.9907C13.006 13.4067 13.304 11.8727 15.268 11.8727C17.205 11.8727 17.229 13.6837 17.229 15.0907V20.9947H21V14.3377C21 11.0677 20.296 8.55469 16.474 8.55469C14.639 8.55469 13.409 9.56169 12.906 10.5147H12.855V8.85469H9.23697ZM3.09497 8.85469H6.86997V20.9937H3.09497V8.85469Z" fill="#0D98FE"/>
+</svg>
+
   );
 }

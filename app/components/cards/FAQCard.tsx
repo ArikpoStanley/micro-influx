@@ -13,10 +13,10 @@ export default function FAQCard({ faq }: { faq: FAQProps }) {
       className={`transition-max-height overflow-hidden rounded-lg border px-6 py-8 duration-500 ease-in-out ${isOpen ? "max-h-[28rem] border-primary bg-[#E7F5FF]" : "max-h-[7rem]"}`}
     >
       <button
-        className="mb-4 flex w-full items-center justify-between text-primary"
+        className="mb-4 flex w-full text-left justify-between text-primary"
         onClick={() => setIsOpen(!isOpen)}
       >
-        <h6 className="minDesktop:text-xl">{faq.question}</h6>
+        <h6 className="minDesktop:text-xl font-medium">{faq.question}</h6>
         <div>{isOpen ? upArrow() : downArrow()}</div>
       </button>
       <p
