@@ -4,17 +4,14 @@ import React from "react";
 
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
+import ActiveAccount from "../components/ActiveAccount";
 import BioSection from "../components/BioSection";
 import InfluencerReviewSection from "../components/InfluencerReviewSection";
+import PreviousCollaboration from "../components/PreviousCollaboration";
 import ProfileHeader from "../components/ProfileHeader";
+import RateCardSection from "../components/RateCardSection";
 import SpecialSkillsSection from "../components/SpecialSkillsSection";
 import StatSection from "../components/StatSection";
-import ActiveAccount from "../components/ActiveAccount";
-import RateCardSection from "../components/RateCardSection";
-import PreviousCollaboration from "../components/PreviousCollaboration";
-
-
-
 
 export default function ProfiePage() {
   return (
@@ -25,7 +22,7 @@ export default function ProfiePage() {
       </header>
 
       <ProfileHeader />
-      
+
       <div className="flex flex-col gap-2 minDesktop:flex-row">
         <BioSection />
         <SpecialSkillsSection />
@@ -33,15 +30,15 @@ export default function ProfiePage() {
 
       <div className="grid-cols-3 gap-4 minDesktop:grid">
         <StatSection />
-        <ActiveAccount/>
+        <ActiveAccount />
       </div>
       <div>
-      <RateCardSection/>
+        <RateCardSection />
       </div>
-      
+
       <div className="flex flex-col-reverse gap-2 minDesktop:flex-row">
         <InfluencerReviewSection />
-        <PreviousCollaboration/>
+        <PreviousCollaboration />
       </div>
     </>
   );

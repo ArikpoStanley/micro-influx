@@ -1,4 +1,3 @@
-
 import { CampaignProps, CampaignTabDataProps } from "@/types";
 
 import CampaignItemMobile from "./CampaignItemMobile";

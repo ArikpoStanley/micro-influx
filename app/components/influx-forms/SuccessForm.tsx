@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import React, { useState } from "react";
+import { useState } from "react";
 
 import { Button } from "../buttons";
 
@@ -75,11 +75,11 @@ function SuccessForm() {
       <Button
         variant={buttonState ? "blue" : "disabled"}
         onClick={proceedToDashboard}
-        className="text-whiteLight"
+        className=""
       >
         Proceed to Dashboard
       </Button>
-    </ div>
+    </div>
   );
 }
 

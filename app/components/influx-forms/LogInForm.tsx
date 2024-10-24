@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 import { ROUTES } from "@/routes";
 
 import { Button, GoogleAuthButton } from "../buttons";

@@ -19,7 +19,7 @@ export default function socialIcon({ icon }: { icon: SocialIconProps }) {
     <a
       href={icon.url}
       target="_blank"
-      className="flex h-[40px] w-[40px] items-center justify-center rounded-full shadow-lg"
+      className="flex h-[40px] w-[40px] items-center justify-center rounded-full shadow-md"
     >
       <div className="flex h-[23px] w-[23px] items-center justify-center">
         {icons[icon.name]()}

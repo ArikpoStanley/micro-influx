@@ -12,6 +12,10 @@ import { ModalHeader } from "./ModalHeader";
 
 // src/components/Modal.tsx
 
+// src/components/Modal.tsx
+
+// src/components/Modal.tsx
+
 interface ModalProps {
   isOpen: boolean;
   onClose: () => void;

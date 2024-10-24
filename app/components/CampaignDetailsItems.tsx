@@ -1,4 +1,3 @@
-
 import { peopleIcon, shapesIcon, timeIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 

@@ -12,7 +12,7 @@ export const whys: Array<WhyProps> = [
   {
     title: "Diverse Network",
     description:
-      "Connect with influencers across diverse niches, ensuring the perfect match to amplify your brand's message.",
+      "Connect with influencers across  niches, ensuring the perfect match to amplify your brand's message.",
   },
   {
     title: "Seamless Collaboration",
@@ -138,6 +138,7 @@ export const campaignTabNames: Array<string> = [
   "Saved",
 ];
 export const campaignTabNamesBrand: Array<string> = [
+  // this is where tab names are gotten on the brand campaign page
   "Active Campaigns",
   "Completed Campaigns",
   "Campaigns Under Review",

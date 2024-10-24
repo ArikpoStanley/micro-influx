@@ -1,12 +1,10 @@
-import React from "react";
-
 import SignUpForm from "@/components/influx-forms/SignUpForm";
 
 function page() {
   return (
     <>
       <header className="mb-[50px]">
-        <p className="font-primary mb-[10px] text-[32px] font-semibold text-primary">
+        <p className="mb-[10px] text-[24px] font-medium text-blueDarker">
           Sign Up
         </p>
         <p className="max-w-[391px] font-normal text-primary">

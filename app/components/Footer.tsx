@@ -23,10 +23,10 @@ export default function Footer() {
     <div className="mt-28" id="contact-us">
       <div className="mb-12 grid-cols-2 gap-8 minDesktop:grid">
         <div className="w-full ipadMiniAbove:max-w-[300px]">
-          <h3 className="mb-2 w-fit text-[31px] font-black text-blueNormal minDesktop:text-[40px]">
+          <h3 className="mb-2 w-fit lg:text-[32px] text-[20px] font-black lg:text-[#0A7ACB] text-[#053559] minDesktop:text-[40px]">
             Micro-Influx
           </h3>
-          <p className="text-whiteDarker">
+          <p className="text-whiteDarker w-full lg:text-[16px] text-[14px]">
             Influencers, showcase your unique style and achievements with
             personalized profiles that highlight your reach, engage
           </p>
@@ -46,8 +46,8 @@ export default function Footer() {
           </div>
         </div>
         <div className="w-full">
-          <h5 className="mb-6 text-2xl text-whiteDarker">Resources</h5>
-          <div className="midDesktop:text-md flex flex-col justify-between font-sf font-thin text-whiteDarker minDesktop:flex-row">
+          <h5 className="mb-6 lg:text-2xl text-[16px] lg:font-normal font-semibold text-whiteDarker">Resources</h5>
+          <div className="midDesktop:text-md flex flex-col leading-[8px] justify-between gap-[8px] font-sf font-medium text-whiteDarker minDesktop:flex-row">
             <a href="#">Plugin horizontal</a>
             <br />
             <a href="#">Figjam align</a>
@@ -57,7 +57,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="-mx-4 flex flex-col items-start justify-between gap-y-10 bg-blueish p-10 minDesktop:flex-row">
+      <div className="-mx-4 flex flex-col items-start justify-between gap-y-10 bg-blueish lg:p-10 p-4 minDesktop:flex-row">
         <div className="">
           <div className="mb-2 flex items-center gap-2">
             {languageIcon()}
@@ -67,7 +67,7 @@ export default function Footer() {
             {languages.map((language, idx) => (
               <button
                 className={
-                  language.active ? "text-[#0D98FE]" : "text-whiteDark"
+                  language.active ? "text-[#0D98FE]" : "text-[#999999]"
                 }
                 key={idx}
               >
@@ -80,7 +80,7 @@ export default function Footer() {
           <h6 className="mb-4 text-primary midDesktop:text-xl">Legal</h6>
           <div className="flex gap-8 font-thin xl:gap-10">
             {legals.map((link, idx) => (
-              <button className={"text-whiteDark"} key={idx}>
+              <button className={"text-[#999999]"} key={idx}>
                 {link.name}
               </button>
             ))}
