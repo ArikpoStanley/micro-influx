@@ -50,7 +50,7 @@ function CreateCampaign() {
   };
 
   return (
-    <main className="flex flex-col md:mx-6 md:mt-10">
+    <main className="flex flex-col md:mx-6 ">
       {/* header */}
       <div className="flex w-full items-center justify-between">
         <div className="flex gap-2">
@@ -60,18 +60,18 @@ function CreateCampaign() {
           </Heading>
         </div>
         <div className="">
-          <Button variant="white" className="hidden md:block">
+          <Button variant="white"  className="hidden md:block bg-transparent">
             Save to Draft
           </Button>
           <LuMenu className="block size-4 font-bold text-blueDarker md:hidden" />
         </div>
       </div>
       {/* body */}
-      <div className="md:shadow-cardShadow mt-4 bg-white px-4 py-4 md:flex md:gap-[100px] md:rounded-2xl md:px-[100px] md:py-10">
+      <div className="md:shadow-cardShadow mt-4 bg-white p-5 md:flex md:rounded-2xl md:py-10 flex flex-row justify-center gap-0 md:gap-[4.3vw] lg:gap-[8.3vw] ">
         <div className="hidden md:flex md:flex-col">
           {createCampaignForms.map((createCampaignForm, idx) => (
             <div key={idx} className="mb-8 flex items-center gap-4">
-              <span className="grid size-10 place-items-center rounded-full border-2 border-blueDarker">
+              <span className="grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
@@ -86,7 +86,7 @@ function CreateCampaign() {
                 </svg>
               </span>
               <p
-                className={`${createCampaignForm.number === 1 ? "text-blueDarker" : "text-whiteDark"} text-base font-medium`}
+                className={`${createCampaignForm.number === 1 ? "text-blueDarker" : "text-whiteDark"} text-[16px] font-medium `}
               >
                 {" "}
                 {createCampaignForm.name}{" "}

@@ -21,7 +21,7 @@ export default function FormTextArea(props: InputProps) {
         onChange={props.onChange}
         rows={props.rows}
         value={props.value}
-        className="h-[50px] w-full"
+        className="w-full"
         name={props.name}
         placeholder={props.placeholder}
       />
