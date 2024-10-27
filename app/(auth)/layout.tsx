@@ -15,11 +15,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <main className="grid min-h-screen w-full grid-cols-1 justify-between lg:grid-cols-2">
+        {/* ipadPro:grid-cols-1 */}
+        <main className="grid min-h-screen w-full grid-cols-1 justify-between lg:grid-cols-2 ">
           <div className="w-full px-4 py-[56px] md:grid md:place-content-center md:px-20">
             {children}
           </div>
-          <div className="relative hidden flex-col bg-[url('/images/auth-image.png')] bg-cover lg:flex">
+          {/* ipadPro:hidden */}
+          <div className="relative hidden flex-col bg-[url('/images/auth-image.png')] bg-cover lg:flex ">
             <div className="absolute bottom-0 left-0 right-0 h-full bg-auth-sidebar-gradient"></div>
             <div className="absolute bottom-0 left-0 right-0 z-50 flex flex-col px-[46px] text-white">
               <p className="text-[32px] font-medium">
