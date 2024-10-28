@@ -1,6 +1,8 @@
 import React from "react";
 
 import { faker } from "@faker-js/faker";
+import { GoDotFill } from "react-icons/go";
+import { BiChevronDown } from "react-icons/bi";
 import {
   BarElement,
   CategoryScale,
@@ -75,12 +77,13 @@ export const data = {
 export default function BarChart() {
   return (
     <div className="w-full">
-      <div className="my-2 flex gap-8 minDesktop:gap-16">
-        <div>
+      <div className="my-2 flex flex-wrap gap-3 lg:gap-16 minDesktop:gap-16">
+        <div className="flex justify-around lg:gap-16 gap-10 minDesktop:gap-16">
+        <div >
           <p className="text-[11px] text-[#595959] fold:text-[13px]">
             Total Expenditure
           </p>
-          <h2 className="text-xl font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
+          <h2 className="text-[18px] font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
             $628k
           </h2>
         </div>
@@ -102,6 +105,23 @@ export default function BarChart() {
             $628k
           </h2>
         </div>
+        </div>
+
+        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-0 lg-mb-0 mb-5">
+          <p className="lg:text-[11px] text-[10px] text-[#0D1821] fold:text-[13px] flex items-center gap-2 font-medium">
+            <GoDotFill color="#0D98FE" />
+            Total Payout
+          </p>
+          <h2 className="lg:text-[11px] text-[10px] text-[#0D1821] mt-2 fold:text-[13px] flex items-center gap-2 font-medium">
+          <GoDotFill color="#053559" />
+          Total Fund in Escrow
+          </h2>
+        </div>
+
+      </div>
+      <div className="float-end items-center lg:flex hidden">
+        <p className="text-[#053559] text-[16px] font-bold">2034</p>
+        <BiChevronDown size={30} color="#053559" />
       </div>
       <Bar options={options} data={data} />
       <div className="mt-6 flex flex-col gap-2 border-t py-6 pr-4 text-[12px] minDesktop:flex-row minDesktop:items-center">
