@@ -1,5 +1,4 @@
-import React from "react";
-
+import React, { useEffect, useState } from "react";
 import { faker } from "@faker-js/faker";
 import { GoDotFill } from "react-icons/go";
 import { BiChevronDown } from "react-icons/bi";
@@ -22,7 +21,6 @@ ChartJS.register(
   BarElement,
   Title,
   Tooltip,
-  Legend
 );
 
 export const options = {
@@ -44,67 +42,102 @@ export const options = {
 };
 
 const labels = [
-  "Jan",
-  "Feb",
-  "Mar",
-  "Apr",
-  "May",
-  "June",
-  "July",
-  "Aug",
-  "Sept",
-  "Oct",
-  "Nov",
-  "Dec",
+  "Jan", "Feb", "Mar", "Apr", "May", "June", 
+  "July", "Aug", "Sept", "Oct", "Nov", "Dec"
 ];
 
-export const data = {
-  labels,
-  datasets: [
-    {
-      label: "Total Payout",
-      data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
-      backgroundColor: "#0D98FE",
-    },
-    {
-      label: "Total Fund in Escrow",
-      data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
-      backgroundColor: "#0A72BF",
-    },
-  ],
-};
+// Function to create the striped pattern with two colors
+function createStripedPattern(
+  baseColor = '#0A72BF', 
+  stripeColor = '#053559', 
+  stripeWidth = 5, 
+  gapWidth = 3
+): CanvasPattern | null {
+  const patternCanvas = document.createElement('canvas');
+  patternCanvas.width = stripeWidth + gapWidth;
+  patternCanvas.height = 10;
+  const ctx = patternCanvas.getContext('2d');
 
-export default function BarChart() {
+  if (!ctx) return null;
+
+  // Fill the base color
+  ctx.fillStyle = baseColor;
+  ctx.fillRect(0, 0, patternCanvas.width, patternCanvas.height);
+
+  // Draw stripes with the stripe color
+  ctx.fillStyle = stripeColor;
+  ctx.fillRect(0, 0, stripeWidth, patternCanvas.height);
+
+  return ctx.createPattern(patternCanvas, 'repeat');
+}
+
+interface Dataset {
+  label: string;
+  data: number[];
+  backgroundColor: CanvasPattern | string;
+  borderRadius?: number;
+  borderSkipped?: "bottom" | "top" | "left" | "right";
+}
+
+interface PatternData {
+  labels: string[];
+  datasets: Dataset[];
+}
+
+const BarChart: React.FC = () => {
+  const [patternData, setPatternData] = useState<PatternData | null>(null);
+
+  useEffect(() => {
+    // Update the dataset with patterns after component mounts
+    setPatternData({
+      labels,
+      datasets: [
+        {
+          label: "Total Payout",
+          data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
+          backgroundColor: createStripedPattern('#0D98FE', '#065AA1')!, // Using two shades of blue
+        },
+        {
+          label: "Total Fund in Escrow",
+          data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
+          backgroundColor: createStripedPattern('#0A72BF', '#053559')!, // Using two shades of darker blue
+          borderRadius: 10,
+          borderSkipped: "bottom",
+        },
+      ],
+    });
+  }, []);
+
   return (
     <div className="w-full">
       <div className="my-2 flex flex-wrap gap-3 lg:gap-16 minDesktop:gap-16">
         <div className="flex justify-around lg:gap-16 gap-10 minDesktop:gap-16">
-        <div >
-          <p className="text-[11px] text-[#595959] fold:text-[13px]">
-            Total Expenditure
-          </p>
-          <h2 className="text-[18px] font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
-            $628k
-          </h2>
-        </div>
+          <div>
+            <p className="text-[11px] text-[#595959] fold:text-[13px]">
+              Total Expenditure
+            </p>
+            <h2 className="text-[18px] font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
+              $628k
+            </h2>
+          </div>
 
-        <div>
-          <p className="text-[11px] text-[#595959] fold:text-[13px]">
-            Funds In Escrow
-          </p>
-          <h2 className="text-xl font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
-            $628k
-          </h2>
-        </div>
+          <div>
+            <p className="text-[11px] text-[#595959] fold:text-[13px]">
+              Funds In Escrow
+            </p>
+            <h2 className="text-xl font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
+              $628k
+            </h2>
+          </div>
 
-        <div>
-          <p className="text-[11px] text-[#595959] fold:text-[13px]">
-            Total Payout
-          </p>
-          <h2 className="text-xl font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
-            $628k
-          </h2>
-        </div>
+          <div>
+            <p className="text-[11px] text-[#595959] fold:text-[13px]">
+              Total Payout
+            </p>
+            <h2 className="text-xl font-medium text-primary fold:text-2xl minDesktop:text-[31px]">
+              $628k
+            </h2>
+          </div>
         </div>
 
         <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-0 lg-mb-0 mb-5">
@@ -113,17 +146,20 @@ export default function BarChart() {
             Total Payout
           </p>
           <h2 className="lg:text-[11px] text-[10px] text-[#0D1821] mt-2 fold:text-[13px] flex items-center gap-2 font-medium">
-          <GoDotFill color="#053559" />
-          Total Fund in Escrow
+            <GoDotFill color="#053559" />
+            Total Fund in Escrow
           </h2>
         </div>
-
       </div>
+
       <div className="float-end items-center lg:flex hidden">
         <p className="text-[#053559] text-[16px] font-bold">2034</p>
         <BiChevronDown size={30} color="#053559" />
       </div>
-      <Bar options={options} data={data} />
+
+      {/* Only render Bar chart if patternData is available */}
+      {patternData && <Bar options={options} data={patternData} />}
+
       <div className="mt-6 flex flex-col gap-2 border-t py-6 pr-4 text-[12px] minDesktop:flex-row minDesktop:items-center">
         <h6 className="font-bold text-primary">January Summary:</h6>
         <div className="flex items-center justify-between gap-2">
@@ -146,4 +182,6 @@ export default function BarChart() {
       </div>
     </div>
   );
-}
+};
+
+export default BarChart;
