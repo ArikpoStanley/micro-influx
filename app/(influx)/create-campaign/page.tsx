@@ -30,7 +30,7 @@ type CampaignForm = {
 };
 
 // Create the forms data with the required structure
-export const createCampaignForms: CampaignForm[] = [
+const createCampaignForms: CampaignForm[] = [
   { formType: "overview", number: 1, name: "Overview" },
   { formType: "description", number: 2, name: "Description" },
   { formType: "scope", number: 3, name: "Scope" },
@@ -98,7 +98,7 @@ function CreateCampaign() {
       <div className="md:shadow-cardShadow mt-4 bg-white p-5 md:flex md:rounded-2xl md:py-10 flex flex-row justify-center gap-0 md:gap-[4.3vw] lg:gap-[8.3vw]">
         <div className="hidden md:flex md:flex-col">
           {createCampaignForms.map((createCampaignForm, idx) => (
-            <div key={idx} className={`mb-8 flex items-center gap-4`}>
+            <div key={idx} className="mb-8 flex items-center gap-4">
               <span
                 className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker  ${
                   idx < currentIndex ? "bg-[#053559]" : ""

@@ -1,12 +1,10 @@
-import { useState, ChangeEvent } from 'react';
+import React from "react";
 
 import { Button } from "@/components/buttons";
-import { InputField } from "@/components/inputs";
+// import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import Badge from "@/components/texts/Badge";
-import { UploadIcon, ShiningBulb } from '@/helpers/svgs';
-
-import FormSelect from "../FormSelect";
+import { ShiningBulb } from "@/helpers/svgs";
 
 type PreviewDetailsProps = {
   onClick?: () => void;
@@ -15,7 +13,7 @@ type PreviewDetailsProps = {
 function PreviewDetails({ onClick }: PreviewDetailsProps) {
   return (
     <div className="flex flex-col text-[#999999] w-full">
-    <div className='flex mb-12 flex-row items-center bg-[#E7F5FF] p-1 rounded-[8px]'>
+    <div className="flex mb-12 flex-row items-center bg-[#E7F5FF] p-1 rounded-[8px]">
     <ShiningBulb />
     <Badge className="justify-between leading-[14px] text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0">
       We would match you with candidate that specialize in your Campaign
@@ -39,7 +37,7 @@ function PreviewDetails({ onClick }: PreviewDetailsProps) {
 
     <Button onClick={onClick}>Publish Campaign</Button>
   </div>
-  )
-}
+  );
+};
 
-export default PreviewDetails
+export default PreviewDetails;

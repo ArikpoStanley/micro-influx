@@ -1,10 +1,10 @@
-import { useState, ChangeEvent } from 'react';
+import { useState, ChangeEvent } from "react";
 
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
 import { Heading } from "@/components/texts";
 import Badge from "@/components/texts/Badge";
-import { UploadIcon, ShiningBulb } from '@/helpers/svgs';
+import { UploadIcon, ShiningBulb } from "@/helpers/svgs";
 
 import FormSelect from "../FormSelect";
 
@@ -25,7 +25,7 @@ function OverviewForm({ onClick }: OverviewFormProps) {
   };
   return (
     <form className="flex flex-col text-[#999999] w-full lg:w-[26.042vw] ">
-      <div className="">
+      <div>
         <p className="font-medium "> Overview</p>
         <Heading className="py-2 text-[25px] font-medium">
           Let’s Start with a strong title and campaign type.
@@ -38,13 +38,13 @@ function OverviewForm({ onClick }: OverviewFormProps) {
 
       <div className="mb-6 mt-6 flex flex-col gap-4">
       
-      <div className=" ">
+      <div>
       <label htmlFor="file-upload" className="block text-[16px] font-medium text-[#053559] mb-2">
         Campaign Cover
       </label>
 
       <div
-        onClick={() => document.getElementById('file-upload')?.click()}
+        onClick={() => document.getElementById("file-upload")?.click()}
         className="relative flex flex-col items-center justify-center w-full h-48 p-4 border-2 border-dashed border-[#595959] rounded-lg cursor-pointer hover:border-blue-500 hover:bg-gray-50">
         {/* If an image is selected, show a preview */}
         {selectedFile ? (
@@ -84,7 +84,7 @@ function OverviewForm({ onClick }: OverviewFormProps) {
           options={[]}
         />
       </div>
-      <div className='flex mb-12 flex-row items-center justify-between bg-[#E7F5FF] p-1 rounded-[8px]'>
+      <div className="flex mb-12 flex-row items-center justify-between bg-[#E7F5FF] p-1 rounded-[8px]">
       <ShiningBulb />
       <Badge className="justify-between leading-[14px] text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0">
         We would match you with candidate that specialize in your Campaign

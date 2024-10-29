@@ -3,7 +3,7 @@ import DescriptionForm from "./DescriptionForm";
 import OverviewForm from "./OverviewForm";
 import ScopeForm from "./ScopeForm";
 import TargetAudienceForm from "./TargetAudienceForm";
-import PreviewDetails from './PreviewDetails'
+import PreviewDetails from "./PreviewDetails";
 
 export {
   DeliverablesForm,
