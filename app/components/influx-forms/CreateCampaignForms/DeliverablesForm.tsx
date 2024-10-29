@@ -24,7 +24,7 @@ const channels = [
   },
   {
     channel: "Tiktok",
-    logo: "Tiktok",
+    logo: "TikTok",
   },
   {
     channel: "Twitch",
@@ -35,17 +35,17 @@ const channels = [
   },
 ];
 
-const preferredChannles = ["Newsletter", "Podcast", "Twitch"];
+const preferredChannles = ["Newsletter", "Podcast", "Twitch", "Snapchat", "Medium"];
 
 function DeliverablesForm({ onClick }: DeliverablesFormProps) {
   return (
-    <form className="text-whiteDarker">
+    <form className="text-[#999999] flex flex-col w-full lg:w-[26.042vw]">
       <div className="">
-        <p className="font-medium text-whiteDark"> Deliverables</p>
+        <p className=""> Deliverables</p>
         <Heading className="py-2 text-[18px] font-medium">
           In ornare venenatis quam sodales tincidunt malesuada.
         </Heading>
-        <p className="text-base font-normal">
+        <p className="text-base font-normal text-[#595959]">
           Dui purus urna iaculis quam quam. Nibh habitant nec tristique maecenas
           mauris. Lorem interdum orci eget elementum ac in.
         </p>
@@ -55,9 +55,9 @@ function DeliverablesForm({ onClick }: DeliverablesFormProps) {
           What are your expectation for this campaign? *
         </label>
         <textarea
-          className="rounded-lg border border-whiteDark"
-          rows={20}
-          cols={10}
+          className="rounded-lg border border-whiteDark p-5"
+          placeholder="Input field description"
+          rows={6}
         ></textarea>
       </div>
       <div>
@@ -95,11 +95,12 @@ function DeliverablesForm({ onClick }: DeliverablesFormProps) {
       </div>
       <div className="mt-4">
         <InputField placeholder="Enter other preferred channels here" />
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2 flex lg:gap-2 gap-0">
           {preferredChannles.map((channel, idx) => (
             <p
               key={idx}
-              className="flex items-center gap-2 text-sm font-normal text-blueDarker"
+              className="flex flex-grow-0 items-center gap-2 text-xs
+               md:text-sm lg:text-sm text-blueDarker"
             >
               <GoDotFill />
               {channel}
