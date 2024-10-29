@@ -11,7 +11,7 @@ import DashboardHeaderBrand from "../components/DashboardHeaderBrand";
 export default function page() {
   return (
     <>
-      <div className="mb-6">
+      <div className="mb-6 overflow-x-hidden">
         <DashboardHeaderBrand />
       </div>
       <CampaignOverviewCard />
