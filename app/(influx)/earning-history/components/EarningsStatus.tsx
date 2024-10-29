@@ -10,10 +10,10 @@ export default function EarningsStatus({
 }) {
   return (
     <div
-      className={`flex w-fit items-center justify-between gap-2 rounded-lg px-3 py-2 text-center text-[13px] font-medium minDesktop:text-[16px] ${status.styles}`}
+      className={`flex w-fit items-center justify-between gap-1 rounded-[4px] px-2 py-1 text-center text-[13px] font-medium minDesktop:text-[16px] ${status.styles}`}
     >
       {status.title.toLowerCase() === "completed" && doubleCheckMarkIcon()}
-      <p>{status.title}</p>
+      <p className="lg:text-[16px] text-[10px]">{status.title}</p>
     </div>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 import TestimonialCard from "@/components/cards/TestimonialCard";
 import { testimonials } from "@/data/dummyDatas";
@@ -28,9 +28,9 @@ export default function ClientsReviewSection() {
   };
 
   return (
-    <div className="relative">
+    <div className="">
       <Image
-        src="/images/clientsReview.png"
+        src="/images/.png"
         width={393}
         height={247}
         alt="Clients Review design"
@@ -45,7 +45,7 @@ export default function ClientsReviewSection() {
           justo scelerisque donec venenatis volutpat.Venenatis mauris
         </p>
       </div>
-      <div className="relative">
+      <div className="">
         <button
           onClick={handlePrevious}
           className="absolute top-[50%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
