@@ -219,7 +219,7 @@ input ~ label .radio-border {
   position: absolute;
 }
 .hero-images {
-  height: 90vh;
+  height: min(90vh, 650px);
   width: 100%;
   position: relative;
 }
@@ -442,6 +442,10 @@ input ~ label .radio-border {
     margin-top: -200px;
     max-width: 100%;
   }
+
+  .hero-images {
+    height: min(90vh, 600px);
+  }
 }
 
 @media (max-width: 500px) {
@@ -449,7 +453,7 @@ input ~ label .radio-border {
   .hero_man > .bg-white {
     transform: scaleX(1.5);
     width: 100%;
-    left: 0;
+    left: -60px;
   }
   .hero-header {
     margin-top: -150px;
