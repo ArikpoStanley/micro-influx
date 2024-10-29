@@ -29,13 +29,13 @@ function ScopeForm({ onClick }: ScopeFormProps) {
   }
 
   return (
-    <form className="text-whiteDarker">
+    <form className="text-[#999999] w-full lg:w-[26.042vw]">
       <div className="mb-6">
-        <p className="font-medium text-whiteDark">Scope</p>
+        <p className="font-medium ">Scope</p>
         <Heading className="py-2 text-[18px] font-medium">
           Next, estimate the scope of your campaign.
         </Heading>
-        <p className="text-base font-normal">
+        <p className="text-base font-normal text-[#595959]">
           These aren’t final answers, but this information hepls us recommend
           the right talent for what you need.
         </p>

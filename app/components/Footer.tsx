@@ -20,7 +20,7 @@ export default function Footer() {
     hidden: { opacity: 0, y: 5 },
   };
   return (
-    <div className="mt-28" id="contact-us">
+    <div className="mt-28 w-inherit" id="contact-us">
       <div className="mb-12 grid-cols-2 gap-8 minDesktop:grid">
         <div className="w-full ipadMiniAbove:max-w-[300px]">
           <h3 className="mb-2 w-fit lg:text-[32px] text-[20px] font-black lg:text-[#0A7ACB] text-[#053559] minDesktop:text-[40px]">

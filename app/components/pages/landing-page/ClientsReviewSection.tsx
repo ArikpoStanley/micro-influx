@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 
 import TestimonialCard from "@/components/cards/TestimonialCard";
 import { testimonials } from "@/data/dummyDatas";
@@ -9,6 +9,23 @@ import { backArrow } from "@/helpers/svgs";
 
 export default function ClientsReviewSection() {
   const testimonialsRef = useRef<HTMLUListElement>(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const handlePrevious = () => {
+    const newIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
+    setCurrentIndex(newIndex);
+    scrollToTestimonial(newIndex);
+  };
+
+  const scrollToTestimonial = (index: number) => {
+    if (testimonialsRef.current) {
+      const testimonialWidth = testimonialsRef.current.children[0].clientWidth;
+      testimonialsRef.current.scrollTo({
+        left: index * testimonialWidth,
+        behavior: "smooth",
+      });
+    }
+  };
 
   return (
     <div className="relative">
@@ -30,17 +47,13 @@ export default function ClientsReviewSection() {
       </div>
       <div className="relative">
         <button
-          onClick={() => {
-            if (testimonialsRef.current) {
-              testimonialsRef.current.scrollTo({ left: 0, behavior: "smooth" });
-            }
-          }}
+          onClick={handlePrevious}
           className="absolute top-[50%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
         >
           {backArrow()}
         </button>
         <ul
-          className="mt-10 flex items-stretch gap-4 overflow-y-auto p-4 scrollbar-none minDesktop:ml-24 minDesktop:mt-20"
+          className="mt-10 flex items-stretch gap-4 overflow-x-auto p-4 scrollbar-none minDesktop:ml-24 minDesktop:mt-20"
           ref={testimonialsRef}
         >
           {testimonials.map((testimonial, index) => (
