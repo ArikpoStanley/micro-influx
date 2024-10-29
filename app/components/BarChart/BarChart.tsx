@@ -47,15 +47,15 @@ const labels = [
 
 // Function to create the striped pattern with two colors
 function createStripedPattern(
-  baseColor = "#0A72BF", 
-  stripeColor = "#053559", 
+  baseColor = '#0A72BF', 
+  stripeColor = '#053559', 
   stripeWidth = 5, 
   gapWidth = 3
 ): CanvasPattern | null {
-  const patternCanvas = document.createElement("canvas");
+  const patternCanvas = document.createElement('canvas');
   patternCanvas.width = stripeWidth + gapWidth;
   patternCanvas.height = 10;
-  const ctx = patternCanvas.getContext("2d");
+  const ctx = patternCanvas.getContext('2d');
 
   if (!ctx) return null;
 
@@ -66,8 +66,7 @@ function createStripedPattern(
   // Draw stripes with the stripe color
   ctx.fillStyle = stripeColor;
   ctx.fillRect(0, 0, stripeWidth, patternCanvas.height);
-
-  return ctx.createPattern(patternCanvas, "repeat");
+  return ctx.createPattern(patternCanvas, 'repeat');
 }
 
 interface Dataset {
@@ -94,12 +93,12 @@ const BarChart: React.FC = () => {
         {
           label: "Total Payout",
           data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
-          backgroundColor: createStripedPattern("#0D98FE", "#065AA1")!, // Using two shades of blue
+          backgroundColor: createStripedPattern('#0D98FE', '#065AA1')!, // Using two shades of blue
         },
         {
           label: "Total Fund in Escrow",
           data: labels.map(() => faker.number.int({ min: 0, max: 1000 })),
-          backgroundColor: createStripedPattern("#0A72BF", "#053559")!, // Using two shades of darker blue
+          backgroundColor: createStripedPattern('#0A72BF', '#053559')!, // Using two shades of darker blue
           borderRadius: 10,
           borderSkipped: "bottom",
         },
