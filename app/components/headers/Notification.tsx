@@ -1,17 +1,26 @@
 import Image from "next/image";
 import { BsEnvelopeCheck } from "react-icons/bs";
+import { IoClose } from "react-icons/io5";
+
+interface INotificationHeader {
+    close: () => void;
+}
 
 
-function NotificationHeader() {
+function NotificationHeader({ close }: INotificationHeader) {
     return (
-        <header className="bg-white rounded-2xl flex flex-col w-[480px] px-4 py-4 shadow-[0_0_40px_0_rgba(0,0,0,0.10)]">
+        <header className="bg-white rounded-2xl flex flex-col w-screen h-screen md:h-auto md:w-[480px] px-4 py-4 md:shadow-[0_0_40px_0_rgba(0,0,0,0.10)]">
             <div className="flex justify-between items-center px-4">
                 <p className="font-bold text-[20px] text-blueDarker">Your Notifications</p>
 
-                <div className="flex items-center justify-center gap-1 text-whiteDarker">
+                <div className="hidden md:flex items-center justify-center gap-1 text-whiteDarker">
                     <BsEnvelopeCheck className="size-6 " />
                     <p className="text-base font-normal">Mark all as read</p>
                 </div>
+
+                <IoClose className="md:hidden flex" />
+
+
             </div>
 
             <div className="flex justify-between items-center text-base mt-4">
@@ -29,6 +38,11 @@ function NotificationHeader() {
                 {Array(5).fill("").map((_, idx) => (
                     <Notification key={idx} />
                 ))}
+            </div>
+
+            <div className="flex md:hidden items-center justify-center gap-1 text-blueDarker py-4">
+                <BsEnvelopeCheck className="size-6" onClick={close} />
+                <p className="text-base font-normal">Mark all as read</p>
             </div>
         </header>
     );
