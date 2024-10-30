@@ -4,8 +4,8 @@ import { BsEnvelopeCheck } from "react-icons/bs";
 
 function NotificationHeader() {
     return (
-        <header className="bg-white rounded-2xl flex flex-col w-[480px] px-4 py-4">
-            <div className="flex justify-between items-center">
+        <header className="bg-white rounded-2xl flex flex-col w-[480px] px-4 py-4 shadow-[0_0_40px_0_rgba(0,0,0,0.10)]">
+            <div className="flex justify-between items-center px-4">
                 <p className="font-bold text-[20px] text-blueDarker">Your Notifications</p>
 
                 <div className="flex items-center justify-center gap-1 text-whiteDarker">
