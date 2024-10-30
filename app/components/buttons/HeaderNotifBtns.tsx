@@ -3,6 +3,7 @@ import {
   notificationIcon,
   plusIcon,
 } from "@/helpers/svgs";
+import NotificationHeader from "../headers/Notification";
 
 export default function HeaderNotifBtns() {
   return (
@@ -10,6 +11,10 @@ export default function HeaderNotifBtns() {
       <div className="hidden gap-6 minDesktop:flex">
         <button>{messageNotificationIcon()}</button>
         <button>{notificationIcon()}</button>
+      </div>
+
+      <div>
+        <NotificationHeader />
       </div>
 
       {/* Mobile */}
