@@ -18,7 +18,7 @@ function NotificationHeader({ close }: INotificationHeader) {
                     <p className="text-base font-normal">Mark all as read</p>
                 </div>
 
-                <IoClose className="md:hidden flex" />
+                <IoClose className="md:hidden flex" onClick={close} />
 
 
             </div>
@@ -41,7 +41,7 @@ function NotificationHeader({ close }: INotificationHeader) {
             </div>
 
             <div className="flex md:hidden items-center justify-center gap-1 text-blueDarker py-4">
-                <BsEnvelopeCheck className="size-6" onClick={close} />
+                <BsEnvelopeCheck className="size-6" />
                 <p className="text-base font-normal">Mark all as read</p>
             </div>
         </header>

@@ -20,11 +20,10 @@ export default function HeaderNotifBtns() {
         <button onClick={handleShowNotification}>{notificationIcon()}</button>
       </div>
       {showNotificationCard && (
-        <div className="absolute left-0 md:right-2 z-40 md:mt-5">
+        <div className="absolute left-0 md:left-auto md:right-2 z-40 md:mt-5">
           <NotificationHeader close={handleShowNotification} />
         </div>
       )}
-
 
       {/* Mobile */}
       <div className="flex items-center gap-4 minDesktop:hidden">
