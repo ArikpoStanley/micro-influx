@@ -41,7 +41,7 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
   }
 
   return (
-    <form className="text-[#999999] w-full lg:w-[26.042vw]">
+    <form className="text-[#999999] w-full lg:w-[26.042vw] ">
       <div className="mb-6">
         <p className="font-medium text-whiteDark">Target audience</p>
         <Heading className="py-2 text-[18px] font-medium">
@@ -61,11 +61,11 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
       </div>
       <div className="mb-6 mt-6 flex flex-col gap-4 md:flex-row">
         
-        <div className="flex flex-row items-center justify-between gap-3 md:gap-6 lg:gap-12">
+        <div className="flex lg:flex-row flex-col items-center justify-between gap-3 md:gap-6 lg:gap-12">
 
-        <InputField label="Campaign Budget *" placeholder="Enter your budget" />
+        <InputField label="Campaign Budget *" placeholder="Enter your budget" className="w-full" />
 
-          <div className="flex gap-2">
+          <div className="flex lg:gap-2 gap-1 lg:mt-0 mt-5">
             <RadioButton
               name="campaignBudget"
               label="Per Influencer"

@@ -13,7 +13,7 @@ import EarningsItem from "./components/table/EarningsItem";
 
 export default function EarningsPage() {
   return (
-    <>
+    <div className="overflow-x-hidden">
       <EarningHistoryHeader />
       <div className="mt-6">
         <Tab
@@ -27,6 +27,6 @@ export default function EarningsPage() {
           )}
         />
       </div>
-    </>
+    </div>
   );
 }

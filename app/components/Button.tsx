@@ -15,7 +15,7 @@ export const Button = ({ label, onClick, type = "fill" }: ButttonProps) => {
   };
 
   const buttonCss = `
-  w-full flex justify-center gap-x-[10px] items-center px-[10px] text-xs py-[10px] rounded-lg font-normal
+  w-full flex justify-center gap-x-[10px] items-center px-[10px] text-xs py-[10px] rounded-lg font-bold
   ${typeCss[type as keyof typeof typeCss] ?? ""}
   `;
   return (

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import React, { useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 import TestimonialCard from "@/components/cards/TestimonialCard";
 import { testimonials } from "@/data/dummyDatas";
@@ -36,19 +36,19 @@ export default function ClientsReviewSection() {
         alt="Clients Review design"
         className="absolute -top-56 -ml-10 hidden minDesktop:block"
       />
-      <div className="mx-auto lg:mt-16 mt-4 text-center">
+      <div className="relative mx-auto lg:mt-16 mt-4 text-center">
         <h4 className="mb-4 lg:text-3xl text-[24px] font-medium text-primary minDesktop:text-4xl midDesktop:text-5xl">
           Clients Review
         </h4>
-        <p className=" text-[#595959] lg:text-[16px] text-[13.5px]">
+        <p className="lg:w-[28.65vw] w-full lg:relative lg:mx-auto text-[#595959] lg:text-[16px] text-[13.5px]">
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris
         </p>
       </div>
-      <div className="relative">
+      <div className="">
         <button
           onClick={handlePrevious}
-          className="absolute top-[50%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
+          className="absolute top-[70%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
         >
           {backArrow()}
         </button>
