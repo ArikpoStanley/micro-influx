@@ -16,28 +16,26 @@ export default function EarningsItemMobile({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="flex items-center justify-between gap-20 border-t py-5 minDesktop:hidden">
-      <div>
+    <div className="flex flex-col items-center justify-between border-b py-5 minDesktop:hidden">
+      <div className="w-full flex justify-between">
         <div className="flex gap-2">
           <Image height={64} width={64} src={data.image} alt={data.title} />
 
           <div>
             <a
               href={`campaigns/${data.id}`}
-              className="font-medium text-primary"
+              className="font-medium text-primary text-[16px]"
             >
               {data.title}
             </a>
-            <p className={`${status.styles} bg-white font-medium`}>
+            <p className="bg-white text-[14px] text-[#595959]">
               {status.title}
             </p>
           </div>
         </div>
-        <EarningsStatus status={status} />
-      </div>
 
-      <div className="flex flex-col gap-2 text-[10px]">
-        <p className="text-grayish">{data.date}</p>
+        <div >
+        <p className=" text-right text-grayish text-[10px]">{data.date}</p>
         <svg
           width="24"
           height="24"
@@ -54,7 +52,12 @@ export default function EarningsItemMobile({
             strokeLinejoin="round"
           />
         </svg>
-        <p className="text-[13px] font-medium text-primary">
+        </div>
+      </div>
+
+      <div className="text-[10px] w-full flex flex-row justify-between px-1">
+      <EarningsStatus status={status}  />
+        <p className="text-[16px] font-bold text-primary text-right">
           {data[headers[3].key as keyof CampaignProps]}
         </p>
       </div>

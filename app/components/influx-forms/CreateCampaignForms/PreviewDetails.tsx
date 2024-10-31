@@ -1,43 +1,261 @@
 import React from "react";
-
 import { Button } from "@/components/buttons";
-// import { InputField } from "@/components/inputs";
-import { Heading } from "@/components/texts";
 import Badge from "@/components/texts/Badge";
 import { ShiningBulb } from "@/helpers/svgs";
+import Image from "next/image";
 
 type PreviewDetailsProps = {
   onClick?: () => void;
 };
 
+const formTypes = [
+  "Overview",
+  "Description",
+  "Scope",
+  "Deliverables",
+  "Target Audience",
+];
+
+const list = [
+"Cursus diam vestibulum orci eleife",
+"nd massa quis faucibus quisque." ,
+"Consectetur sodales faucibus dignissi",
+"m varius nascetur blandit ornare ultricies",
+];
+
+const targetlist = [
+  "Tech enthusiasts",
+"Gadget lovers",
+"Early Tech Adopters",
+  ];
+
+const deliverables = [
+ " Post a YouTube product review video",
+  "Detailed blog posts ",
+  "5 Instagram stories showcasing the products",
+];
+
 function PreviewDetails({ onClick }: PreviewDetailsProps) {
   return (
-    <div className="flex flex-col text-[#999999] w-full">
-    <div className="flex mb-12 flex-row items-center bg-[#E7F5FF] p-1 rounded-[8px]">
-    <ShiningBulb />
-    <Badge className="justify-between leading-[14px] text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0">
-      We would match you with candidate that specialize in your Campaign
-      category
-    </Badge>
-    </div>
+    <div className="flex flex-col w-full text-[#999999]">
+      <div className="lg:flex hidden flex-row items-center bg-[#E7F5FF] p-1 rounded-t-[8px] py-4 px-10 ">
+        <ShiningBulb />
+        <Badge className="justify-between text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0 w-full">
+          Click on prefered area to make changes 
+        </Badge>
+        </div>
+          
+          <div className="lg:p-10 w-full">
+          <div className="lg:flex justify-between lg:items-center w-full pb-8 border-b hidden">{
+            formTypes?.map((type, index)=>(
+              <div key={index} className="flex gap-2 items-center  ">
+              <span className="grid lg:size-10 place-items-center rounded-full border-2 bg-primary border-blueDarker">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="24" height="24" fill="#053559" />
+                      <path
+                        d="M4.125 13.125L9.375 18.375L19.875 7.125"
+                        stroke="white"
+                        strokeWidth="2.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                </span>
 
-    <div className="">
-      <p className="font-medium "> Overview</p>
-      <Heading className="py-2 text-[25px] font-medium">
-        Let’s Start with a strong title and campaign type.
-      </Heading>
-      <p className="text-[14px] lg:text-[16px] font-normal text-[#595959]">
-        This helps your job post stand out to the right candidates. it’s the
-        first thing they’ll see, so make it count!
+                <p className="text-primary font-medium">{type}</p>
+              </div>
+            ))
+          }</div>
+
+          <div className='lg:px-5 rounded-lg py-4'>
+              <div className="-mx-4 -my-3 w-full py-5 border-b flex lg:flex-col flex-wrap">
+
+                <div className="flex lg:flex-row flex-col gap-4 lg:px-0 px-5">
+                  <div className="lg:block hidden">
+                    <Image
+                      src="/images/image.png"
+                      alt="Background Image"
+                      quality={100}
+                      objectFit="cover"
+                      height={80}
+                      width={80}
+                    />
+                  </div>
+
+                  <div className="lg:hidden block">
+                    <Image
+                      src="/images/image.png"
+                      alt="Background Image"
+                      quality={100}
+                      objectFit="cover"
+                      height={70}
+                      width={70}
+                    />
+                  </div>
+
+                  <div className="flex w-full flex-col">
+                    <h1 className="lg:text-[25px] text-[20px] font-medium text-primary ">
+                      TechGuru Tech Review Series
+                    </h1>
+
+                  <div className="mt-2 flex justify-between pb-2 text-[#595959] lg:flex-row flex-wrap">
+                  <div className="flex items-center gap-2">
+                  <svg
+                    width="22"
+                    height="16"
+                    viewBox="0 0 22 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M2 16C1.45 16 0.979002 15.804 0.587002 15.412C0.195002 15.02 -0.000664969 14.5493 1.69779e-06 14V3H2V14H19V16H2ZM6 12C5.45 12 4.979 11.804 4.587 11.412C4.195 11.02 3.99934 10.5493 4 10V2C4 1.45 4.196 0.979002 4.588 0.587002C4.98 0.195002 5.45067 -0.000664969 6 1.69779e-06H20C20.55 1.69779e-06 21.021 0.196002 21.413 0.588002C21.805 0.980002 22.0007 1.45067 22 2V10C22 10.55 21.804 11.021 21.412 11.413C21.02 11.805 20.5493 12.0007 20 12H6ZM8 10C8 9.45 7.804 8.979 7.412 8.587C7.02 8.195 6.54934 7.99934 6 8V10H8ZM18 10H20V8C19.45 8 18.979 8.196 18.587 8.588C18.195 8.98 17.9993 9.45067 18 10ZM13 9C13.8333 9 14.5417 8.70834 15.125 8.125C15.7083 7.54167 16 6.83334 16 6C16 5.16667 15.7083 4.45834 15.125 3.875C14.5417 3.29167 13.8333 3 13 3C12.1667 3 11.4583 3.29167 10.875 3.875C10.2917 4.45834 10 5.16667 10 6C10 6.83334 10.2917 7.54167 10.875 8.125C11.4583 8.70834 12.1667 9 13 9ZM6 4C6.55 4 7.021 3.804 7.413 3.412C7.805 3.02 8.00067 2.54934 8 2H6V4ZM20 4V2H18C18 2.55 18.196 3.021 18.588 3.413C18.98 3.805 19.4507 4.00067 20 4Z"
+                      fill="#0D98FE"
+                    />
+                  </svg>
+
+                  <div className="flex items-center gap-2 whitespace-nowrap tracking-tighter ">
+                    <h5 className=" lg:text-[20px] font-bold">
+                      $3980
+                    </h5>{" "}
+                    <span className=" text-[14px] ">
+                      (+product samples).
+                    </span>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2 text-xs text-[#595959]">
+                  <svg
+                    width="19"
+                    height="20"
+                    viewBox="0 0 19 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M4.425 7.47579L8.15 1.40079C8.25 1.23412 8.375 1.11312 8.525 1.03779C8.675 0.962457 8.83334 0.925123 9 0.92579C9.16667 0.92579 9.32501 0.963457 9.47501 1.03879C9.62501 1.11412 9.75001 1.23479 9.85001 1.40079L13.575 7.47579C13.675 7.64246 13.725 7.81746 13.725 8.00079C13.725 8.18412 13.6833 8.35079 13.6 8.50079C13.5167 8.65079 13.4 8.77179 13.25 8.86379C13.1 8.95579 12.925 9.00146 12.725 9.00079H5.275C5.075 9.00079 4.9 8.95479 4.75 8.86279C4.6 8.77079 4.48334 8.65012 4.4 8.50079C4.31667 8.35079 4.275 8.18412 4.275 8.00079C4.275 7.81746 4.325 7.64246 4.425 7.47579ZM14.5 20.0008C13.25 20.0008 12.1873 19.5631 11.312 18.6878C10.4367 17.8125 9.99934 16.7501 10 15.5008C10 14.2508 10.4377 13.1881 11.313 12.3128C12.1883 11.4375 13.2507 11.0001 14.5 11.0008C15.75 11.0008 16.8127 11.4385 17.688 12.3138C18.5633 13.1891 19.0007 14.2515 19 15.5008C19 16.7508 18.5623 17.8135 17.687 18.6888C16.8117 19.5641 15.7493 20.0015 14.5 20.0008ZM3.46021e-06 18.5008V12.5008C3.46021e-06 12.2175 0.0960036 11.9798 0.288004 11.7878C0.480004 11.5958 0.717337 11.5001 1 11.5008H7C7.28334 11.5008 7.521 11.5968 7.713 11.7888C7.905 11.9808 8.00067 12.2181 8 12.5008V18.5008C8 18.7841 7.904 19.0218 7.712 19.2138C7.52 19.4058 7.28267 19.5015 7 19.5008H1C0.71667 19.5008 0.479003 19.4048 0.287003 19.2128C0.0950034 19.0208 -0.000663207 18.7835 3.46021e-06 18.5008Z"
+                      fill="#0D98FE"
+                    />
+                  </svg>
+                  <h5 className=" text-[#595959]">Product Review</h5>
+                </div>
+
+                <div className="flex items-center gap-2 text-xs">
+                <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      clipRule="evenodd"
+                      d="M9 0.0585938C6.74566 0.0585938 4.58365 0.954127 2.98959 2.54819C1.39553 4.14224 0.5 6.30425 0.5 8.55859C0.5 10.8129 1.39553 12.9749 2.98959 14.569C4.58365 16.1631 6.74566 17.0586 9 17.0586C11.2543 17.0586 13.4163 16.1631 15.0104 14.569C16.6045 12.9749 17.5 10.8129 17.5 8.55859C17.5 6.30425 16.6045 4.14224 15.0104 2.54819C13.4163 0.954127 11.2543 0.0585938 9 0.0585938ZM13.99 3.76959C14.063 3.67338 14.0988 3.55398 14.0906 3.43346C14.0824 3.31294 14.0309 3.19945 13.9456 3.11397C13.8602 3.0285 13.7468 2.97681 13.6263 2.96847C13.5058 2.96013 13.3863 2.99569 13.29 3.06859L10.115 5.53659L8.04 7.01959C7.87027 7.14053 7.72895 7.297 7.62586 7.47813C7.52277 7.65925 7.4604 7.86066 7.44309 8.06835C7.42578 8.27603 7.45395 8.48499 7.52563 8.68068C7.59731 8.87637 7.71078 9.05408 7.85814 9.20145C8.00551 9.34881 8.18322 9.46228 8.37891 9.53397C8.5746 9.60565 8.78356 9.63381 8.99124 9.6165C9.19893 9.59919 9.40034 9.53682 9.58147 9.43373C9.76259 9.33065 9.91906 9.18932 10.04 9.01959L11.522 6.94359L13.99 3.76959Z"
+                      fill="#0D98FE"
+                    />
+                  </svg>
+                  <h5 className="">1-3 Weeks</h5>
+                </div>
+
+                <div className="flex items-center gap-2 text-xs">
+                <svg width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 7C14 6.08075 13.8189 5.17049 13.4672 4.32122C13.1154 3.47194 12.5998 2.70026 11.9497 2.05025C11.2997 1.40024 10.5281 0.884626 9.67878 0.532843C8.8295 0.18106 7.91925 0 7 0C6.08075 0 5.17049 0.18106 4.32122 0.532843C3.47194 0.884626 2.70026 1.40024 2.05025 2.05025C1.40024 2.70026 0.884626 3.47194 0.532843 4.32122C0.18106 5.17049 -1.36979e-08 6.08075 0 7C0 8.387 0.409 9.677 1.105 10.765H1.097L7 20L12.903 10.765H12.896C13.6169 9.64158 14.0001 8.33481 14 7ZM7 10C6.20435 10 5.44129 9.68393 4.87868 9.12132C4.31607 8.55871 4 7.79565 4 7C4 6.20435 4.31607 5.44129 4.87868 4.87868C5.44129 4.31607 6.20435 4 7 4C7.79565 4 8.55871 4.31607 9.12132 4.87868C9.68393 5.44129 10 6.20435 10 7C10 7.79565 9.68393 8.55871 9.12132 9.12132C8.55871 9.68393 7.79565 10 7 10Z" fill="#0D98FE"/>
+              </svg>
+              <h5>Lagos, Nigeria</h5>
+                </div>
+
+                </div>
+                  </div>
+                </div>
+
+               
+              </div>
+            </div>
+
+      <div className="p-5 text-primary flex gap-10 flex-col">
+      <div>
+      <h5 className="font-bold py-5">Campaign Goals and Objectives </h5>
+      <p>
+      Increase brand awareness and trust in TechGurus latest tech products. Drive website traffic and boost sales by providing detailed insights into the features and benefits of each product. Sponsored posts with affiliate links for additional commission.
+      Enim nulla cursus non mauris vulputate amet tellus amet dui. Enim vel risus vel tincidunt interdum 
       </p>
+      </div>
+
+      <ul className="px-6">
+        {
+          list.map((item, index)=>(
+            <li className="list-disc" key={index}>{item}</li>
+          ))
+        }
+      </ul>
+
+      <p>
+      Arcu eu scelerisque aliquam lorem et sed est nulla diam. In sagittis mauris cras sit a tellus nulla libero felis.
+      In nisl tellus vitae in velit etiam rhoncus. Euismod purus massa mollis lobortis. Gravida integer id malesuadam pulvinar arcu eleifend metus odio vulputate enim justo. Proin proin viverra tortor lectus id et eu. Sagittis mattis quis vulputate massa volutpat integer nec. 
+      </p>
+
+      </div>
+
+      <div className="p-5 text-primary">
+      <h5 className="pb-3 font-bold">Target Audience</h5>
+
+      <ul className="px-6">
+        {
+          targetlist?.map((item, index)=>(
+            <li className="list-disc" key={index}>{item}</li>
+          ))
+        }
+      </ul>
+      </div>
+
+      <div className="p-5 text-primary">
+      <h5 className="pb-3 font-bold">Campaign Deliverables</h5>
+
+      <ul className="px-6">
+        {
+          deliverables?.map((item, index)=>(
+            <li className="list-disc" key={index}>{item}</li>
+          ))
+        }
+      </ul>
+      </div>
+
+      <div className="p-5 text-primary">
+      <h5 className="pb-3 font-bold">Campaign Channels</h5>
+
+      <div className="flex flex-row gap-5 items-center">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.3708 0.665703C16.3438 0.661969 17.3167 0.671748 18.2895 0.695036L18.5481 0.70437C18.8468 0.715036 19.1415 0.72837 19.4975 0.74437C20.9161 0.811036 21.8841 1.03504 22.7335 1.36437C23.6135 1.70304 24.3548 2.1617 25.0961 2.90304C25.774 3.56918 26.2986 4.37496 26.6335 5.26437C26.9628 6.1137 27.1868 7.08304 27.2535 8.5017C27.2695 8.85637 27.2828 9.15237 27.2935 9.45104L27.3015 9.7097C27.3251 10.682 27.3354 11.6545 27.3321 12.627L27.3335 13.6217V15.3684C27.3367 16.3414 27.3265 17.3143 27.3028 18.287L27.2948 18.5457C27.2841 18.8444 27.2708 19.139 27.2548 19.495C27.1881 20.9137 26.9615 21.8817 26.6335 22.731C26.2997 23.6214 25.7749 24.4278 25.0961 25.0937C24.4294 25.7715 23.6232 26.296 22.7335 26.631C21.8841 26.9604 20.9161 27.1844 19.4975 27.251C19.1415 27.267 18.8468 27.2804 18.5481 27.291L18.2895 27.299C17.3168 27.3227 16.3438 27.333 15.3708 27.3297L14.3761 27.331H12.6308C11.6578 27.3343 10.6848 27.3241 9.71212 27.3004L9.45345 27.2924C9.13693 27.2809 8.82048 27.2676 8.50412 27.2524C7.08545 27.1857 6.11745 26.959 5.26678 26.631C4.37703 26.2968 3.5711 25.7721 2.90545 25.0937C2.22685 24.4274 1.70175 23.6211 1.36679 22.731C1.03745 21.8817 0.813452 20.9137 0.746785 19.495C0.731935 19.1787 0.718602 18.8622 0.706785 18.5457L0.700118 18.287C0.675537 17.3143 0.664424 16.3414 0.666785 15.3684V12.627C0.663064 11.6545 0.672842 10.682 0.696118 9.7097L0.705452 9.45104C0.716118 9.15237 0.729452 8.85637 0.745452 8.5017C0.812118 7.0817 1.03612 6.11504 1.36545 5.26437C1.70062 4.37453 2.22674 3.56896 2.90679 2.90437C3.57198 2.22537 4.3774 1.6998 5.26678 1.36437C6.11745 1.03504 7.08412 0.811036 8.50412 0.74437L9.45345 0.70437L9.71212 0.697703C10.6844 0.673134 11.6569 0.662021 12.6295 0.66437L15.3708 0.665703ZM14.0001 7.33237C13.1168 7.31988 12.2398 7.48307 11.4201 7.81246C10.6004 8.14185 9.85431 8.63087 9.22525 9.25111C8.59618 9.87134 8.09665 10.6104 7.7557 11.4254C7.41475 12.2404 7.23917 13.115 7.23917 13.9984C7.23917 14.8818 7.41475 15.7564 7.7557 16.5714C8.09665 17.3863 8.59618 18.1254 9.22525 18.7456C9.85431 19.3659 10.6004 19.8549 11.4201 20.1843C12.2398 20.5137 13.1168 20.6769 14.0001 20.6644C15.7682 20.6644 17.4639 19.962 18.7142 18.7117C19.9644 17.4615 20.6668 15.7658 20.6668 13.9977C20.6668 12.2296 19.9644 10.5339 18.7142 9.28366C17.4639 8.03341 15.7682 7.33237 14.0001 7.33237ZM14.0001 9.99904C14.5315 9.98925 15.0594 10.0854 15.5532 10.282C16.0469 10.4785 16.4966 10.7715 16.8758 11.1438C17.2551 11.516 17.5564 11.9601 17.762 12.4502C17.9677 12.9402 18.0737 13.4663 18.0738 13.9977C18.0739 14.5291 17.9681 15.0552 17.7626 15.5453C17.557 16.0354 17.2559 16.4796 16.8768 16.852C16.4976 17.2244 16.0481 17.5175 15.5544 17.7142C15.0607 17.911 14.5328 18.0073 14.0015 17.9977C12.9406 17.9977 11.9232 17.5763 11.173 16.8261C10.4229 16.076 10.0015 15.0586 10.0015 13.9977C10.0015 12.9368 10.4229 11.9194 11.173 11.1693C11.9232 10.4191 12.9406 9.9977 14.0015 9.9977L14.0001 9.99904ZM21.0001 5.33237C20.57 5.34959 20.1632 5.53257 19.8649 5.843C19.5667 6.15343 19.4001 6.56722 19.4001 6.9977C19.4001 7.42819 19.5667 7.84198 19.8649 8.15241C20.1632 8.46284 20.57 8.64582 21.0001 8.66304C21.4421 8.66304 21.8661 8.48744 22.1786 8.17488C22.4912 7.86232 22.6668 7.4384 22.6668 6.99637C22.6668 6.55434 22.4912 6.13042 22.1786 5.81786C21.8661 5.5053 21.4421 5.3297 21.0001 5.3297V5.33237Z" fill="#053559"/>
+</svg>
+
+<svg width="22" height="24" viewBox="0 0 22 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.1333 3.76C16.2219 2.7195 15.7196 1.38324 15.72 0H11.6V16.5333C11.5682 17.428 11.1905 18.2755 10.5463 18.8973C9.90218 19.519 9.04189 19.8665 8.14663 19.8667C6.2533 19.8667 4.67996 18.32 4.67996 16.4C4.67996 14.1067 6.8933 12.3867 9.1733 13.0933V8.88C4.5733 8.26667 0.546631 11.84 0.546631 16.4C0.546631 20.84 4.22663 24 8.1333 24C12.32 24 15.72 20.6 15.72 16.4V8.01333C17.3906 9.21313 19.3964 9.85686 21.4533 9.85333V5.73333C21.4533 5.73333 18.9466 5.85333 17.1333 3.76Z" fill="#053559"/>
+</svg>
+
+<svg width="30" height="22" viewBox="0 0 30 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M29.6674 7.9486C29.7333 6.04014 29.3159 4.14595 28.454 2.44193C27.8692 1.74273 27.0576 1.27088 26.1607 1.1086C22.4507 0.771965 18.7254 0.633991 15.0007 0.695265C11.2895 0.63121 7.57763 0.764732 3.88069 1.09527C3.14978 1.22822 2.47338 1.57105 1.93402 2.08193C0.73402 3.1886 0.600687 5.08193 0.467353 6.68193C0.273903 9.55868 0.273903 12.4452 0.467353 15.3219C0.505927 16.2225 0.640012 17.1164 0.867353 17.9886C1.02812 18.662 1.35338 19.2851 1.81402 19.8019C2.35704 20.3399 3.0492 20.7022 3.80069 20.8419C6.67524 21.1968 9.57164 21.3438 12.4674 21.2819C17.134 21.3486 21.2274 21.2819 26.0674 20.9086C26.8373 20.7775 27.5489 20.4147 28.1074 19.8686C28.4806 19.4952 28.7595 19.0381 28.9207 18.5353C29.3975 17.0721 29.6317 15.5407 29.614 14.0019C29.6674 13.2553 29.6674 8.7486 29.6674 7.9486ZM11.9874 14.8019V6.5486L19.8807 10.6953C17.6674 11.9219 14.7474 13.3086 11.9874 14.8019Z" fill="#053559"/>
+</svg>
+
+<svg width="28" height="22" viewBox="0 0 28 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.3327 2.73361C26.3305 3.16841 25.2706 3.45583 24.186 3.58695C25.3302 2.90337 26.1877 1.82799 26.5993 0.560279C25.5241 1.20036 24.347 1.65134 23.1193 1.89361C22.2987 1.00371 21.206 0.411341 20.0124 0.209415C18.8189 0.00748825 17.5921 0.207424 16.5244 0.777865C15.4567 1.34831 14.6086 2.25699 14.113 3.36139C13.6174 4.4658 13.5024 5.70347 13.786 6.88028C11.6119 6.77031 9.48527 6.20422 7.54422 5.21876C5.60317 4.23331 3.89114 2.85054 2.51935 1.16028C2.0382 2.0005 1.78537 2.95204 1.78602 3.92028C1.78431 4.81946 2.00497 5.7051 2.42836 6.49836C2.85174 7.29163 3.46471 7.96789 4.21268 8.46695C3.34332 8.44329 2.49253 8.21001 1.73268 7.78695V7.85361C1.7392 9.11347 2.18067 10.3324 2.98243 11.3042C3.7842 12.2761 4.89702 12.9411 6.13268 13.1869C5.65702 13.3317 5.16318 13.408 4.66602 13.4136C4.32187 13.4096 3.97858 13.3784 3.63935 13.3203C3.99123 14.404 4.67218 15.3511 5.58745 16.0298C6.50272 16.7085 7.60678 17.085 8.74602 17.1069C6.82229 18.6206 4.44719 19.4468 1.99935 19.4536C1.55366 19.4551 1.10833 19.4284 0.666016 19.3736C3.16525 20.9873 6.07777 21.8439 9.05268 21.8403C11.1056 21.8616 13.1422 21.4736 15.0435 20.6991C16.9448 19.9245 18.6727 18.7788 20.1263 17.3289C21.5799 15.8791 22.73 14.1541 23.5094 12.2548C24.2889 10.3555 24.6821 8.31992 24.666 6.26695V5.56028C25.7123 4.78003 26.6146 3.82351 27.3327 2.73361Z" fill="#053559"/>
+</svg>
+
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.1996 1.60156H4.79961C3.03961 1.60156 1.59961 3.04156 1.59961 4.80156V27.2016C1.59961 28.9632 3.03961 30.4016 4.79961 30.4016H15.9996V19.2016H12.7996V15.2416H15.9996V11.9616C15.9996 8.49916 17.9388 6.06716 22.0252 6.06716L24.91 6.07036V10.2384H22.9948C21.4044 10.2384 20.7996 11.432 20.7996 12.5392V15.2432H24.9084L23.9996 19.2016H20.7996V30.4016H27.1996C28.9596 30.4016 30.3996 28.9632 30.3996 27.2016V4.80156C30.3996 3.04156 28.9596 1.60156 27.1996 1.60156Z" fill="#053559"/>
+</svg>
+
+      </div>
+      </div>
+      <Button onClick={onClick} className="lg:w-[17.7vw] w-full mt-10 mx-auto">Publish Campaign</Button>
     </div>
-
- 
-    
-
-    <Button onClick={onClick}>Publish Campaign</Button>
   </div>
   );
-};
+}
 
 export default PreviewDetails;

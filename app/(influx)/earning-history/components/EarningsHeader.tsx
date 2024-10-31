@@ -9,9 +9,9 @@ import ExportButton from "./ExportButton";
 
 export default function EarningsHeader() {
   return (
-    <div>
-      <header className="hidden justify-between minDesktop:flex">
-        <h3 className="page-header text-[31px] font-medium text-primary">
+    <div className="overflow-x-hidden">
+      <header className="hidden justify-between minDesktop:flex overflow-x-hidden">
+        <h3 className="page-header text-[18px] font-medium text-primary">
           History
         </h3>
         <SearchBar />
@@ -21,7 +21,7 @@ export default function EarningsHeader() {
       </header>
 
       {/* Mobile Header */}
-      <header className="pr-1">
+      <header className="pr-1 overflow-x-hidden">
         <div className="flex justify-between minDesktop:hidden">
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Earning History</h3>
