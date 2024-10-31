@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import React from "react";
 
 import { motion } from "framer-motion";
 
@@ -100,15 +99,15 @@ export default function HeroSection() {
           <InstagramIconColored />
         </StatsCard>
       </div>
-      <div className="hero-header relative lg:mx-auto flex w-full flex-col items-center justify-center gap-4">
-        <p className="rounded-full bg-[#E7F5FF] px-4 py-2 lg:mt-0 mt-4 text-center text-[14px] font-semibold text-primary shadow minDesktop:px-6 minDesktop:text-[16px]">
+      <div className="hero-header relative mx-auto flex w-full flex-col items-center justify-center gap-4">
+        <p className="mt-4 rounded-full bg-[#E7F5FF] px-4 py-2 text-center text-[14px] font-semibold text-primary shadow lg:mt-0 minDesktop:px-6 minDesktop:text-[16px]">
           Micro-Influx: Connect, Collaborate, Influence
         </p>
-        <h1 className="text-center lg:text-[2.5vw] text-[1.875vw] lg:leading-[57.6px] leading-[43.2px] font-medium text-primary fold:text-[35px] midDesktop:text-[48px]">
+        <h1 className="text-center text-[1.875vw] font-medium leading-[43.2px] text-primary lg:text-[2.5vw] lg:leading-[57.6px] fold:text-[35px] midDesktop:text-[48px]">
           Your Gateway to Influencer <br className="hidden minDesktop:block" />{" "}
           Marketing Success
         </h1>
-        <p className="text-center text-[#595959] minDesktop:text-xl lg:text-[16px] text-[14px] lg:leading-[25.6px] leading-[22.4px]">
+        <p className="text-center text-[14px] leading-[22.4px] text-[#595959] lg:text-[16px] lg:leading-[25.6px] minDesktop:text-xl">
           Discover a world of possibilities with Micro-Influx, where influencers
           and brands come together for seamless collaborations and impactful
           marketing campaigns.
@@ -129,7 +128,7 @@ const HeroMan = () => {
           <path d="M255.916 80.9025C278.896 88.1567 303.44 84.0248 326.896 89.5539C353.565 95.8404 377.358 108.792 403.853 115.775C455.548 129.401 532.067 104.22 558.608 150.628C581.887 191.331 500.156 227.51 494.367 274.041C488.735 319.312 563.178 377.765 526.908 405.436C479.807 441.371 411.476 374.971 352.668 382.147C326.834 385.299 314.035 415.769 295.182 433.711C261.187 466.063 241.636 541.845 195.897 531.345C149.674 520.734 178.711 434.385 146.497 399.58C122.613 373.774 66.6012 398.732 46.4724 369.9C27.109 342.166 46.1964 302.355 56.0217 269.988C64.2226 242.972 104.512 225.518 98.6869 197.892C84.7807 131.941 -20.9335 84.6249 3.70844 21.89C23.2715 -27.9149 109.619 25.2236 161.721 37.4147C195.767 45.3808 222.573 70.3774 255.916 80.9025Z" />
         </clipPath>
       </svg>
-      
+
       <div className="bg"></div>
       <div className="image relative h-[100%] w-[100%]">
         <Image
