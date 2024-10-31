@@ -61,11 +61,11 @@ function TargetAudienceForm({ onClick }: TargetAudienceFormProps) {
       </div>
       <div className="mb-6 mt-6 flex flex-col gap-4 md:flex-row">
         
-        <div className="flex flex-row items-center justify-between gap-3 md:gap-6 lg:gap-12">
+        <div className="flex lg:flex-row flex-col items-center justify-between gap-3 md:gap-6 lg:gap-12">
 
-        <InputField label="Campaign Budget *" placeholder="Enter your budget" />
+        <InputField label="Campaign Budget *" placeholder="Enter your budget" className="w-full" />
 
-          <div className="flex lg:flex-row flex-col lg:gap-2 gap-1 lg:mt-0 mt-5">
+          <div className="flex lg:gap-2 gap-1 lg:mt-0 mt-5">
             <RadioButton
               name="campaignBudget"
               label="Per Influencer"

@@ -28,19 +28,19 @@ export default function ClientsReviewSection() {
   };
 
   return (
-    <div className="">
+    <div className="relative">
       <Image
-        src="/images/.png"
+        src="/images/clientsReview.png"
         width={393}
         height={247}
         alt="Clients Review design"
         className="absolute -top-56 -ml-10 hidden minDesktop:block"
       />
-      <div className="mx-auto lg:mt-16 mt-4 text-center">
+      <div className="relative mx-auto lg:mt-16 mt-4 text-center">
         <h4 className="mb-4 lg:text-3xl text-[24px] font-medium text-primary minDesktop:text-4xl midDesktop:text-5xl">
           Clients Review
         </h4>
-        <p className=" text-[#595959] lg:text-[16px] text-[13.5px]">
+        <p className="lg:w-[28.65vw] w-full lg:relative lg:mx-auto text-[#595959] lg:text-[16px] text-[13.5px]">
           Venenatis praesent lectus mauris turpis consequat. Venenatis mauris
           justo scelerisque donec venenatis volutpat.Venenatis mauris
         </p>
@@ -48,7 +48,7 @@ export default function ClientsReviewSection() {
       <div className="">
         <button
           onClick={handlePrevious}
-          className="absolute top-[50%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
+          className="absolute top-[70%] hidden h-16 w-16 translate-y-[-50%] items-center justify-center rounded-full shadow-md minDesktop:flex"
         >
           {backArrow()}
         </button>

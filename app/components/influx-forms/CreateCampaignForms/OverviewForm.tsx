@@ -56,7 +56,7 @@ function OverviewForm({ onClick }: OverviewFormProps) {
         ) : (
           <>
             <UploadIcon  />
-            <p className="text-sm text-[#595959]mt-6">
+            <p className="text-sm text-[#595959] mt-6">
               <span className="text-[#053559] text-[16px] font-semibold">Click to upload</span> or drag and drop
             </p>
             <p className="text-[16px] text-[#595959] mt-6">SVG, PNG, JPG or GIF (maximum of 5MB)</p>
