@@ -28,7 +28,7 @@ export default function EarningsItemMobile({
             >
               {data.title}
             </a>
-            <p className={`bg-white text-[14px] text-[#595959]`}>
+            <p className="bg-white text-[14px] text-[#595959]">
               {status.title}
             </p>
           </div>
