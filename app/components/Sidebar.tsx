@@ -60,7 +60,7 @@ export default function Sidebar() {
             icon: exploresIcon(),
             active: currentPage.startsWith("explore"),
             path: "explore",
-            hasVariant: true,
+            hasVariant: false,
           }
         : null,
     transaction:
