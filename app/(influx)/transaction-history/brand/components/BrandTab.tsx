@@ -58,9 +58,9 @@ export default function BrandTab({ tabs }: TabProps) {
           style={{ width: hrWidth, transform: `translateX(${hrPosition}px)` }}
         />
       </ul>
-      <div className="mt-4 w-full">
-        <div className="hidden grid-cols-5 items-center justify-between gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] minDesktop:grid">
-          <div className="col-span-2 text-base font-normal leading-6 text-primary">
+      <div className="mt-4 w-full bg-white">
+        <div className="hidden lg:flex flex-row items-center  justify-between gap-2 border-b-[2px] rounded-t-2xl px-8 py-4 text-[13px] ">
+          <div className=" text-base font-normal leading-6 text-primary">
             Campaign Title
           </div>
           <div className="text-base font-normal leading-6 text-primary">
@@ -69,7 +69,7 @@ export default function BrandTab({ tabs }: TabProps) {
           <div className="text-base font-normal leading-6 text-primary">
             Status
           </div>
-          <div className="text-base font-normal leading-6 text-primary">
+          <div className="text-base font-normal leading-6 text-primary pr-28">
             Amount
           </div>
         </div>

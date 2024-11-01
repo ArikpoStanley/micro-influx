@@ -1,14 +1,29 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
 
-import SquareButton from "@/components/buttons/OpenMessageBtn";
 import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
 import { CampaignStatuses } from "@/data/appData";
 import { cashIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
+import { CampaignStatusProps } from "@/types";
+
 
 import BrandDetailsItems from "./BrandDetailsItems";
-import BrandStatus from "./BrandStatus";
+
+
+const BrandStatus = ({
+  status,
+}: {
+  status: CampaignStatusProps;
+}) =>{
+  return (
+    <div
+      className={`lg:flex md:flex hidden w-fit items-center justify-between gap-2 rounded-lg px-3 py-2 text-center text-[16px] font-medium minDesktop:text-[16px] ${status.styles}`}
+    >
+      <p>Campaign Completed</p>
+    </div>
+  );
+};
 
 export default function BrandDetailPageHeader({
   campaign,
@@ -22,9 +37,16 @@ export default function BrandDetailPageHeader({
           <BrandStatus
             status={CampaignStatuses[campaign.status.toLowerCase()]}
           />
-          <p className="text-[10px] minDesktop:text-[13px]">
-            Posted {campaign.posted}
+          <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[38%] right-2 bg-white ">
+          <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
+            Show More Details 
           </p>
+          <svg width="16" height="10" viewBox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.25 1.625L8 8.375L14.75 1.625" stroke="#595959" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.25 1.625L8 8.375L14.75 1.625" stroke="black" stroke-opacity="0.2" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
         </div>
       </div>
       <div className="mt-4 flex items-center">
@@ -59,9 +81,9 @@ export default function BrandDetailPageHeader({
       <div className="mt-1 minDesktop:hidden">
         <BrandDetailsItems campaign={campaign} />
       </div>
-      <div className="mt-4 minDesktop:hidden">
+      {/* <div className="mt-4 minDesktop:hidden">
         <SquareButton text="" onClick={() => {}} />
-      </div>
+      </div> */}
     </div>
   );
 }
