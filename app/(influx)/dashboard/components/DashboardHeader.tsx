@@ -1,11 +1,16 @@
-import React from "react";
+"use client";
 
 import { SearchBarMobile } from "@/components/SearchBar";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import Logo from "@/components/logo";
-import { notificationIcon } from "@/helpers/svgs";
+import { hamburgerMenu } from "@/helpers/svgs";
+import { useGlobalStore } from "@/stores/globalStore";
 
 export default function DashboardHeader() {
+  const { showSideNav, setShowSideNav } = useGlobalStore((state) => ({
+    showSideNav: state.showSideNav,
+    setShowSideNav: state.setShowSideNav,
+  }));
   return (
     <div className="">
       <header className="hidden justify-between lg:flex">
@@ -18,7 +23,9 @@ export default function DashboardHeader() {
         <div className="flex justify-between lg:hidden">
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <Logo />
-          <button>{notificationIcon()}</button>
+          <button onClick={() => setShowSideNav("true")}>
+            {hamburgerMenu()}
+          </button>
         </div>
         <SearchBarMobile />
       </header>

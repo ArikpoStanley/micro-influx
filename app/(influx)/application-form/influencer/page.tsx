@@ -1,3 +1,6 @@
+"use client";
+
+import MobileSideNavMenu from "@/(influx)/dashboard/components/MobileSideNavMenu";
 import InfluencerApplicationHeader from "@/components/headers/influencer-application-form-header";
 import InfluencerApplicationForm from "@/components/influx-forms/influencer-application-form";
 import { Heading } from "@/components/texts";
@@ -7,15 +10,21 @@ import {
   tailedBackArrow,
   tailedBackArrowSm,
 } from "@/helpers/svgs";
+import { useGlobalStore } from "@/stores/globalStore";
 import { CampaignProps } from "@/types";
 
 function page() {
+  const { showSideNav, setShowSideNav } = useGlobalStore((state) => ({
+    showSideNav: state.showSideNav,
+    setShowSideNav: state.setShowSideNav,
+  }));
   const campaign = Campaigns.find(
     (campaign: CampaignProps) => campaign.id === 1
   );
   if (!campaign) return null;
   return (
     <>
+      {showSideNav === "true" && <MobileSideNavMenu />}
       <div className="mb-5 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="hidden md:flex">{tailedBackArrow()}</span>
@@ -24,7 +33,9 @@ function page() {
             Application Form
           </Heading>
         </div>
-        <button className="md:hidden">{hamburgerMenu()}</button>
+        <button onClick={() => setShowSideNav("true")} className="md:hidden">
+          {hamburgerMenu()}
+        </button>
       </div>
       <InfluencerApplicationHeader campaign={campaign} userType="brand" />
       <div className="md:shadow-cardShadow mt-4 bg-white px-4 py-4 md:flex md:gap-[100px] md:rounded-2xl md:px-20 md:py-10">

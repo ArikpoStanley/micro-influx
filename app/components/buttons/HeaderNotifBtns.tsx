@@ -24,7 +24,6 @@ export default function HeaderNotifBtns() {
 export function HeaderNotifBtnsMobile() {
   return (
     <div className="flex items-center gap-4">
-      <button>{plusIcon()}</button>
       <button>{notificationIcon()}</button>
     </div>
   );
