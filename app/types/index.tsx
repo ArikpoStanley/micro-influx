@@ -89,6 +89,11 @@ export interface CampaignStatusProps {
   styles: string;
 }
 
+export interface BrandTransactionStatusesProps {
+  title: string;
+  styles: string;
+}
+
 export type Message = {
   sender: string;
   message: string;

@@ -4,7 +4,7 @@ import CampaignChannels from "@/components/CampaignChannels";
 
 export default function EarningsDetailPageBody() {
   return (
-    <div className="mt-4 flex flex-col gap-6 minDesktop:mt-6">
+    <div className="mt-4 flex flex-col gap-6 minDesktop:mt-6 lg:p-3 md:p-3 p-0">
       <div>
         <h6 className="mb-2 font-bold text-primary">
           Campaign Goals and Objective
@@ -16,6 +16,7 @@ export default function EarningsDetailPageBody() {
           posts with affiliate links for additional commission.
         </p>
         <p>
+          
           Enim nulla cursus non mauris vulputate amet tellus amet dui. Enim vel
           risus vel tincidunt interdum{" "}
         </p>

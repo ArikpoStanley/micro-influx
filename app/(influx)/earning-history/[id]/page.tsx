@@ -36,7 +36,7 @@ export default function EarningsDetailPage() {
   return (
     <>
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 ">
           <div className="cursor-pointer minDesktop:hidden" onClick={goBack}>
             {tailedBackArrowSm()}
           </div>
@@ -46,10 +46,10 @@ export default function EarningsDetailPage() {
           >
             {tailedBackArrow()}
           </div>
-          <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
-            {campaign?.status} Campaigns /
+          <h4 className="lg:text-2xl text-[16px] items-center font-medium text-primary minDesktop:block">
+            Earning History /
           </h4>
-          <span className="text-lg font-normal">{campaign?.title}</span>
+          <span className="lg:block hidden text-[25px] text-[#999999] font-normal "> {campaign?.title}</span>
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
         {campaign?.status.toLowerCase() === "ongoing" && (
@@ -63,7 +63,7 @@ export default function EarningsDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <EarningsReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg">
+          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg bg-white">
             <EarningsDetailPageHeader campaign={campaign} />
             <EarningsDetailPageBody />
           </div>
