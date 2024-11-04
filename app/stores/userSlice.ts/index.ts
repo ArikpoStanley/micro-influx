@@ -23,14 +23,14 @@ export type UserStore = UserState & UserActions;
 
 export const useUserStore = create<UserStore>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       userType: null,
       email: null,
       error: null,
       isLoading: false,
       isAuthenticated: false,
 
-      login: async (email: string, password: string) => {
+      login: async (email: string) => {
         try {
           set({ isLoading: true, error: null });
 

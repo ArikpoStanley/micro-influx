@@ -14,6 +14,7 @@ export function useAuth() {
     if (!isAuthenticated) {
       router.replace(ROUTES.LOGIN);
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isAuthenticated]);
 
   return {
