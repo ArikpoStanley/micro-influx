@@ -59,8 +59,8 @@ export default function Sidebar() {
             name: "Explore",
             icon: exploresIcon(),
             active: currentPage.startsWith("explore"),
-            path: "explore",
-            hasVariant: false,
+            path: "/explore",
+            hasVariant: true,
           }
         : null,
     transaction:
@@ -69,14 +69,14 @@ export default function Sidebar() {
             name: "Transaction History",
             icon: earningIcon(),
             active: currentPage.startsWith("transaction-history"),
-            path: "transaction-history",
+            path: "/transaction-history",
             hasVariant: true,
           }
         : {
             name: "Earning History",
             icon: earningIcon(),
             active: currentPage.startsWith("transaction-history"),
-            path: "transaction-history",
+            path: "/transaction-history",
             hasVariant: true,
           },
     settings: {
