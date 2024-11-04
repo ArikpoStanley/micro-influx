@@ -9,7 +9,7 @@ import {
   OverviewForm,
   ScopeForm,
   TargetAudienceForm,
-  PreviewDetails
+  PreviewDetails,
 } from "@/components/influx-forms/CreateCampaignForms";
 import { Heading } from "@/components/texts";
 
@@ -20,7 +20,7 @@ type FormType =
   | "scope"
   | "deliverables"
   | "targetAudience"
-  | "previewDetails"
+  | "previewDetails";
 
 // Define the CampaignForm type
 type CampaignForm = {
@@ -95,64 +95,71 @@ function CreateCampaign() {
       </div>
 
       {/* Body */}
-      <div className="md:shadow-cardShadow mt-4 bg-white p-5 md:flex md:rounded-2xl md:py-10 flex flex-row justify-center gap-0 md:gap-[4.3vw] lg:gap-[8.3vw]">
-        <div className="hidden md:flex md:flex-col">
-          {createCampaignForms.map((createCampaignForm, idx) => (
-            <div key={idx} className="mb-8 flex items-center gap-4">
-              <span
-                className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker  ${
-                  idx < currentIndex ? "bg-[#053559]" : ""
-                } ${idx === currentIndex ? "bg-white" : ""}`} // Change background to white if current form
-              >
-                {idx === currentIndex ? (
-                  // Render edit SVG for current form
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                  >
-                    <path
-                      d="M4 20.0001V17.4801L17.875 3.58008L20.415 6.14308L6.52 20.0001H4ZM17.504 7.58808L19 6.11208L17.888 5.00008L16.412 6.49608L17.504 7.58808Z"
-                      fill="#053559"
-                    />
-                  </svg>
-                ) : idx < currentIndex ? (
-                  // Render checkmark SVG for completed forms
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <rect width="24" height="24" fill="#053559" />
-                    <path
-                      d="M4.125 13.125L9.375 18.375L19.875 7.125"
-                      stroke="white"
-                      strokeWidth="2.25"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                ) : (
-                  // Render form number for incomplete forms
-                  createCampaignForm.number
-                )}
-              </span>
+      <div
+        className={`mt-4 md:rounded-2xl flex justify-center bg-white  ${
+          form === "previewDetails" ? "w-full  " : "md:shadow-cardShadow flex-row gap-0 md:gap-[4.3vw] lg:gap-[8.3vw] mt-4 md:py-10 p-10"
+        }`}
+      >
+        {/* Left side list of forms */}
+        {form !== "previewDetails" && (
+          <div className="hidden md:flex md:flex-col">
+            {createCampaignForms.map((createCampaignForm, idx) => (
+              <div key={idx} className="mb-8 flex items-center gap-4">
+                <span
+                  className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker ${
+                    idx < currentIndex ? "bg-[#053559]" : ""
+                  } ${idx === currentIndex ? "bg-white" : ""}`}
+                >
+                  {idx === currentIndex ? (
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                    >
+                      <path
+                        d="M4 20.0001V17.4801L17.875 3.58008L20.415 6.14308L6.52 20.0001H4ZM17.504 7.58808L19 6.11208L17.888 5.00008L16.412 6.49608L17.504 7.58808Z"
+                        fill="#053559"
+                      />
+                    </svg>
+                  ) : idx < currentIndex ? (
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="24" height="24" fill="#053559" />
+                      <path
+                        d="M4.125 13.125L9.375 18.375L19.875 7.125"
+                        stroke="white"
+                        strokeWidth="2.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                  ) : (
+                    createCampaignForm.number
+                  )}
+                </span>
 
-              <p
-                className={`${
-                  idx === currentIndex ? "text-blueDarker" : "text-whiteDark"
-                } text-[16px] font-medium`}
-              >
-                {createCampaignForm.name}
-              </p>
-            </div>
-          ))}
+                <p
+                  className={`${
+                    idx === currentIndex ? "text-blueDarker" : "text-whiteDark"
+                  } text-[16px] font-medium`}
+                >
+                  {createCampaignForm.name}
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
+        {/* Form Section */}
+        <div className={form === "previewDetails" ? "w-full" : ""}>
+          {formComponents[form]}
         </div>
-        <form>{formComponents[form]}</form>
       </div>
     </main>
   );

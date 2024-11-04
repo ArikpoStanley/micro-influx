@@ -45,7 +45,7 @@ function DescriptionForm({ onClick }: DescriptionFormProps) {
         />
       </div>
       <Badge className="mb-10 text-start text-sm font-medium" icon={<BulbIcon />}>
-        For the best results, add 3-5 skillscategory
+        For the best results, add 3-5 skills
       </Badge>
       <div className="flex gap-4">
         <Button onClick={onClick} variant="white">

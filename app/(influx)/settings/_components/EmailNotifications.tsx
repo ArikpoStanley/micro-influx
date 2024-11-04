@@ -54,11 +54,11 @@ const notifications = [
 ];
 
 const EmailNotifications = () => {
-  function onChange(index: number, checked: boolean) {
-    console.log(
-      `Notification ${notifications[index].title} is now ${checked ? "enabled" : "disabled"}`
-    );
-  }
+  // function onChange(index: number, checked: boolean) {
+  //   console.log(
+  //     `Notification ${notifications[index].title} is now ${checked ? "enabled" : "disabled"}`
+  //   );
+  // }
 
   return (
     <div>
