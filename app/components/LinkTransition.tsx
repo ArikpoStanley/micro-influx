@@ -2,7 +2,7 @@
 
 import Link, { LinkProps } from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import React, { ReactNode } from "react";
+import { ReactNode } from "react";
 
 interface TransitionLinkProps extends LinkProps {
   children: ReactNode;
@@ -20,6 +20,7 @@ const LinkTransition = ({
   const handleClick = (e: unknown) => {
     if (pathName === href) return;
     if (!document.startViewTransition) {
+      router.push(href);
       return;
     } else {
       if (e instanceof MouseEvent) {

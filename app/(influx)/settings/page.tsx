@@ -8,6 +8,8 @@ import { MdManageAccounts } from "react-icons/md";
 
 import { Heading } from "@/components/texts";
 
+import EmailNotifications from "./_components/EmailNotifications";
+
 function Page() {
   const [leftOpenIndex, setLeftOpenIndex] = useState<number | null>(null);
   const [rightOpenIndex, setRightOpenIndex] = useState<number | null>(null);
@@ -133,16 +135,18 @@ function Page() {
               className={`transform text-blueDarker transition-transform ${rightOpenIndex === 1 ? "rotate-90" : "rotate-0"}`}
             />
           </div>
+
           <div
             style={{
-              maxHeight: rightOpenIndex === 1 ? "100px" : "0",
+              maxHeight: rightOpenIndex === 1 ? "1124px" : "0",
               overflow: "hidden",
               transition: "max-height 0.3s ease, opacity 0.3s ease",
             }}
           >
-            <p className="text-base font-normal text-whiteDark">
+            <EmailNotifications />
+            {/* <p className="text-base font-normal text-whiteDark">
               Email notification preferences content goes here.
-            </p>
+            </p> */}
           </div>
 
           <div

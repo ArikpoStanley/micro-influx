@@ -1,15 +1,18 @@
-import React from "react";
+"use client";
 
-import { useGlobalStore } from "@/stores/globalStore";
+import { useUserStore } from "@/stores/userSlice.ts";
 
 import { SideButtonProps } from "../types";
 import LinkTransition from "./LinkTransition";
 
 export default function SideBarBtn({ option }: { option: SideButtonProps }) {
-  const userType = useGlobalStore((state) => state.userType);
+  // const userType = useGlobalStore((state) => state.userType);
+  const userType = useUserStore((state) => state.userType);
+
   const optionPath = option.hasVariant
     ? `${option.path}/${userType}`
     : option.path;
+
   return (
     <LinkTransition
       href={optionPath}
