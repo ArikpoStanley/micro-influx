@@ -2,15 +2,16 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import React from "react";
 
 import { isRequiredPage } from "@/helpers";
+import { useUserStore } from "@/stores/userSlice.ts";
 
 import { CampaignShortcuts } from "../data/dummyDatas";
 import {
   campaignIcon,
   dropDownIcon,
   earningIcon,
+  exploresIcon,
   homeIcon,
   messagesIcon,
   progressIcon,
@@ -26,19 +27,14 @@ export default function Sidebar() {
   const pathName = usePathname();
   const currentPage = pathName.substring(1);
 
-  const SidebarOptions: Record<string, SideButtonProps> = {
+  const userType = useUserStore((state) => state.userType);
+
+  const SidebarOptions: Record<string, SideButtonProps | null> = {
     dashboard: {
       name: "Dashboard",
       icon: homeIcon(),
       active: currentPage.startsWith("dashboard"),
       path: "/dashboard",
-      hasVariant: true,
-    },
-    explore: {
-      name: "Explore",
-      icon: homeIcon(),
-      active: currentPage.startsWith("explore"),
-      path: "explore",
       hasVariant: true,
     },
     campaigns: {
@@ -57,22 +53,32 @@ export default function Sidebar() {
       path: "/messages",
       hasVariant: false,
     },
-    earning: {
-      name: "Earning History",
-      icon: earningIcon(),
-      active:
-        currentPage === "earning-history" ||
-        isRequiredPage(pathName, "/earning-history"),
-      path: "/earning-history",
-      hasVariant: false,
-    },
-    transaction: {
-      name: "Transaction History",
-      icon: earningIcon(),
-      active: currentPage.startsWith("transaction-history"),
-      path: "/transaction-history",
-      hasVariant: true,
-    },
+    explore:
+      userType === "brand"
+        ? {
+            name: "Explore",
+            icon: exploresIcon(),
+            active: currentPage.startsWith("explore"),
+            path: "/explore",
+            hasVariant: true,
+          }
+        : null,
+    transaction:
+      userType === "brand"
+        ? {
+            name: "Transaction History",
+            icon: earningIcon(),
+            active: currentPage.startsWith("transaction-history"),
+            path: "/transaction-history",
+            hasVariant: true,
+          }
+        : {
+            name: "Earning History",
+            icon: earningIcon(),
+            active: currentPage.startsWith("transaction-history"),
+            path: "/transaction-history",
+            hasVariant: true,
+          },
     settings: {
       name: "Settings",
       icon: settingsIcon(),
@@ -112,9 +118,11 @@ export default function Sidebar() {
 
       {/* Pages */}
       <div className="mt-6">
-        {Object.values(SidebarOptions).map((option, idx) => (
-          <SideBarBtn option={option} key={idx} />
-        ))}
+        {Object.values(SidebarOptions)
+          .filter((option): option is SideButtonProps => option !== null)
+          .map((option, idx) => (
+            <SideBarBtn option={option} key={idx} />
+          ))}
       </div>
 
       {/* Profile Information */}
