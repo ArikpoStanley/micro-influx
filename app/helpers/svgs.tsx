@@ -1673,8 +1673,6 @@ export function ShiningBulb() {
     </svg>
   );
 }
-<<<<<<< HEAD
-
 
 export function EscrowStatusIcon() {
   return (
@@ -1692,13 +1690,3 @@ export function InProgressIcon() {
   );
 }
 
-
-
-
-
-
-
-
-
-=======
->>>>>>> 7d383ad5ee0490f30e1090bcc64dd752d9be84d4
