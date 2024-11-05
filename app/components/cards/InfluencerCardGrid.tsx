@@ -25,6 +25,7 @@ function InfluencerCardGrid() {
             alt={"the"}
             src={"/images/campaign3.png"}
           />
+          
           <div>
             <p className="text-xl font-bold text-blueDarker">Influencer Name</p>
 
