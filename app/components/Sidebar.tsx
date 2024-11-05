@@ -34,6 +34,13 @@ export default function Sidebar() {
       path: "/dashboard",
       hasVariant: true,
     },
+    explore: {
+      name: "Explore",
+      icon: homeIcon(),
+      active: currentPage.startsWith("explore"),
+      path: "explore",
+      hasVariant: true,
+    },
     campaigns: {
       name: "Campaigns",
       icon: campaignIcon(),
