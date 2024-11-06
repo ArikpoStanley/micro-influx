@@ -18,7 +18,7 @@ export default function EarningsItemMobile({
   return (
     <div className="flex flex-col items-center justify-between border-b py-5 minDesktop:hidden">
       <div className="w-full flex justify-between">
-        <div className="flex gap-2">
+        <div className="flex gap-2 items-center">
           <Image height={64} width={64} src={data.image} alt={data.title} />
 
           <div>

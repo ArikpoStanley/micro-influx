@@ -172,17 +172,18 @@ export const CampaignStatuses: { [key: string]: CampaignStatusProps } = {
 };
 
 export const BrandTransactionStatuses: { [key: string]: CampaignStatusProps } = {
-  ongoing: { title: "Ongoing Campaign", styles: "bg-blueLight text-primary" },
-  paid: { title: "Paid out", styles: "bg-blueish text-primary" },
+  ongoing: { title: "Paid Out", styles: "bg-blueLight text-primary" },
+  // completed: { title: "Paid Out", styles: "bg-blueish text-primary" },
+  completed: { title: "Completed", styles: "bg-blueish text-primary" },
   approved: {
-    title: "Approved Campaign",
-    styles: "bg-[#EAF9F8] text-[#259D92]",
+    title: "In Excrow",
+    styles: "bg-blueish text-primary",
   },
-  rejected: {
-    title: "Rejected Campaign",
-    styles: "bg-[#FFEBF0] text-[#FF2121]",
-  },
-  submitted: { title: "Submitted Campaign", styles: "bg-blueish text-primary" },
+  // completed: {
+  //   title: "Paid Out",
+  //   styles: "bg-blueish text-primary",
+  // },
+  
 };
 
 export const createCampaignForms = [
