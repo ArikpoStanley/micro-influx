@@ -1,17 +1,17 @@
 import Image from "next/image";
 import React from "react";
 
-import { CampaignStatuses } from "@/data/appData";
-import { CampaignProps, TableHeaderProps } from "@/types";
-import BrandStatus from "../BrandStatus";
+import { BrandTransactionStatuses } from "@/data/appData";
+import { TableHeaderProps, HistoryProps } from "@/types";
+import BrandStatus from "../HistoryStatus";
 export default function BrandItemMobile({
   data,
   headers,
 }: {
-  data: CampaignProps;
+  data: HistoryProps;
   headers: TableHeaderProps[];
 }) {
-  const status = CampaignStatuses[data.status.toLowerCase()];
+  const status = BrandTransactionStatuses[data?.status.toLowerCase()];
 
   return (
     // <div className="flex items-center border-t py-5 pr-4 minDesktop:hidden">
@@ -45,7 +45,7 @@ export default function BrandItemMobile({
             {data.title}
           </a>
           <p className="bg-white text-[14px] text-[#595959]">
-            {status.title}
+            Michael Adegboye
           </p>
         </div>
       </div>
@@ -74,7 +74,7 @@ export default function BrandItemMobile({
     <div className="text-[10px] w-full flex flex-row justify-between px-1">
     <BrandStatus status={status}  />
       <p className="text-[16px] font-bold text-primary text-right">
-        {data[headers[3].key as keyof CampaignProps]}
+        {data[headers[3].key as keyof HistoryProps]}
       </p>
     </div>
   </div>
