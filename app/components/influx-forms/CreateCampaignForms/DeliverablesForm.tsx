@@ -39,7 +39,7 @@ const preferredChannles = ["Newsletter", "Podcast", "Twitch", "Snapchat", "Mediu
 
 function DeliverablesForm({ onClick }: DeliverablesFormProps) {
   return (
-    <form className="text-[#999999] flex flex-col w-full lg:w-[26.042vw]">
+    <form className="text-[#999999] flex flex-col w-full ">
       <div className="">
         <p className=""> Deliverables</p>
         <Heading className="py-2 text-[18px] font-medium">

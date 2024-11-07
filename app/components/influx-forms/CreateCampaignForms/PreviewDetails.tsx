@@ -38,7 +38,7 @@ const deliverables = [
 function PreviewDetails({ onClick }: PreviewDetailsProps) {
   return (
     <div className="flex flex-col w-full text-[#999999]">
-      <div className="lg:flex hidden flex-row items-center bg-[#E7F5FF] p-1 rounded-t-[8px] py-4 px-10 ">
+      <div className="flex flex-row items-center bg-[#E7F5FF] p-1 rounded-t-[8px] lg:py-4 py-1 lg:px-10 md:px-5 ">
         <ShiningBulb />
         <Badge className="justify-between text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0 w-full">
           Click on prefered area to make changes 
@@ -73,7 +73,7 @@ function PreviewDetails({ onClick }: PreviewDetailsProps) {
             ))
           }</div>
 
-          <div className='lg:px-5 rounded-lg py-4'>
+          <div className='lg:px-5 md:px-5 rounded-lg py-4'>
               <div className="-mx-4 -my-3 w-full py-5 border-b flex lg:flex-col flex-wrap">
 
                 <div className="flex lg:flex-row flex-col gap-4 lg:px-0 px-5">
@@ -178,7 +178,7 @@ function PreviewDetails({ onClick }: PreviewDetailsProps) {
               </div>
             </div>
 
-      <div className="p-5 text-primary flex gap-10 flex-col">
+      <div className="lg:p-5 md:p-5 p-2 text-primary flex gap-10 flex-col">
       <div>
       <h5 className="font-bold py-5">Campaign Goals and Objectives </h5>
       <p>

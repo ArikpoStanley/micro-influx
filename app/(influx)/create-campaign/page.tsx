@@ -96,8 +96,8 @@ function CreateCampaign() {
 
       {/* Body */}
       <div
-        className={`mt-4 md:rounded-2xl flex justify-center bg-white  ${
-          form === "previewDetails" ? "w-full  " : "md:shadow-cardShadow flex-row gap-0 md:gap-[4.3vw] lg:gap-[8.3vw] mt-4 md:py-10 p-10"
+        className={`mt-4 md:rounded-2xl flex justify-around bg-white  ${
+          form === "previewDetails" ? "w-full  " : "md:shadow-cardShadow flex-row gap-0 md:gap-[2.3vw] lg:gap-[6.3vw] mt-4 md:py-10 lg:p-10 p-0"
         }`}
       >
         {/* Left side list of forms */}
@@ -106,7 +106,7 @@ function CreateCampaign() {
             {createCampaignForms.map((createCampaignForm, idx) => (
               <div key={idx} className="mb-8 flex items-center gap-4">
                 <span
-                  className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker ${
+                  className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker p-1 m-2 ${
                     idx < currentIndex ? "bg-[#053559]" : ""
                   } ${idx === currentIndex ? "bg-white" : ""}`}
                 >
@@ -124,22 +124,10 @@ function CreateCampaign() {
                       />
                     </svg>
                   ) : idx < currentIndex ? (
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <rect width="24" height="24" fill="#053559" />
-                      <path
-                        d="M4.125 13.125L9.375 18.375L19.875 7.125"
-                        stroke="white"
-                        strokeWidth="2.25"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
+                    <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1.125 7.125L6.375 12.375L16.875 1.125" stroke="white" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
+
                   ) : (
                     createCampaignForm.number
                   )}
@@ -148,7 +136,7 @@ function CreateCampaign() {
                 <p
                   className={`${
                     idx === currentIndex ? "text-blueDarker" : "text-whiteDark"
-                  } text-[16px] font-medium`}
+                  } lg:text-[20px] text-[1.6vw] font-medium`}
                 >
                   {createCampaignForm.name}
                 </p>

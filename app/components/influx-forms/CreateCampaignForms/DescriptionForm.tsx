@@ -20,7 +20,7 @@ function BulbIcon() {
 }
 function DescriptionForm({ onClick }: DescriptionFormProps) {
   return (
-    <form className="text-[#999999] w-full lg:w-[26.042vw]">
+    <form className="text-[#999999] w-full ">
       <div className="">
         <p className="font-medium ">Description</p>
         <Heading className="py-2 text-[18px] font-medium">

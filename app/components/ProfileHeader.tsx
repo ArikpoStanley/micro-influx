@@ -18,6 +18,7 @@ export default function ProfileHeader() {
         <HeaderNotifBtns />
       </header>
 
+
       {/* Mobile Header */}
       <header className="pr-1">
         <div className="flex justify-between minDesktop:hidden">

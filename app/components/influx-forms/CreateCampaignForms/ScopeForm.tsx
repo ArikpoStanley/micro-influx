@@ -29,7 +29,7 @@ function ScopeForm({ onClick }: ScopeFormProps) {
   }
 
   return (
-    <form className="text-[#999999] w-full lg:w-[26.042vw]">
+    <form className="text-[#999999] w-full ">
       <div className="mb-6">
         <p className="font-medium ">Scope</p>
         <Heading className="py-2 text-[18px] font-medium">
