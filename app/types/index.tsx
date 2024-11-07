@@ -121,3 +121,14 @@ export type Chat = {
   lastUpdated: string;
   messages: Message[];
 };
+
+export type ImageSizes = {
+  [key: string]: {
+    width: number;
+    height: number;
+  };
+  default: {
+    width: number;
+    height: number;
+  };
+};

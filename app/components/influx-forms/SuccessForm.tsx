@@ -12,26 +12,34 @@ function SuccessForm() {
   const [influencerState, setInfluencerState] = useState(false);
   const [brandState, setBrandState] = useState(false);
 
-  function setBrandActive() {
+  const setBrandActive = () => {
     setButtonState(true);
     setBrandState(true);
     setInfluencerState(false);
-  }
-  function setInfluencerActive() {
+  };
+
+  const setInfluencerActive = () => {
     setButtonState(true);
     setBrandState(false);
     setInfluencerState(true);
-  }
-  function proceedToDashboard() {
+  };
+
+  const proceedToDashboard = () => {
     router.push("/dashboard");
-  }
+  };
 
   return (
     <div>
-      <p className="text-blueDarker">I’ll like to Continue as a:*</p>
+      <p className="font-medium leading-[1.6rem] text-blueDarker">
+        I’ll like to Continue as a:*
+      </p>
       <div className="mb-10 mt-2 flex w-full items-center justify-center gap-4">
         <div
-          className="grid h-[177px] w-full place-content-center rounded border border-blueDarker hover:cursor-pointer"
+          className={`grid h-[11.0625rem] w-full cursor-pointer place-content-center rounded-[0.625rem] border ${
+            influencerState
+              ? "border-[0.125rem] border-blueDarker transition duration-200 ease-in"
+              : "border-gray-300"
+          }`}
           onClick={setInfluencerActive}
         >
           <svg
@@ -52,7 +60,11 @@ function SuccessForm() {
           <p className="pt-4 text-center text-blueDarker">Influencer</p>
         </div>
         <div
-          className="grid h-[177px] w-full place-content-center rounded border border-blueDarker hover:cursor-pointer"
+          className={`grid h-[11.0625rem] w-full cursor-pointer place-content-center rounded-[0.625rem] border ${
+            brandState
+              ? "rounded-[0.625rem] border-[0.125rem] border-blueDarker transition duration-200 ease-in"
+              : "border-gray-300"
+          }`}
           onClick={setBrandActive}
         >
           <svg
