@@ -10,7 +10,7 @@ export default function CampaignStatus({
 }) {
   return (
     <div
-      className={`flex w-fit items-center justify-between gap-2 rounded-lg px-3 py-2 text-center text-[13px] font-normal minDesktop:text-base ${status.styles}`}
+      className={`flex w-fit items-center justify-between gap-2 rounded-lg px-4 py-1 text-center text-[13px] font-normal minDesktop:text-base ${status.styles}`}
     >
       {status.title.toLowerCase() === "completed" && doubleCheckMarkIcon()}
       <p>{status.title}</p>

@@ -32,6 +32,22 @@ export interface CampaignProps {
   revenue: string;
 }
 
+export interface HistoryProps {
+  id: number;
+  title: string;
+  brand: string;
+  type: string;
+  description: string;
+  budget: string;
+  image: string;
+  posted: string;
+  bookmarked: boolean;
+  date: string;
+  status: string;
+  fee: string;
+  revenue: string;
+}
+
 export interface LinkProps {
   name: string;
   path: string;
@@ -85,6 +101,11 @@ export interface CampaignTabDataProps {
 }
 
 export interface CampaignStatusProps {
+  title: string;
+  styles: string;
+}
+
+export interface BrandTransactionStatusesProps {
   title: string;
   styles: string;
 }

@@ -10,8 +10,8 @@ export default function CampaignItem({
   tabData: CampaignTabDataProps;
 }) {
   return (
-    <div className="w-full px-1">
-      <TableHeader />
+    <div className="w-full rounded-2xl bg-white">
+      <TableHeader  />
       <div className="">
         {tabData?.data?.map((data: CampaignProps, index: number) => {
           return (

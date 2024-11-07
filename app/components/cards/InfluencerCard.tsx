@@ -4,10 +4,12 @@ import { FaCrown, FaMoneyBills } from "react-icons/fa6";
 import { FiSend } from "react-icons/fi";
 import { IoBookmarkOutline } from "react-icons/io5";
 import { MdLocationOn } from "react-icons/md";
-
+import { BiChevronDown } from "react-icons/bi";
 import { Button } from "@/components/buttons";
 import Badge from "@/components/texts/Badge";
 import { dot } from "@/helpers/svgs";
+
+const services: string[] = ["Photography", "Videography", "Livestream",  "Podcasting", "Storytelling"];
 
 function InfluencerCard() {
   return (
@@ -76,13 +78,18 @@ function InfluencerCard() {
 
       <div className="my-4 flex flex-col gap-2">
         <p className="text-sm font-bold text-blueDarker">Special Skills</p>
-        <div className="flex flex-wrap gap-2">
-          {Array(6)
-            .fill(0)
-            .map((item, idx) => (
-              <Badge key={idx}>Photography</Badge>
+        <div className="flex flex-wrap gap-2 items-center text-primary font-medium">
+          {services.map((item, idx) => (
+              <Badge key={idx}>{item}</Badge>
             ))}
+
+            + 2 more Skills
         </div>
+      </div>
+
+      <div className="w-full flex justify-end items-center gap-1">
+        <p className="">View Profile</p>
+        <BiChevronDown size={20} color="#053559" />
       </div>
     </div>
   );

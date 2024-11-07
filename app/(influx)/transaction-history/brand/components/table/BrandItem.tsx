@@ -5,13 +5,9 @@ import { CampaignProps, CampaignTabDataProps } from "@/types";
 import BrandItemMobile from "./BrandItemMobile";
 import TableColumn from "./TableColumn";
 
-export default function BrandItem({
-  tabData,
-}: {
-  tabData: CampaignTabDataProps;
-}) {
+export default function BrandItem({tabData}: {tabData: CampaignTabDataProps}) {
   return (
-    <div className="w-full px-1">
+    <div className="w-full px-1 ">
       <div className="">
         {tabData.data.map((data: CampaignProps, index: number) => {
           return (

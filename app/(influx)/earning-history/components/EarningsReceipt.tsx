@@ -11,7 +11,7 @@ export default function EarningsReciept({
 }) {
   return (
     <div className='rounded-2xl bg-[url("/images/financialOverviewBG.png")] bg-cover p-6 text-white'>
-      <div className="flex justify-center border-b border-[#0A72BF] pb-6 minDesktop:justify-between">
+      <div className="flex justify-center border-b border-[#0A72BF] pb-6 minDesktop:justify-between items-center">
         <p className="text-xl font-bold">Transaction Receipt</p>
         <div className="hidden minDesktop:block">
           <DownloadReceiptBtn />
@@ -33,7 +33,7 @@ export default function EarningsReciept({
         </div>
       </div>
 
-      <div className="flex flex-col justify-between gap-y-5 border-b border-[#0A72BF] py-5 text-xl minDesktop:flex-row">
+      <div className="flex flex-col justify-between gap-y-5 border-b text-[25px] border-[#0A72BF] py-5 minDesktop:flex-row">
         <div className="flex flex-col gap-2">
           <p>Campaign Title</p>
           <p className="font-bold">{campaign.title}</p>
@@ -57,8 +57,8 @@ export default function EarningsReciept({
             <p className="font-bold">{campaign.date}</p>
           </div>
           <div className="flex flex-col gap-2">
-            <p>End Date:</p>
-            <p className="font-bold">{campaign.date}</p>
+            <p className="font-bold">End Date:</p>
+            <p className="">{campaign.date}</p>
           </div>
         </div>
       </div>

@@ -126,19 +126,26 @@ export default function Sidebar() {
       </div>
 
       {/* Profile Information */}
-      <div className="my-12 flex flex-col items-center justify-center gap-y-2 rounded-lg bg-[#E7F5FF] p-4">
-        {progressIcon()}
-        <h5 className="text-[13px] font-bold text-primary minDesktop:text-[16px]">
-          Profile Information
-        </h5>
-        <p className="text-center text-[10px] text-[#737373] minDesktop:text-[12px]">
-          Enhance your chances of selection by completing your profile – a fully
-          detailed profile attracts more opportunities!
-        </p>
-        <button className="mt-3 w-full rounded-md bg-primary py-2 text-center text-[10px] font-medium text-white minDesktop:text-[12px]">
-          Complete my Profile
-        </button>
-      </div>
+      {currentPage.startsWith("profile")? (
+        <div className="my-20">
+
+        </div>
+      ) : (
+         <div className="my-12 flex flex-col items-center justify-center gap-y-2 rounded-lg bg-[#E7F5FF] p-4">
+         {progressIcon()}
+         <h5 className="text-[13px] font-bold text-primary minDesktop:text-[16px]">
+           Profile Information
+         </h5>
+         <p className="text-center text-[10px] text-[#737373] minDesktop:text-[12px]">
+           Enhance your chances of selection by completing your profile – a fully
+           detailed profile attracts more opportunities!
+         </p>
+         <button className="mt-3 w-full rounded-md bg-primary py-2 text-center text-[10px] font-medium text-white minDesktop:text-[12px]">
+           Complete my Profile
+         </button>
+       </div>
+      )}
+     
 
       {/* Campaign Shortcuts */}
       <div>
