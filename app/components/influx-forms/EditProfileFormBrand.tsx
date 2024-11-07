@@ -150,7 +150,7 @@ export default function EditProfileFormBrand() {
         />
       </div>
       <div className="mt-6 flex flex-col gap-2 minDesktop:mt-10 minDesktop:flex-row minDesktop:gap-4">
-        <Button>Save hanges</Button>
+        <Button>Save Changes</Button>
         <Button variant="white">Cancel</Button>
       </div>
     </div>
