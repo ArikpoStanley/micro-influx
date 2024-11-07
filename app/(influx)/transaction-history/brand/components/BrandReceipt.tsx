@@ -33,23 +33,38 @@ export default function BrandReciept({
         </div>
       </div>
 
-      <div className="flex flex-col justify-between gap-y-5 border-b border-[#0A72BF] py-5 text-xl minDesktop:flex-row">
+
+      <div className="flex flex-col gap-12 mt-5">
+       
+       <div className="flex flex-row justify-between items-start text-left  w-3/5">
+       <div className="flex flex-col gap-2">
+          <p className="text-[16px]">Campaign Title</p>
+          <p className="font-bold text-[25px]">{campaign.title}</p>
+        </div>
+
         <div className="flex flex-col gap-2">
-          <p>Campaign Title</p>
-          <p className="font-bold">{campaign.title}</p>
+          <p className="text-[16px]">Total Amount</p>
+          <p className="font-bold text-[25px]">{campaign.fee}</p>
         </div>
+
+        <div className="hidden flex-col gap-2 minDesktop:flex">
+          <p className="text-[16px]">No of Influencers</p>
+          <p className="font-bold text-[25px]">14</p>
+        </div>
+       </div>
+
+        <div className="flex flex-row gap-20">
         <div className="flex flex-col gap-2">
-          <p>Total Amount</p>
-          <p className="font-bold">{campaign.fee}</p>
-        </div>
+            <p className="text-[16px]">Start Date:</p>
+            <p className="font-bold text-[25px]">{campaign.date}</p>
+          </div>
         <div className="hidden flex-col gap-2 minDesktop:flex">
-          <p>Start Date:</p>
-          <p className="font-bold">{campaign.date}</p>
+          <p className="text-[16px]">End Date:</p>
+          <p className="font-bold text-[25px]">{campaign.date}</p>
         </div>
-        <div className="hidden flex-col gap-2 minDesktop:flex">
-          <p>End Date:</p>
-          <p className="font-bold">{campaign.date}</p>
         </div>
+
+        {/* For mobile screens */}
 
         <div className="flex justify-between minDesktop:hidden">
           <div className="flex flex-col gap-2">

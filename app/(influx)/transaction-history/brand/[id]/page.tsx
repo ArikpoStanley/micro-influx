@@ -62,7 +62,7 @@ export default function BrandDetailPage() {
           >
             {tailedBackArrow()}
           </div>
-          <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
+          <h4 className="hidden texBrandReceiptt-2xl font-medium text-primary minDesktop:block">
             Transaction History /
           </h4>
           <span className="text-lg font-normal">{campaign?.title}</span>

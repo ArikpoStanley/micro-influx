@@ -54,8 +54,8 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
                         />
                       </svg>
 
-                      <div className="flex items-center gap-1 whitespace-nowrap tracking-tighter text-greyLight">
-                        <h5 className="left-6 lg:text-[16px] text-[14px] font-bold">
+                      <div className="flex items-center gap-2 whitespace-nowrap tracking-tighter text-greyLight">
+                        <h5 className="left-6 lg:text-[16px] text-[14px] font-medium">
                           $2,500 - $4,000
                         </h5>{" "}
                         <span className="left-6 text-xs font-bold">
@@ -149,9 +149,9 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
 
             <div>
               <div className="my-3 flex text-base font-medium leading-6 tracking-tighter text-blueDarker">
-                <div className="hidden sm:block">Add Attachments</div>
+                <div className="hidden sm:block">Attachment(s)</div>
 
-                <div className="sm:hidden ">Add Attachment(s)</div>
+                <div className="sm:hidden ">Attachment(s)</div>
               </div>
               <div className="flex gap-3 w-full items-stretch lg:justify-center">
                 <div className="relative items-center overflow-hidden rounded-lg">
@@ -208,7 +208,7 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
 
                 <div className="w-full pt-5">
                   <Button
-                    label="Complete Campaign"
+                    label="Approve Report"
                     type="fill"
                     onClick={() => {
                       //TODO: implement this method

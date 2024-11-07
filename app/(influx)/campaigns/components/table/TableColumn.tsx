@@ -17,7 +17,7 @@ export default function TableColumn({
 
   return (
     <div className="hidden lg:flex flex-row items-center justify-between border-b-[2px] border-t-[0.2px] py-6 px-8 mr-10 text-[13px] ">
-      <div className="flex items-center minDesktop:gap-4">
+      <div className="flex it {data[headers[1].key as keyof CampaignProps]}ems-center minDesktop:gap-4">
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <a href={`brand/${data.id}`} className="font-semibold text-primary">
           {data.title}
@@ -25,13 +25,13 @@ export default function TableColumn({
       </div>
       {/* {headers.slice(1).map((header, index) => <p className='' key={index}>{data[header.key as keyof CampaignProps]}</p>)} */}
 
-      <p className="text-navyBlueNormal">
+      <p className="text-navyBlueNormal font-medium text-[16px]">
         {data[headers[1].key as keyof CampaignProps]}
       </p>
 
       <CampaignStatus status={status} />
 
-      <p className="font-medium text-navyBlueNormal minDesktop:pl-14">
+      <p className="font-medium text-navyBlueNormal minDesktop:pl-14 text-[16px]">
         {data[headers[3].key as keyof CampaignProps]}
       </p>
     </div>
