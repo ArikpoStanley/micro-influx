@@ -1,22 +1,31 @@
+"use client";
+
 import Image from "next/image";
-import React from "react";
 
 import SuccessForm from "@/components/influx-forms/SuccessForm";
+import useResponsiveImageSize from "@/hooks/useResponsiveImageSize";
+import { ImageSizes } from "@/types";
 
-function page() {
+function SuccessPage() {
+  const imageSizes: ImageSizes = {
+    default: { width: 148, height: 162 },
+    "640": { width: 80, height: 90 },
+  };
+  const { width, height } = useResponsiveImageSize(imageSizes);
+
   return (
-    <>
-      <header className="mb-[50px] text-center">
-        <div className="grid place-items-center">
+    <div className="ipadPro:mb-24">
+      <header className="mb-[3.125rem] text-center">
+        <div className="mb-5 grid place-items-center">
           <Image
             src="/svgs/confetti.svg"
             alt="Confetti image"
-            className=""
-            width={148}
-            height={162}
+            className="border-none"
+            width={width}
+            height={height}
           />
         </div>
-        <p className="mb-[10px] text-[25px] font-medium text-blueDarker">
+        <p className="mb-[0.5rem] text-[1.5625rem] font-medium text-blueDarker fold:text-base">
           Welcome <span className="font-bold"> Ngozika Uzoamaka Eke </span>
         </p>
         <p className="font-normal text-blueDarker">
@@ -25,8 +34,8 @@ function page() {
         </p>
       </header>
       <SuccessForm />
-    </>
+    </div>
   );
 }
 
-export default page;
+export default SuccessPage;
