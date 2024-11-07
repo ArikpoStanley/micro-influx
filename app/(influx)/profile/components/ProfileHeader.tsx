@@ -75,7 +75,7 @@ export default function ProfileHeader({
             alt="Olivia Profile display"
             className="relative h-[100px] w-[100px] rounded-full minDesktop:h-[160px] minDesktop:w-[160px]"
           />
-          <div className="absolute -right-0.5 bottom-5 h-[16px] w-[16px] rounded-full border-2 border-white bg-[#29B0A4] minDesktop:right-2" />
+          <div className="absolute -right-0.5 bottom-5 h-[16px] w-[16px] rounded-full border-2 border-white lg:bg-[#29B0A4] bg-[#FF3366] minDesktop:right-2" />
         </div>
       </div>
     </div>

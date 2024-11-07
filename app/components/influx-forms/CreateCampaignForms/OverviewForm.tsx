@@ -24,7 +24,7 @@ function OverviewForm({ onClick }: OverviewFormProps) {
     }
   };
   return (
-    <form className="flex flex-col text-[#999999] w-full lg:w-[26.042vw] ">
+    <form className="flex flex-col text-[#999999] w-full  ">
       <div>
         <p className="font-medium "> Overview</p>
         <Heading className="py-2 text-[25px] font-medium">
@@ -84,9 +84,9 @@ function OverviewForm({ onClick }: OverviewFormProps) {
           options={[]}
         />
       </div>
-      <div className="flex mb-12 flex-row items-center justify-between bg-[#E7F5FF] p-1 rounded-[8px]">
+      <div className="flex mb-12 flex-row items-center bg-[#E7F5FF] p-1 rounded-[8px]">
       <ShiningBulb />
-      <Badge className="justify-between leading-[14px] text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0">
+      <Badge className=" leading-[14px] text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0">
         We would match you with candidate that specialize in your Campaign
         category
       </Badge>
