@@ -153,12 +153,12 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
 
                 <div className="sm:hidden ">Attachment(s)</div>
               </div>
-              <div className="flex gap-3 w-full items-stretch lg:justify-center">
+              <div className="flex gap-3 w-full items-stretch justify-evenly">
                 <div className="relative items-center overflow-hidden rounded-lg">
                   <img
                     src="/images/socialMediaDesign.png"
                     alt="Background Image"
-                    className="lg:w-[130px] md:h-[130px] md:w-[130px] lg:h-[130px] h-[80px] w-[80px]"
+                    className="lg:w-[130px] md:h-[170px] md:w-[170px] lg:h-[130px] h-[80px] w-[80px]"
                   />
                 </div>
 
@@ -166,21 +166,21 @@ export const BrandReportsModal: React.FC<ModalProps> = ({
                   <img
                     src="/images/socialMediaDesign.png"
                     alt="Background Image"
-                    className="lg:w-[130px] lg:h-[130px] md:h-[130px] md:w-[130px] h-[80px] w-[80px]"
+                    className="lg:w-[130px] lg:h-[130px] md:h-[170px] md:w-[170px] h-[80px] w-[80px]"
                   />
                 </div>
                 <div className="relative items-center overflow-hidden rounded-lg">
                   <img
                     src="/images/socialMediaDesign.png"
                     alt="Background Image"
-                    className="lg:w-[130px] lg:h-[130px] md:h-[130px] md:w-[130px] h-[80px] w-[80px]"
+                    className="lg:w-[130px] lg:h-[130px] md:h-[170px] md:w-[170px] h-[80px] w-[80px]"
                   />
                 </div>
                 <div className="relative items-center overflow-hidden rounded-lg">
                   <img
                     src="/images/socialMediaDesign.png"
                     alt="Background Image"
-                    className="lg:w-[130px] lg:h-[130px] md:h-[130px] md:w-[130px] h-[80px] w-[80px]"
+                    className="lg:w-[130px] lg:h-[130px] md:h-[170px] md:w-[170px] h-[80px] w-[80px]"
                   />
                 </div>
               </div>
