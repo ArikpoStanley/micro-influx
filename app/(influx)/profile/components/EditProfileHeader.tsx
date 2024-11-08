@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function EditProfileHeader() {
   return (
     <div className="">
-      <div className="relative h-[130px] w-full minDesktop:-ml-0 minDesktop:h-[175px]">
+      <div className="relative h-[174px] w-full minDesktop:-ml-0 minDesktop:h-[174px]">
         <div className='m-0 h-full w-full bg-[url("/images/profile-page-bg.png")] bg-cover minDesktop:rounded-t-xl'></div>
         <div className="absolute left-6 top-1/2 rounded-full border-4 border-white">
           <Image

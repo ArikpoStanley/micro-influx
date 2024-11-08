@@ -19,7 +19,7 @@ export default function EditProfileFormBrand() {
   });
 
   return (
-    <div className="pb-5">
+    <div className="pb-5 lg:p-0 md:p-3 p-0">
       <div className="flex flex-col gap-2">
         <h6 className="mb-2 text-2xl font-medium text-primary">
           Personal Information
