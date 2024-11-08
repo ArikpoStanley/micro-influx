@@ -17,7 +17,7 @@ export default function TableColumn({
 
   return (
     <div className="hidden lg:flex flex-row items-center justify-between border-b-[2px] border-t-[0.2px] py-6 px-8 mr-10 text-[13px] ">
-      <div className="flex it {data[headers[1].key as keyof CampaignProps]}ems-center minDesktop:gap-4">
+      <div className="flex items-center minDesktop:gap-4">
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <a href={`brand/${data.id}`} className="font-semibold text-primary">
           {data.title}
