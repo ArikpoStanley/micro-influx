@@ -1,7 +1,5 @@
 "use client";
 
-import React from "react";
-
 import FavouriteInfluencersSection from "../../../components/FavouriteInfluencersSection";
 import InfluencerReviewSection from "../../../components/InfluencerReviewSection";
 import StatSection from "../../../components/StatSection";
@@ -10,7 +8,7 @@ import DashboardHeaderBrand from "../components/DashboardHeaderBrand";
 
 export default function page() {
   return (
-    <>
+    <div>
       <div className="mb-6 overflow-x-hidden">
         <DashboardHeaderBrand />
       </div>
@@ -22,6 +20,6 @@ export default function page() {
       <div className="grid-cols-3 gap-4 minDesktop:grid">
         <InfluencerReviewSection />
       </div>
-    </>
+    </div>
   );
 }
