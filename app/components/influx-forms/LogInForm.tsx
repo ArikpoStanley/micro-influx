@@ -33,7 +33,9 @@ function SignInForm() {
   return (
     <form onSubmit={handleSubmit} className="w-full max-w-md">
       <div>
-        <GoogleAuthButton>Sign in with Google</GoogleAuthButton>
+        <GoogleAuthButton disabled className="cursor-pointer">
+          Sign in with Google
+        </GoogleAuthButton>
       </div>
 
       <div className="my-4 flex items-center justify-center">
@@ -41,7 +43,6 @@ function SignInForm() {
       </div>
 
       <div className="mb-[25px] space-y-[30px]">
-        {error && <div className="text-red-900">{error}</div>}
         <div className="flex flex-col gap-4">
           <div className="flex flex-col gap-[4px]">
             <InputField
@@ -52,6 +53,7 @@ function SignInForm() {
               type="email"
               required
             />
+            {error && <div className="text-sm text-error">{error}</div>}
           </div>
 
           <div className="flex flex-col gap-2">

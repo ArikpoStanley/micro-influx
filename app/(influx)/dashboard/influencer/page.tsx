@@ -1,5 +1,3 @@
-import React from "react";
-
 import ExploreCampaignsSection from "../ExploreCampaignsSection";
 import DashboardHeader from "../components/DashboardHeader";
 import FinancialOverview from "../components/FinancialOverview";
