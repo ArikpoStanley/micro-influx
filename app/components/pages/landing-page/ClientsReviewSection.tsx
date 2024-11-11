@@ -53,7 +53,7 @@ export default function ClientsReviewSection() {
           {backArrow()}
         </button>
         <ul
-          className="mt-10 flex items-stretch gap-4 overflow-x-auto p-4 scrollbar-none minDesktop:ml-24 minDesktop:mt-20"
+          className="mt-10 flex items-stretch gap-6 overflow-x-auto p-4 scrollbar-none minDesktop:ml-24 minDesktop:mt-20"
           ref={testimonialsRef}
         >
           {testimonials.map((testimonial, index) => (

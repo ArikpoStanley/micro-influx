@@ -130,7 +130,7 @@ const HeroMan = () => {
       </svg>
 
       <div className="bg"></div>
-      <div className="image relative h-[100%] w-[100%]">
+      <div className="image relative h-[100%] w-[100%] bg-url">
         <Image
           priority
           fill
