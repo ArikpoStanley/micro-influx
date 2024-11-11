@@ -1,4 +1,4 @@
-import React, { Fragment, InputHTMLAttributes } from "react";
+import { Fragment, InputHTMLAttributes } from "react";
 
 import { cn } from "@/helpers/utility";
 
@@ -28,7 +28,10 @@ function InputField({
     <div className="flex flex-col">
       <label
         htmlFor=""
-        className={cn("text-base font-medium text-blueDarker", labelClass)}
+        className={cn(
+          "mb-1 text-base font-medium text-blueDarker md:mb-2",
+          labelClass
+        )}
       >
         {label}
       </label>

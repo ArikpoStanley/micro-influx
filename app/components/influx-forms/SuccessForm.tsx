@@ -25,7 +25,8 @@ function SuccessForm() {
   };
 
   const proceedToDashboard = () => {
-    router.push("/dashboard");
+    if (influencerState) return router.push("dashboard/influencer");
+    router.push("dashboard/brand");
   };
 
   return (

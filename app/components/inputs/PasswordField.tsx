@@ -1,6 +1,6 @@
 "use client";
 
-import React, { Fragment, InputHTMLAttributes, useState } from "react";
+import { Fragment, InputHTMLAttributes, useState } from "react";
 
 import { HiMiniLockClosed, HiMiniLockOpen } from "react-icons/hi2";
 
