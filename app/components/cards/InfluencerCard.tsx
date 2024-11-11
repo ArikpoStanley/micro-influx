@@ -53,7 +53,7 @@ function InfluencerCard() {
         <div className="flex items-center gap-2">
           <FaMoneyBills className="size-6 text-blueNormal" />{" "}
           <p className="text-xl font-bold">
-            Earned <span className="text-sm text-whiteDarker">$450k+</span>{" "}
+             $450k+<span className="text-sm text-whiteDarker ml-1 font-normal">earned</span>{" "}
           </p>{" "}
         </div>
         <div className="flex items-center gap-2">
@@ -68,7 +68,7 @@ function InfluencerCard() {
 
       <div>
         <p className="text-base font-normal text-navyBlueNormal">
-          <span className="font-bold text-blueDarker">My Bio:</span>
+          <span className="font-bold text-blueDarker mr-1">My Bio:</span>
           lectus feugiat. Sed ultrices duis interdum at odio suspendisse id
           metus sem. Senectus eu faucibus egestas faucibus dolor tortor ante.
           Consequat ipsum volutpat arcu est nam tristique. Eget in faucibus

@@ -61,7 +61,7 @@ export default function BrandTab({ tabs }: TabProps) {
       <div className="mt-4 w-full bg-white">
         <div className="hidden lg:flex flex-row items-center  justify-between gap-2 border-b-[2px] rounded-t-2xl px-8 py-4 text-[13px] ">
           <div className=" text-base font-normal leading-6 text-primary">
-            Campaign Title
+            Campaign Info
           </div>
           <div className="text-base font-normal leading-6 text-primary">
             Date

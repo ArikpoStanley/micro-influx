@@ -24,7 +24,7 @@ function CampaignOverviewCard() {
     },
   ];
   return (
-    <div className="rounded-[16px] bg-white lg:p-6 p-2 text-blueDarker lg:shadow-sm overflow-x-hidden">
+    <div className="rounded-[16px] bg-white lg:p-5 p-2 text-blueDarker lg:shadow-sm overflow-x-hidden">
       
       <div className="mb-6 flex justify-between border-b py-4 overflow-x-hidden">
         <p className="text-xl font-medium flex gap-1">My Campaigns <span className="lg:block hidden">Overview</span></p>
@@ -49,7 +49,7 @@ function CampaignOverviewCard() {
       </div>
 
       <Badge className="lg:px-4 sm:px-2 md:px-1 mb-5 relative py-[10px] text-[16px] font-medium lg:hidden inline-block " variant="blueDarker">
-            437 Submitted Applications
+            437 Submitted Application
           </Badge>
       <div className="flex lg:flex-row flex-col">
         <div className="lg:w-1/2 w-full lg:border-r border-0">
@@ -68,7 +68,7 @@ function CampaignOverviewCard() {
           <div className="flex justify-end">
             <Badge className=" px-2 py-2 w-full font-medium justify-center lg:w-48 bg-[#DBF0FF]">638 campaigns in total</Badge>
           </div>
-          <div className="mt-9 flex justify-center lg:justify-end">
+          <div className="mt-9 flex justify-center ipadPro:gap-6 lg:gap-16 lg:justify-end">
             {campaignDetails.map((item, idx) => (
               <div key={idx} className="mr-4 flex flex-col items-center">
                 <p className="text-2xl font-medium">{item.number}</p>

@@ -6,6 +6,7 @@ const ExportButton: React.FC = () => {
   return (
     <OpenMessageButton>
       <div className="flex items-center gap-2">
+      <span>Export History</span>
         <svg
           width="14"
           height="14"
@@ -18,7 +19,7 @@ const ExportButton: React.FC = () => {
             fill="white"
           />
         </svg>
-        <span>Export History</span>
+  
       </div>
     </OpenMessageButton>
   );

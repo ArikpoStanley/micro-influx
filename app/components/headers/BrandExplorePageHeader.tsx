@@ -1,6 +1,6 @@
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
-import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
-import { hamburgerMenu } from "@/helpers/svgs";
+// import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
+import { hamburgerMenu,} from "@/helpers/svgs";
 
 export default function DashboardHeader() {
   return (
@@ -8,7 +8,8 @@ export default function DashboardHeader() {
       <header className="hidden items-center justify-between lg:flex">
         <h3 className="text-[18px] font-medium text-blueDarker">Explore</h3>
         <SearchBar />
-        <HeaderNotifBtns />
+        {/* <HeaderNotifBtns /> */}
+        <button>{hamburgerMenu()}</button>
       </header>
 
       {/* Mobile Header */}
