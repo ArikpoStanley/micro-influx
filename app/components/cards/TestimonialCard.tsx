@@ -1,5 +1,4 @@
 import React from "react";
-
 import { starFill, starOutline } from "@/helpers/svgs";
 import { TestimonialProps } from "@/types";
 
@@ -9,36 +8,42 @@ export default function TestimonialCard({
   testimonial: TestimonialProps;
 }) {
   return (
-    <li className="my-4 flex-shrink-0 rounded-[8px] border border-[#0D98FE] lg:border-[#B9B9B9] lg:px-[32px] px-[16px] lg:py-[40px] py-[16px] font-sf transition ease-out hover:-translate-y-[2px] hover:border-transparent hover:shadow-xl w-full minDesktop:w-[370px] minDesktop:p-8">
+    <li className="my-4 flex-shrink-1 rounded-[16px] border border-[#0D98FE] lg:border-[#B9B9B9] lg:px-8 px-4 lg:py-10 py-4 font-sf transition ease-out hover:-translate-y-1 hover:border-transparent hover:shadow-lg relative min-w-[280px] lg:min-w-[350px]">
       <div className="flex items-center justify-between">
-        <p className="font-bold lg:text-blueNormal text-[#053559]">{testimonial.name}</p>
-        <div className="hidden minDesktop:flex">
+        <p className="font-bold lg:text-blueNormal text-[#053559]">
+          {testimonial.name}
+        </p>
+        <div className="hidden lg:flex">
           {Array(testimonial.rating)
             .fill(0)
-            .map((_, index: number) => (
+            .map((_, index) => (
               <div key={index}>{starFill()}</div>
             ))}
           {Array(5 - testimonial.rating)
             .fill(0)
-            .map((_, index: number) => (
+            .map((_, index) => (
               <div key={index}>{starOutline()}</div>
             ))}
         </div>
       </div>
-      <p className="mt-1 text-whiteDarker">{testimonial.country}</p>
-      <p className="mt-4 text-whiteDarker lg:text-[16px] text-[14px] flex-shrink-0">{testimonial.review}</p>
-      <div className="mt-4 flex minDesktop:hidden">
+      <p className="mt-1 text-gray-600">{testimonial.country}</p>
+      <p className="mt-4 text-gray-600 lg:text-base text-sm flex-shrink-0">
+        {testimonial.review}
+      </p>
+      <div className="mt-4 flex lg:hidden">
         {Array(testimonial.rating)
           .fill(0)
-          .map((_, index: number) => (
+          .map((_, index) => (
             <div key={index}>{starFill()}</div>
           ))}
         {Array(5 - testimonial.rating)
           .fill(0)
-          .map((_, index: number) => (
+          .map((_, index) => (
             <div key={index}>{starOutline()}</div>
           ))}
       </div>
     </li>
   );
 }
+
+

@@ -6,12 +6,12 @@ import { SearchBarMobile } from "@/components/SearchBar";
 import { Button } from "@/components/buttons";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import Logo from "@/components/logo";
-import { notificationIcon } from "@/helpers/svgs";
+import { hamburgerMenu } from "@/helpers/svgs";
 
 export default function DashboardHeaderBrand() {
   return (
-    <div className="">
-      <header className="hidden items-center justify-between lg:flex">
+    <div className="overflow-x-hidden relative max-w-full">
+      <header className="hidden items-center justify-between lg:flex overflow-x-hidden">
         <p className="text-[18px] font-medium text-blueDarker">My Dashboard</p>
         <div className="flex items-center justify-center gap-4">
           <HeaderNotifBtns />
@@ -29,7 +29,7 @@ export default function DashboardHeaderBrand() {
         <div className="flex items-center justify-between lg:hidden">
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <Logo />
-          <button>{notificationIcon()}</button>
+          <button>{hamburgerMenu()}</button>
         </div>
         <SearchBarMobile />
       </header>
