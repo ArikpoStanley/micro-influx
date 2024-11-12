@@ -1,11 +1,9 @@
-import React from "react";
-
 import LogInForm from "@/components/influx-forms/LogInForm";
 
 function page() {
   return (
     <>
-      <header className="mb-[40px]">
+      <header className="mb-[1.5rem] md:mb-[2.5rem]">
         <p className="mb-[10px] text-[18px] font-medium text-primary minDesktop:text-[24px]">
           Log In
         </p>

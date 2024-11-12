@@ -12,7 +12,7 @@ function SuccessPage() {
           <Image
             src="/svgs/confetti.svg"
             alt="Confetti image"
-            className="border-none object-contain"
+            className="object-contain"
             fill
           />
         </div>
