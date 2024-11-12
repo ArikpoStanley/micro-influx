@@ -1,9 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 import { isRequiredPage } from "@/helpers";
+import { ROUTES } from "@/routes";
 import { useUserStore } from "@/stores/userSlice.ts";
 
 import { CampaignShortcuts } from "../data/dummyDatas";
@@ -25,9 +26,16 @@ import { Heading } from "./texts";
 
 export default function Sidebar() {
   const pathName = usePathname();
+  const router = useRouter();
   const currentPage = pathName.substring(1);
 
   const userType = useUserStore((state) => state.userType);
+
+  const handleLogout = () => {
+    useUserStore.getState().reset();
+
+    router.push(ROUTES.LOGIN);
+  };
 
   const SidebarOptions: Record<string, SideButtonProps | null> = {
     dashboard: {
@@ -105,7 +113,7 @@ export default function Sidebar() {
             <h5 className="text-[16px] font-bold leading-7 text-[#053559] minDesktop:text-[20px]">
               Olivia Jacobs
             </h5>
-            <p className="text-[16px] leading-7">Lifestyle Influencer</p>
+            <p className="text-[1rem] leading-7">Lifestyle Influencer</p>
           </div>
           <LinkTransition
             href="/profile/brand"
@@ -126,34 +134,31 @@ export default function Sidebar() {
       </div>
 
       {/* Profile Information */}
-      {currentPage.startsWith("profile")? (
-        <div className="my-20">
-
-        </div>
+      {currentPage.startsWith("profile") ? (
+        <div className="my-20"></div>
       ) : (
-         <div className="my-12 flex flex-col items-center justify-center gap-y-2 rounded-lg bg-[#E7F5FF] p-4">
-         {progressIcon()}
-         <h5 className="text-[13px] font-bold text-primary minDesktop:text-[16px]">
-           Profile Information
-         </h5>
-         <p className="text-center text-[10px] text-[#737373] minDesktop:text-[12px]">
-           Enhance your chances of selection by completing your profile – a fully
-           detailed profile attracts more opportunities!
-         </p>
-         <button className="mt-3 w-full rounded-md bg-primary py-2 text-center text-[10px] font-medium text-white minDesktop:text-[12px]">
-           Complete my Profile
-         </button>
-       </div>
+        <div className="my-12 flex flex-col items-center justify-center gap-y-2 rounded-lg bg-[#E7F5FF] p-4">
+          {progressIcon()}
+          <h5 className="text-[0.8125rem] font-bold text-primary minDesktop:text-[16px]">
+            Profile Information
+          </h5>
+          <p className="text-center text-[0.625rem] text-[#737373] minDesktop:text-[0.75rem]">
+            Enhance your chances of selection by completing your profile – a
+            fully detailed profile attracts more opportunities!
+          </p>
+          <button className="mt-3 w-full rounded-md bg-primary py-2 text-center text-[0.625rem] font-medium text-white minDesktop:text-[0.75rem]">
+            Complete my Profile
+          </button>
+        </div>
       )}
-     
 
       {/* Campaign Shortcuts */}
       <div>
         <div className="mb-5 flex justify-between">
-          <h6 className="text-[13px] font-medium minDesktop:text-[16px]">
+          <h6 className="text-[0.8125rem] font-medium minDesktop:text-[1rem]">
             Campaign Shortcuts
           </h6>
-          <button className="rounded-[4px] bg-[#E7F5FF] px-2 py-1 text-[10px] font-medium text-primary">
+          <button className="rounded-[0.25rem] bg-[#E7F5FF] px-2 py-1 text-[0.625rem] font-medium text-primary">
             View All
           </button>
         </div>
@@ -161,6 +166,20 @@ export default function Sidebar() {
           <CampaignShortcut campaign={campaign} key={idx} />
         ))}
       </div>
+
+      <button
+        onClick={handleLogout}
+        className="mt-12 flex items-center gap-2 pb-14 text-[0.8125rem] font-medium text-[#FF2121] minDesktop:text-[16px]"
+      >
+        <Image
+          src="/svgs/logout-btn.svg"
+          height={18}
+          width={20}
+          aria-label="Logout icon"
+          alt=""
+        />
+        Log Out
+      </button>
     </aside>
   );
 }

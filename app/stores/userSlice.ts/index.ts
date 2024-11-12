@@ -1,5 +1,3 @@
-"use client";
-
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
@@ -65,16 +63,17 @@ export const useUserStore = create<UserStore>()(
 
       clearError: () => set({ error: null }),
 
-      reset: () =>
+      reset: () => {
+        localStorage.removeItem("user-store");
         set({
           userType: null,
           email: null,
           error: null,
           isLoading: false,
           isAuthenticated: false,
-        }),
+        });
+      },
     }),
-
     {
       name: "user-store",
       partialize: (state) => ({
