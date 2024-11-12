@@ -7,7 +7,7 @@ import { hamburgerMenu } from "@/helpers/svgs";
 import { useGlobalStore } from "@/stores/globalStore";
 
 export default function DashboardHeader() {
-  const { showSideNav, setShowSideNav } = useGlobalStore((state) => ({
+  const { setShowSideNav } = useGlobalStore((state) => ({
     showSideNav: state.showSideNav,
     setShowSideNav: state.setShowSideNav,
   }));

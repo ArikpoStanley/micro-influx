@@ -13,7 +13,7 @@ import {
 import { useGlobalStore } from "@/stores/globalStore";
 import { CampaignProps } from "@/types";
 
-function page() {
+function InfluencerApplicationFormPage() {
   const { showSideNav, setShowSideNav } = useGlobalStore((state) => ({
     showSideNav: state.showSideNav,
     setShowSideNav: state.setShowSideNav,
@@ -59,4 +59,4 @@ function page() {
   );
 }
 
-export default page;
+export default InfluencerApplicationFormPage;
