@@ -14,7 +14,7 @@ export default function CampaignItemMobile({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="flex items-center border-t py-5 pr-4 minDesktop:hidden">
+    <div className="flex items-center border-t py-5 pr-4 minDesktop:hidden ipadPro:hidden">
       <Image height={64} width={64} src={data.image} alt={data.title} />
       <div className="ml-4 flex w-full flex-col gap-[2px]">
         <div className="flex w-full items-center justify-between text-[10px]">

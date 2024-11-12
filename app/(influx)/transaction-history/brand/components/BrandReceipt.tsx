@@ -34,7 +34,7 @@ export default function BrandReciept({
       </div>
 
 
-      <div className="flex flex-col gap-12 mt-5">
+      <div className="flex flex-col gap-16 mt-5">
        
        <div className="flex flex-row justify-between items-start text-left  w-3/5">
        <div className="flex flex-col gap-2">
@@ -44,7 +44,7 @@ export default function BrandReciept({
 
         <div className="flex flex-col gap-2">
           <p className="text-[16px]">Total Amount</p>
-          <p className="font-bold text-[25px]">{campaign.fee}</p>
+          <p className="font-bold text-[25px]">$2,500.00</p>
         </div>
 
         <div className="hidden flex-col gap-2 minDesktop:flex">

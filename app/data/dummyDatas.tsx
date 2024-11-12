@@ -1299,6 +1299,7 @@ export const testimonials: Array<TestimonialProps> = [
 ];
 
 export const campaignTabsData: { [key: string]: CampaignTabDataProps } = {
+  
   // data for influencer campaign pages
   "Ongoing Campaigns": {
     headers: [

@@ -1,7 +1,8 @@
 import React from "react";
 
-import { GrAdd } from "react-icons/gr";
-import { IoIosNotifications } from "react-icons/io";
+// import { GrAdd } from "react-icons/gr";
+// import { IoIosNotifications } from "react-icons/io";
+import {hamburgerMenu} from "@/helpers/svgs";
 
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 
@@ -26,8 +27,9 @@ export default function BrandHistoryHeader() {
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Transaction History</h3>
           <div className="flex items-center gap-4">
-            <GrAdd size={24} />
-            <IoIosNotifications size={24} />
+            {/* <GrAdd size={24} />
+            <IoIosNotifications size={24} /> */}
+            <button>{hamburgerMenu()}</button>
           </div>
         </div>
         <SearchBarMobile />
