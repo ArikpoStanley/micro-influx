@@ -11,7 +11,7 @@ export default function CampaignCardList({
   campaign: CampaignProps;
 }) {
   return (
-    <div className="my-4 hidden rounded-2xl bg-white p-6 shadow-md minDesktop:block">
+    <div className="my-4 hidden rounded-2xl bg-white p-6 shadow minDesktop:block">
       <div className="flex items-start justify-between">
         <div className="flex items-center">
           <Image
@@ -48,10 +48,10 @@ export default function CampaignCardList({
 
         <div className="text-primary">
           <p className="mb-1 font-medium">Budget</p>
-          <h2 className="text-2xl font-bold">{campaign.budget}</h2>
+          <h2 className="text-2xl font-semibold">{campaign.budget}</h2>
         </div>
 
-        <button className="rounded-lg bg-primary px-12 py-3 font-bold text-white">
+        <button className="rounded-lg bg-primary px-12 font-bold text-white text-[16px]">
           Apply Now
         </button>
       </div>

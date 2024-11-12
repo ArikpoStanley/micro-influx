@@ -1,22 +1,22 @@
+"use client";
+
 import Image from "next/image";
-import React from "react";
 
 import SuccessForm from "@/components/influx-forms/SuccessForm";
 
-function page() {
+function SuccessPage() {
   return (
-    <>
-      <header className="mb-[50px] text-center">
-        <div className="grid place-items-center">
+    <div className="ipadPro:mb-24">
+      <header className="mb-[3.125rem] text-center">
+        <div className="relative mx-auto mb-5 h-[5.625rem] w-[5rem] ipadMiniAbove:h-[10.125rem] ipadMiniAbove:w-[9.25rem]">
           <Image
             src="/svgs/confetti.svg"
             alt="Confetti image"
-            className=""
-            width={148}
-            height={162}
+            className="border-none object-contain"
+            fill
           />
         </div>
-        <p className="mb-[10px] text-[25px] font-medium text-blueDarker">
+        <p className="mb-[0.5rem] text-[1.5625rem] font-medium text-blueDarker fold:text-base">
           Welcome <span className="font-bold"> Ngozika Uzoamaka Eke </span>
         </p>
         <p className="font-normal text-blueDarker">
@@ -25,8 +25,8 @@ function page() {
         </p>
       </header>
       <SuccessForm />
-    </>
+    </div>
   );
 }
 
-export default page;
+export default SuccessPage;

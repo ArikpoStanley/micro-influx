@@ -63,7 +63,7 @@ export default function BrandDetailPage() {
             {tailedBackArrow()}
           </div>
           <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
-            {campaign?.status} Campaigns /
+            Transaction History /
           </h4>
           <span className="text-lg font-normal">{campaign?.title}</span>
         </div>
@@ -75,17 +75,17 @@ export default function BrandDetailPage() {
         )}
       </div>
       {campaign && (
-        <div className="mt-4">
+        <div className="mt-4 ">
           {campaign.status.toLowerCase() === "completed" && (
             <BrandReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg">
+          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg bg-white p-3 lg:p-6">
             <BrandDetailPageHeader campaign={campaign} />
             <BrandDetailPageBody />
           </div>
         </div>
       )}
-      <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-8 ">
         <div className="mt-4">
           <BrandDetailCardHeader data={brandfooterData} />
         </div>

@@ -32,6 +32,22 @@ export interface CampaignProps {
   revenue: string;
 }
 
+export interface HistoryProps {
+  id: number;
+  title: string;
+  brand: string;
+  type: string;
+  description: string;
+  budget: string;
+  image: string;
+  posted: string;
+  bookmarked: boolean;
+  date: string;
+  status: string;
+  fee: string;
+  revenue: string;
+}
+
 export interface LinkProps {
   name: string;
   path: string;
@@ -89,6 +105,11 @@ export interface CampaignStatusProps {
   styles: string;
 }
 
+export interface BrandTransactionStatusesProps {
+  title: string;
+  styles: string;
+}
+
 export type Message = {
   sender: string;
   message: string;
@@ -99,4 +120,15 @@ export type Chat = {
   image: string;
   lastUpdated: string;
   messages: Message[];
+};
+
+export type ImageSizes = {
+  [key: string]: {
+    width: number;
+    height: number;
+  };
+  default: {
+    width: number;
+    height: number;
+  };
 };

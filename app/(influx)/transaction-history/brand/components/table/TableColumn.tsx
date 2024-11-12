@@ -16,8 +16,8 @@ export default function TableColumn({
   const status = CampaignStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="hidden grid-cols-5 items-center justify-between gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] minDesktop:grid">
-      <div className="col-span-2 flex items-center gap-2">
+    <div className="hidden lg:flex justify-between items-center gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] ">
+      <div className=" flex items-center gap-2">
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <div className="flex flex-col gap-4">
           <a

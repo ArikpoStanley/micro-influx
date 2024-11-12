@@ -15,7 +15,7 @@ export default function CampaignsPage() {
   return (
     <>
       <CampaignsHeader />
-      <div className="mt-6">
+      <div className="mt-6 ">
         <Tab
           tabs={campaignTabNames}
           tabData={campaignTabsData}
