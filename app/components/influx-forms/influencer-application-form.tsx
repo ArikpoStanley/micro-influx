@@ -88,7 +88,7 @@ function InfluencerApplicationForm({
       </div>
       <div className="mt-4">
         <InputField placeholder="Enter other preferred channels here" />
-        <div className="mt-2 flex flex-wrap gap-2">
+        <div className="my-2 flex flex-wrap gap-2">
           {preferredChannels.map((channel, idx) => (
             <p
               key={idx}

@@ -12,7 +12,7 @@ export default function CampaignCardGrid({
   campaign: CampaignProps;
 }) {
   return (
-    <div className="mt-4 rounded-2xl bg-white p-4 shadow-md">
+    <div className="mt-2 rounded-2xl bg-white p-4 shadow-md">
       <div className="grid grid-cols-2 items-start justify-between">
         <div className="flex items-center gap-2">
           <Image
@@ -26,9 +26,9 @@ export default function CampaignCardGrid({
               {campaign.title}
             </h5>
             <div className="flex min-w-[270px] items-center gap-2 font-medium text-[#595959]">
-              <p className="text-sm">{campaign.brand}</p>
+              <p className="text-xs font-light">{campaign.brand}</p>
               <div className="text-black">{dot()}</div>
-              <p className="text-[13px]">{campaign.type}</p>
+              <p className="text-xs font-light">{campaign.type}</p>
             </div>
           </div>
         </div>
@@ -49,10 +49,10 @@ export default function CampaignCardGrid({
       <div className="flex items-center justify-between">
         <div className="text-blueDarker">
           <p className="text-sm font-medium">Budget</p>
-          <p className="text-xl font-bold">{campaign.budget}</p>
+          <p className="text-[16px] font-bold">{campaign.budget}</p>
         </div>
 
-        <Button className="h-[46px] w-[144px] text-sm font-bold">
+        <Button className="h-[46px] w-[130px] text-sm font-bold">
           Apply Now
         </Button>
       </div>

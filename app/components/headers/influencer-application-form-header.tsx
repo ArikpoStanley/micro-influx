@@ -17,7 +17,7 @@ export default function InfluencerApplicationHeader({
 }) {
   return (
     <div
-      className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
+      className={`border-b pb-6 ${userType === "brand" ? "hidden rounded-2xl px-5 py-5 text-white md:block md:bg-[url('/images/financialOverviewBG.png')]" : ""}`}
     >
       <div className="">
         {userType === "brand" ? (
