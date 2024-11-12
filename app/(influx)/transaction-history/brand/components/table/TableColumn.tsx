@@ -1,10 +1,10 @@
 import Image from "next/image";
 import React from "react";
 
-import { CampaignStatuses } from "@/data/appData";
+import { BrandTransactionStatuses } from "@/data/appData";
 import { CampaignProps, TableHeaderProps } from "@/types";
 
-import BrandStatus from "../BrandStatus";
+import HistoryStatus from "../HistoryStatus";
 
 export default function TableColumn({
   data,
@@ -13,7 +13,7 @@ export default function TableColumn({
   data: CampaignProps;
   headers: TableHeaderProps[];
 }) {
-  const status = CampaignStatuses[data.status.toLowerCase()];
+  const status = BrandTransactionStatuses[data.status.toLowerCase()];
 
   return (
     <div className="hidden lg:flex justify-between items-center gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] ">
@@ -38,7 +38,7 @@ export default function TableColumn({
       <p className="text-navyBlueNormal">
         {data[headers[1].key as keyof CampaignProps]}
       </p>
-      <BrandStatus status={status} />
+      <HistoryStatus status={status} />
       <div className="flex items-center gap-20">
         <p className="font-medium text-navyBlueNormal">
           {data[headers[3].key as keyof CampaignProps]}

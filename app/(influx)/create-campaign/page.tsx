@@ -74,7 +74,7 @@ function CreateCampaign() {
   }
 
   return (
-    <main className="flex flex-col md:mx-6 ">
+    <main className="flex flex-col lg:mx-6 ">
       {/* Header */}
       <div className="flex w-full items-center justify-between">
         <div className="flex gap-2">
@@ -97,19 +97,19 @@ function CreateCampaign() {
       {/* Body */}
       <div
         className={`mt-4 md:rounded-2xl flex justify-around bg-white  ${
-          form === "previewDetails" ? "w-full  " : "md:shadow-cardShadow flex-row gap-0 md:gap-[2.3vw] lg:gap-[6.3vw] mt-4 md:py-10 lg:p-10 p-0"
+          form === "previewDetails" ? "w-full " : "md:shadow-cardShadow flex-row gap-0 mt-4 md:py-10 lg:p-10 p-0"
         }`}
       >
         {/* Left side list of forms */}
         {form !== "previewDetails" && (
-          <div className="hidden md:flex md:flex-col">
+          <div className="hidden ipadPro:inline-block md:flex md:flex-col">
             {createCampaignForms.map((createCampaignForm, idx) => (
-              <div key={idx} className="mb-8 flex items-center gap-4">
+              <div key={idx} className="mb-8 flex items-center lg:gap-4 gap-2">
                 <span
-                  className={`grid lg:size-10 place-items-center rounded-full border-2 border-blueDarker p-1 m-2 ${
-                    idx < currentIndex ? "bg-[#053559]" : ""
-                  } ${idx === currentIndex ? "bg-white" : ""}`}
-                >
+  className={`grid place-items-center rounded-full border-2 border-blueDarker p-1 
+              m-2 ${idx < currentIndex ? "bg-[#053559]" : ""} ${idx === currentIndex ? "bg-white" : ""}
+              w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12`}
+>
                   {idx === currentIndex ? (
                     <svg
                       xmlns="http://www.w3.org/2000/svg"

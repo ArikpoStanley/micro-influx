@@ -2,7 +2,7 @@
 import React from "react";
 
 import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { CampaignStatuses } from "@/data/appData";
+import { EarningStatuses } from "@/data/appData";
 import { cashIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
@@ -24,6 +24,7 @@ const EarningsStatus = ({
     </div>
   );
 };
+
 export default function EarningsDetailPageHeader({
   campaign,
 }: {
@@ -33,7 +34,7 @@ export default function EarningsDetailPageHeader({
     <div className="border-b pb-6 lg:p-3 md:p-3 p-0">
       <div className="">
         <div className="flex items-center justify-between">
-          <EarningsStatus status={CampaignStatuses[campaign.status.toLowerCase()]} />
+          <EarningsStatus status={EarningStatuses[campaign.status.toLowerCase()]} />
           <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[47.5%] right-2 bg-white ">
           <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
             Show More Details 

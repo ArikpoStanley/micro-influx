@@ -11,7 +11,7 @@ export default function CampaignItem({
 }) {
   return (
     <div className="w-full rounded-2xl bg-white">
-      <TableHeader  />
+      <TableHeader tabData={tabData} />
       <div className="">
         {tabData?.data?.map((data: CampaignProps, index: number) => {
           return (

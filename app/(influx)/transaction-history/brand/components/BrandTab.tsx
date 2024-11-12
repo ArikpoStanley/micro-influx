@@ -59,17 +59,17 @@ export default function BrandTab({ tabs }: TabProps) {
         />
       </ul>
       <div className="mt-4 w-full bg-white">
-        <div className="hidden lg:flex flex-row items-center  justify-between gap-2 border-b-[2px] rounded-t-2xl px-8 py-4 text-[13px] ">
+        <div className="hidden lg:flex flex-row items-center justify-between gap-2 border-b-[2px] rounded-t-2xl px-8 pr-0 py-4 text-[13px] ">
           <div className=" text-base font-normal leading-6 text-primary">
             Campaign Info
           </div>
-          <div className="text-base font-normal leading-6 text-primary">
+          <div className="text-base font-normal leading-6 text-primary ml-5">
             Date
           </div>
           <div className="text-base font-normal leading-6 text-primary">
             Status
           </div>
-          <div className="text-base font-normal leading-6 text-primary pr-28">
+          <div className="text-base font-normal leading-6 text-primary pr-36">
             Amount
           </div>
         </div>
@@ -77,6 +77,7 @@ export default function BrandTab({ tabs }: TabProps) {
           <BrandRender
             campaigns={transactionHistoryTabsData[tabs[activeTab]].data}
           />
+
         ) : (
           <BrandItem tabData={transactionHistoryTabsData[tabs[activeTab]]} />
         )}

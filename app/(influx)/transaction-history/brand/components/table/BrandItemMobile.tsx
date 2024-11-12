@@ -14,25 +14,8 @@ export default function BrandItemMobile({
   const status = BrandTransactionStatuses[data?.status.toLowerCase()];
 
   return (
-    // <div className="flex items-center border-t py-5 pr-4 minDesktop:hidden">
-    //   <Image height={64} width={64} src={data.image} alt={data.title} />
-    //   <div className="ml-4 flex w-full flex-col gap-[2px]">
-    //     <div className="flex w-full items-center justify-between text-[10px]">
-    //       <p className={`${status.styles} bg-white font-medium`}>
-    //         {status.title}
-    //       </p>
-    //       <p className="text-grayish">{data.date}</p>
-    //     </div>
-    //     <a href={`campaigns/${data.id}`} className="font-medium text-primary">
-    //       {data.title}
-    //     </a>
-    //     <p className="text-[13px] font-medium text-primary">
-    //       {data[headers[3].key as keyof CampaignProps]}
-    //     </p>
-    //   </div>
-    // </div>
 
-    <div className="flex flex-col items-center justify-between border-b py-5 minDesktop:hidden ipadPro:hidden">
+    <div className="flex flex-col items-center justify-between border-b py-5 lg:hidden ipadPro:hidden ipadMiniAbove:hidden">
     <div className="w-full flex justify-between">
       <div className="flex gap-2">
         <Image height={64} width={64} src={data.image} alt={data.title} />
