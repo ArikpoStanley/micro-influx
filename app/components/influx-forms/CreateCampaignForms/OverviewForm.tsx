@@ -24,7 +24,7 @@ function OverviewForm({ onClick }: OverviewFormProps) {
     }
   };
   return (
-    <form className="flex flex-col text-[#999999] w-full  ">
+    <form className="flex flex-col text-[#999999] ipadPro:w-[55.25vw] ipadAir:w-full ipadMini:w-[65vw] ipadMiniAbove:p-5">
       <div>
         <p className="font-medium "> Overview</p>
         <Heading className="py-2 text-[25px] font-medium">

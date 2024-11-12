@@ -1,7 +1,7 @@
 import Image from "next/image";
 import React from "react";
 
-import { CampaignStatuses } from "@/data/appData";
+import { EarningStatuses } from "@/data/appData";
 import { CampaignProps, TableHeaderProps } from "@/types";
 
 import EarningsStatus from "../EarningsStatus";
@@ -13,10 +13,10 @@ export default function EarningsItemMobile({
   data: CampaignProps;
   headers: TableHeaderProps[];
 }) {
-  const status = CampaignStatuses[data.status.toLowerCase()];
+  const status = EarningStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="flex flex-col items-center justify-between border-b py-5 minDesktop:hidden">
+    <div className="flex flex-col items-center justify-between border-b py-5 ipadPro:hidden lg:hidden">
       <div className="w-full flex justify-between">
         <div className="flex gap-2 items-center">
           <Image height={64} width={64} src={data.image} alt={data.title} />
@@ -46,7 +46,7 @@ export default function EarningsItemMobile({
         >
           <path
             d="M4 17V19C4 19.5304 4.21071 20.0391 4.58579 20.4142C4.96086 20.7893 5.46957 21 6 21H18C18.5304 21 19.0391 20.7893 19.4142 20.4142C19.7893 20.0391 20 19.5304 20 19V17M7 11L12 16M12 16L17 11M12 16V4"
-            stroke="#0D98FE"
+            stroke="#BFBFBF"
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"

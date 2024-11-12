@@ -388,6 +388,16 @@ input ~ label .radio-border {
     left: 40px;
     bottom: 200px;
   }
+
+  .hero_man > .bg {
+    position: absolute;
+    bottom: 0px;
+    background: linear-gradient(to bottom, #69479d 45%, white);
+    width: 10%;
+    height: 72%;
+    /* clip-path: url(#hero); */
+  }
+  
   .hero-left_brand,
   .hero-right_brand,
   .hero-left_influencer,
@@ -453,8 +463,26 @@ input ~ label .radio-border {
   .hero_man > .bg-white {
     transform: scaleX(1.5);
     width: 100%;
-    left: -60px;
+    left: -10px;
   }
+
+  /* .hero_man > .bg {
+    position: absolute;
+    bottom: 0px;
+    background: linear-gradient(to bottom, #69479d 45%, white);
+    width: 90%;
+    height: 65%;
+    clip-path: url(#hero);
+  }
+  .hero_man > .bg-white {
+    position: absolute;
+    bottom: 0px;
+    background: linear-gradient(to bottom, transparent 45%, white 90%),
+      linear-gradient(to bottom, transparent 90%, white 92%);
+    width: 100%;
+    height: 65%;
+    clip-path: url(#hero);
+  } */
   .hero-header {
     margin-top: -150px;
     max-width: 100%;

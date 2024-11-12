@@ -37,7 +37,7 @@ const deliverables = [
 
 function PreviewDetails({ onClick }: PreviewDetailsProps) {
   return (
-    <div className="flex flex-col w-full text-[#999999]">
+    <div className="flex flex-col lg:w-full ipadPro:w-full w-full ipadMiniAbove:p-5 text-[#999999]">
       <div className="flex flex-row items-center bg-[#E7F5FF] p-1 rounded-t-[8px] lg:py-4 py-1 lg:px-10 md:px-5 ">
         <ShiningBulb />
         <Badge className="justify-between text-start md:text-[14px] lg:text-[14px] text-[10px] font-medium px-0 w-full">

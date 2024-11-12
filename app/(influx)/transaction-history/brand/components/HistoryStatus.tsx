@@ -17,5 +17,6 @@ export default function BrandStatus({
       {status?.title === "In Excrow" && EscrowStatusIcon()}
       <p>{status?.title}</p>
     </div>
+    
   );
 }
