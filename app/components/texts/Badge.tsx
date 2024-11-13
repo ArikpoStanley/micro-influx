@@ -24,7 +24,7 @@ function Badge({
   return (
     <div
       className={cn(
-        "inline-flex items-center justify-start rounded-lg px-3 py-[6px] text-center text-base",
+        "inline-flex items-center justify-start lg:rounded-lg rounded-[4px] px-1 py-[5px] text-center text-base",
         {
           "bg-blueDarker text-white": variant === "blueDarker",
           "bg-blueLight text-blueDarker": variant === "blueLight",

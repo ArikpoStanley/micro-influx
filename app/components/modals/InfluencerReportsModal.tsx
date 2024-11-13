@@ -50,6 +50,7 @@ export const InfluencerReportsModal: React.FC<ModalProps> = ({
                           fill="#0D98FE"
                         />
                       </svg>
+                      
 
                       <div className="flex items-center gap-2 whitespace-nowrap tracking-tighter text-greyLight">
                         <h5 className="left-6 lg:text-[16px] text-[14px] font-medium">

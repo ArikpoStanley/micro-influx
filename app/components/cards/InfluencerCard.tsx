@@ -16,6 +16,7 @@ function InfluencerCard() {
     <div className="mb-4 rounded-2xl bg-white p-6 shadow">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
+
           <Image
             height={48}
             width={48}
@@ -78,9 +79,9 @@ function InfluencerCard() {
 
       <div className="my-4 flex flex-col gap-2">
         <p className="text-sm font-bold text-blueDarker">Special Skills</p>
-        <div className="flex flex-wrap gap-2 items-center text-primary font-medium">
+        <div className="flex flex-row gap-2 items-center text-primary font-medium relative">
           {services.map((item, idx) => (
-              <Badge key={idx}>{item}</Badge>
+              <Badge key={idx} className="text-[12px] lg:text-sm relative">{item}</Badge>
             ))}
 
             + 2 more Skills
