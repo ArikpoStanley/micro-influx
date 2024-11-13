@@ -31,7 +31,10 @@ function SignInForm() {
   }, [isAuthenticated, router, userType]);
 
   return (
-    <form onSubmit={handleSubmit} className="w-full max-w-md">
+    <form
+      onSubmit={handleSubmit}
+      className="w-full max-w-[31.25rem] ipadPro:max-w-md"
+    >
       <div>
         <GoogleAuthButton disabled className="cursor-pointer">
           Sign in with Google
