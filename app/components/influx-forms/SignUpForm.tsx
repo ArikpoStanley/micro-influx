@@ -15,13 +15,13 @@ type SignUpFormProps = {
   company?: boolean;
 };
 
-type FormData = z.infer<typeof signUpSchema>;
+type FormData = z.infer<typeof signUpSchema> & { company?: boolean };
 
 type FormErrors = {
   [field in keyof FormData]?: { _errors: string[] };
 };
 
-function SignUpForm({ company }: SignUpFormProps) {
+function SignUpForm({ company = false }: SignUpFormProps) {
   const [formData, setFormData] = useState<FormData>({
     firstName: "",
     lastName: "",
@@ -29,6 +29,7 @@ function SignUpForm({ company }: SignUpFormProps) {
     email: "",
     password: "",
     confirmPassword: "",
+    company,
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -100,6 +101,7 @@ function SignUpForm({ company }: SignUpFormProps) {
 
         <InputField
           label="Email*"
+          type="email"
           labelClass="text-base"
           placeholder="Enter your Email"
           value={formData.email}

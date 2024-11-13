@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
@@ -8,14 +8,30 @@ import { CustomLink } from "@/components/texts";
 
 const Page: React.FC = () => {
   const inputRefs = useRef<Array<HTMLInputElement | null>>([]);
+  const [hasInput, setHasInput] = useState(false);
+
+  useEffect(() => {
+    if (!hasInput) {
+      inputRefs.current[0]?.focus();
+    }
+  }, [hasInput]);
 
   const handleChange = (
     index: number,
     event: React.ChangeEvent<HTMLInputElement>
   ) => {
     const { value } = event.target;
-    if (value.length > 0 && index < inputRefs.current.length - 1) {
-      inputRefs.current[index + 1]?.focus();
+
+    if (value.length > 0) {
+      setHasInput(true);
+      if (index < inputRefs.current.length - 1) {
+        inputRefs.current[index + 1]?.focus();
+      }
+    } else {
+      const isAnyFieldFilled = inputRefs.current.some(
+        (input) => input && input.value.length > 0
+      );
+      setHasInput(isAnyFieldFilled);
     }
   };
 
@@ -34,17 +50,17 @@ const Page: React.FC = () => {
 
   return (
     <>
-      <header className="mb-[40px]">
-        <p className="mb-[10px] text-sm font-medium text-blueDarker md:text-xl">
+      <header className="mb-[2.5rem]">
+        <p className="mb-[0.625rem] text-lg font-medium leading-[1.35rem] text-blueDarker">
           Verify Email
         </p>
-        <p className="text-nav font-normal">
+        <p className="max-w-[31.25rem] text-[0.875rem] font-normal leading-6 text-navyBlueNormal md:text-base minDesktop:text-[1.25rem] minDesktop:leading-8">
           Lorem ipsum dolor sit amet consectetur. Hendrerit senectus eget
           rhoncus neque tortor euismod in sed.
         </p>
       </header>
-      <form className="mb-[20px] space-y-[30px]">
-        <div className="hidden items-center gap-2 minDesktop:flex">
+      <form className="mb-[1rem] space-y-[1.875rem]">
+        <div className="hidden items-center gap-2 lg:flex">
           {[...Array(6)].map((_, index) => (
             <React.Fragment key={index}>
               <input
@@ -58,18 +74,19 @@ const Page: React.FC = () => {
                 onKeyDown={(e) => handleKeyDown(index, e)}
               />
               {index === 2 && (
-                <span className="inline-block h-[2px] w-4 bg-[#BFBFBF] align-middle text-lg"></span>
+                <span className="inline-block h-[0.125rem] w-4 bg-[#BFBFBF] align-middle text-lg"></span>
               )}
             </React.Fragment>
           ))}
         </div>
 
-        <div className="flex flex-col gap-[40px]">
-          <div className="md:hidden">
+        <div className="flex flex-col gap-[2.5rem]">
+          <div className="block lg:hidden">
             <InputField
               label="OTP*"
               placeholder="Enter OTP sent to you here"
               type="password"
+              labelClass="text-[0.875rem] leading-[1.4rem]"
             />
           </div>
 
@@ -77,7 +94,7 @@ const Page: React.FC = () => {
         </div>
       </form>
       <div className="flex w-full items-center justify-center gap-1 text-center">
-        <span className="text-[14px] font-medium text-blueDarker">
+        <span className="text-[0.875rem] font-medium text-blueDarker">
           Yet to an email?{" "}
         </span>
         <CustomLink href={""} className="cursor-pointer text-[#0D99FE]">
