@@ -31,8 +31,8 @@ function InfluencerCardSection() {
     },
     {
       name: "Location",
-      description: "World Wide",
-      options: ["World Wide", "Local", "Regional"],
+      description: "Worldwide",
+      options: ["Worldwide", "Local", "Regional"],
     },
   ];
 
@@ -43,11 +43,11 @@ function InfluencerCardSection() {
           <p className="text-base font-normal text-blueDarker">
             Advanced Filters:
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-2">
+          <div className="flex lg:flex-wrap items-center lg:gap-2 gap-1 relative">
             {advancedFilters.map((item, idx) => (
               <div key={idx} className="relative">
                 <div
-                  className="flex items-center gap-1 cursor-pointer bg-blueLight rounded-[10px] px-3 py-1"
+                  className="flex items-center gap-1 cursor-pointer bg-blueLight lg:rounded-[8px] rounded-[4px] px-1 py-1"
                   onClick={() => toggleDropdown(idx)}
                 >
                   <Badge className="text-sm md:text-base">

@@ -16,7 +16,7 @@ export default function TableColumn({
   const status = BrandTransactionStatuses[data.status.toLowerCase()];
 
   return (
-    <div className="hidden lg:flex justify-between items-center gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] ">
+    <div className="md:flex hidden justify-between items-center gap-2 border-b-[2px] border-t-[0.2px] px-6 py-4 text-[13px] ">
       <div className=" flex items-center gap-2">
         <Image height={64} width={64} src={data.image} alt={data.title} />
         <div className="flex flex-col gap-4">
@@ -39,7 +39,7 @@ export default function TableColumn({
         {data[headers[1].key as keyof CampaignProps]}
       </p>
       <HistoryStatus status={status} />
-      <div className="flex items-center gap-20">
+      <div className="flex items-center gap-16">
         <p className="font-medium text-navyBlueNormal">
           {data[headers[3].key as keyof CampaignProps]}
         </p>

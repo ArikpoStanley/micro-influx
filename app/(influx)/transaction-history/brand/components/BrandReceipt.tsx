@@ -34,27 +34,27 @@ export default function BrandReciept({
       </div>
 
 
-      <div className="flex flex-col gap-16 mt-5">
+      <div className="flex flex-col lg:gap-16 ipadPro:gap-4 mt-5">
        
-       <div className="flex flex-row justify-between items-start text-left  w-3/5">
+       <div className="flex lg:flex-row flex-col justify-between items-start text-left w-full ipadPro:w-3/5 minDesktop:w-3/5 lg-gap-0 gap-10">
        <div className="flex flex-col gap-2">
           <p className="text-[16px]">Campaign Title</p>
           <p className="font-bold text-[25px]">{campaign.title}</p>
         </div>
 
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-2 minDesktop:pb-0 pb-6">
           <p className="text-[16px]">Total Amount</p>
           <p className="font-bold text-[25px]">$2,500.00</p>
         </div>
 
-        <div className="hidden flex-col gap-2 minDesktop:flex">
+        <div className="hidden flex-col gap-2 minDesktop:flex lg:flex">
           <p className="text-[16px]">No of Influencers</p>
           <p className="font-bold text-[25px]">14</p>
         </div>
        </div>
 
         <div className="flex flex-row gap-20">
-        <div className="flex flex-col gap-2">
+        <div className="minDesktop:flex flex-col gap-2 hidden lg:hidden">
             <p className="text-[16px]">Start Date:</p>
             <p className="font-bold text-[25px]">{campaign.date}</p>
           </div>
@@ -66,7 +66,7 @@ export default function BrandReciept({
 
         {/* For mobile screens */}
 
-        <div className="flex justify-between minDesktop:hidden">
+        <div className="flex justify-between minDesktop:hidden ipadPro:w-1/3 ipadMini:w-1/3">
           <div className="flex flex-col gap-2">
             <p>Start Date:</p>
             <p className="font-bold">{campaign.date}</p>

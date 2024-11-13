@@ -109,7 +109,7 @@ const BarChart: React.FC = () => {
   return (
     <div className="w-full">
       <div className="my-2 flex flex-wrap gap-3 lg:gap-16 minDesktop:gap-16">
-        <div className="flex justify-around lg:gap-16 gap-10 minDesktop:gap-16">
+        <div className="flex justify-around gap-10 minDesktop:gap-28 items-center">
           <div>
             <p className="text-[11px] text-[#595959] fold:text-[13px]">
               Total Expenditure
@@ -138,7 +138,7 @@ const BarChart: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-0 lg-mb-0 mb-5">
+        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-0 lg-mb-0 ">
           <p className="lg:text-[11px] text-[10px] text-[#0D1821] fold:text-[13px] flex items-center gap-2 font-medium">
             <GoDotFill color="#0D98FE" />
             Total Payout
