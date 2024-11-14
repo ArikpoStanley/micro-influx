@@ -13,23 +13,14 @@ import {
 } from "@/components/influx-forms/CreateCampaignForms";
 import { Heading } from "@/components/texts";
 
-// Define the FormType union
-type FormType =
-  | "overview"
-  | "description"
-  | "scope"
-  | "deliverables"
-  | "targetAudience"
-  | "previewDetails";
+type FormType = "overview" | "description" | "scope" | "deliverables" | "targetAudience" | "previewDetails";
 
-// Define the CampaignForm type
 type CampaignForm = {
   formType: FormType;
   number: number;
   name: string;
 };
 
-// Create the forms data with the required structure
 const createCampaignForms: CampaignForm[] = [
   { formType: "overview", number: 1, name: "Overview" },
   { formType: "description", number: 2, name: "Description" },
@@ -46,21 +37,13 @@ function CreateCampaign() {
     overview: <OverviewForm onClick={() => handleNextForm("description")} />,
     description: <DescriptionForm onClick={() => handleNextForm("scope")} />,
     scope: <ScopeForm onClick={() => handleNextForm("deliverables")} />,
-    deliverables: (
-      <DeliverablesForm onClick={() => handleNextForm("targetAudience")} />
-    ),
-    targetAudience: (
-      <TargetAudienceForm onClick={() => handleNextForm("previewDetails")} />
-    ),
-    previewDetails: (
-      <PreviewDetails onClick={() => handleNextForm("overview")} />
-    ),
+    deliverables: <DeliverablesForm onClick={() => handleNextForm("targetAudience")} />,
+    targetAudience: <TargetAudienceForm onClick={() => handleNextForm("previewDetails")} />,
+    previewDetails: <PreviewDetails onClick={() => handleNextForm("overview")} />,
   };
 
   function handleNextForm(nextForm: FormType) {
-    const nextIndex = createCampaignForms.findIndex(
-      (form) => form.formType === nextForm
-    );
+    const nextIndex = createCampaignForms.findIndex((form) => form.formType === nextForm);
     setCurrentIndex(nextIndex);
     setForm(nextForm);
   }
@@ -74,13 +57,13 @@ function CreateCampaign() {
   }
 
   return (
-    <main className="flex flex-col lg:mx-6 ">
+    <main className="flex flex-col lg:mx-6 mx-4 sm:mx-2">
       {/* Header */}
-      <div className="flex w-full items-center justify-between">
+      <div className="flex w-full items-center justify-between mb-4">
         <div className="flex gap-2">
           <LuArrowLeft
             onClick={handleBackForm}
-            className="cursor-pointer size-6 text-blueDarker md:size-8"
+            className="cursor-pointer text-blueDarker text-lg md:text-2xl"
           />
           <Heading className="text-base font-medium md:text-2xl">
             Create a New Campaign
@@ -90,34 +73,32 @@ function CreateCampaign() {
           <Button variant="white" className="hidden md:block bg-transparent">
             Save to Draft
           </Button>
-          <LuMenu className="block size-4 font-bold text-blueDarker md:hidden" />
+          <LuMenu className="block text-lg font-bold text-blueDarker md:hidden" />
         </div>
       </div>
 
       {/* Body */}
       <div
-        className={`mt-4 md:rounded-2xl flex justify-around bg-white  ${
-          form === "previewDetails" ? "w-full " : "md:shadow-cardShadow flex-row gap-0 mt-4 md:py-10 lg:p-10 p-0"
+        className={`mt-4 md:rounded-2xl flex flex-col md:flex-row md:justify-around bg-white ${
+          form === "previewDetails"
+            ? "w-full"
+            : "md:shadow-cardShadow gap-4 p-4 md:gap-0 md:py-10 lg:p-10"
         }`}
       >
         {/* Left side list of forms */}
         {form !== "previewDetails" && (
-          <div className="hidden ipadPro:inline-block md:flex md:flex-col">
+          <div className="hidden md:flex md:flex-col w-full md:w-auto">
             {createCampaignForms.map((createCampaignForm, idx) => (
-              <div key={idx} className="mb-8 flex items-center lg:gap-4 gap-2">
+              <div key={idx} className="mb-4 lg:mb-8 flex items-center gap-2 lg:gap-4">
                 <span
-  className={`grid place-items-center rounded-full border-2 border-blueDarker p-1 
-              m-2 ${idx < currentIndex ? "bg-[#053559]" : ""} ${idx === currentIndex ? "bg-white" : ""}
-              w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12`}
->
+                  className={`grid place-items-center rounded-full border-2 border-blueDarker p-1 
+                    ${idx < currentIndex ? "bg-[#053559]" : ""} ${
+                    idx === currentIndex ? "bg-white" : ""
+                  }
+                    w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12`}
+                >
                   {idx === currentIndex ? (
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                    >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
                       <path
                         d="M4 20.0001V17.4801L17.875 3.58008L20.415 6.14308L6.52 20.0001H4ZM17.504 7.58808L19 6.11208L17.888 5.00008L16.412 6.49608L17.504 7.58808Z"
                         fill="#053559"
@@ -125,9 +106,14 @@ function CreateCampaign() {
                     </svg>
                   ) : idx < currentIndex ? (
                     <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M1.125 7.125L6.375 12.375L16.875 1.125" stroke="white" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path
+                        d="M1.125 7.125L6.375 12.375L16.875 1.125"
+                        stroke="white"
+                        strokeWidth="2.25"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
                     </svg>
-
                   ) : (
                     createCampaignForm.number
                   )}
@@ -136,7 +122,7 @@ function CreateCampaign() {
                 <p
                   className={`${
                     idx === currentIndex ? "text-blueDarker" : "text-whiteDark"
-                  } lg:text-[20px] text-[1.6vw] font-medium`}
+                  } text-sm md:text-lg lg:text-[20px] font-medium`}
                 >
                   {createCampaignForm.name}
                 </p>
