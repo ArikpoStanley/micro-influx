@@ -5,55 +5,23 @@ import { useState } from "react";
 import { z } from "zod";
 
 import { ROUTES } from "@/routes";
+import { signUpSchema } from "@/utils/validations/formSchemas";
 
 import { Button, GoogleAuthButton } from "../buttons";
 import { InputField, PasswordField } from "../inputs";
 import { CustomLink } from "../texts";
 
-const signUpSchema = z
-  .object({
-    firstName: z.string().min(1, "First Name is required."),
-    lastName: z.string().min(1, "Last Name is required."),
-    companyName: z.string().optional(),
-    email: z
-      .string()
-      .min(1, "Email is required.")
-      .email("Invalid email format."),
-    password: z
-      .string()
-      .min(1, "Password is required.")
-      .min(8, "Password must be at least 8 characters.")
-      .regex(
-        /(?=.*[a-z])/,
-        "Password must contain at least one lowercase letter."
-      )
-      .regex(
-        /(?=.*[A-Z])/,
-        "Password must contain at least one uppercase letter."
-      )
-      .regex(/(?=.*\d)/, "Password must contain at least one digit.")
-      .regex(
-        /(?=.*[@$!%*?&\-+_()/\\])/,
-        "Password must contain at least one special character."
-      ),
-    confirmPassword: z.string().min(1, "Confirm Password is required."),
-  })
-  .refine((data) => data.password === data.confirmPassword, {
-    path: ["confirmPassword"],
-    message: "Passwords do not match.",
-  });
-
 type SignUpFormProps = {
   company?: boolean;
 };
 
-type FormData = z.infer<typeof signUpSchema>;
+type FormData = z.infer<typeof signUpSchema> & { company?: boolean };
 
 type FormErrors = {
   [field in keyof FormData]?: { _errors: string[] };
 };
 
-function SignUpForm({ company }: SignUpFormProps) {
+function SignUpForm({ company = false }: SignUpFormProps) {
   const [formData, setFormData] = useState<FormData>({
     firstName: "",
     lastName: "",
@@ -61,6 +29,7 @@ function SignUpForm({ company }: SignUpFormProps) {
     email: "",
     password: "",
     confirmPassword: "",
+    company,
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -78,7 +47,7 @@ function SignUpForm({ company }: SignUpFormProps) {
       const newErrors = result.error.format() as FormErrors;
       setErrors(newErrors);
     } else {
-      console.log("Form submitted successfully:", formData);
+      // console.log("Form submitted successfully:", formData);
     }
   };
 
@@ -132,6 +101,7 @@ function SignUpForm({ company }: SignUpFormProps) {
 
         <InputField
           label="Email*"
+          type="email"
           labelClass="text-base"
           placeholder="Enter your Email"
           value={formData.email}
