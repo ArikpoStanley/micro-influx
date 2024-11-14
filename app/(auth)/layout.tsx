@@ -10,8 +10,8 @@ export default function Layout({
     <>
       {/* ipadPro:grid-cols-1 */}
       <main className="relative grid min-h-screen w-full grid-cols-1 justify-between lg:grid-cols-2">
-        <div className="grid w-full justify-center px-4 py-[3.5rem] md:items-center md:px-20">
-          <div className="h-full w-full">{children}</div>
+        <div className="grid w-full place-content-center px-4 py-[3.5rem] md:px-20">
+          <div className="w-full">{children}</div>
         </div>
         {/* ipadPro:hidden */}
         <div className="hidden lg:block">
