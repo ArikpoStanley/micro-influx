@@ -60,7 +60,7 @@ const Page: React.FC = () => {
         </p>
       </header>
       <form className="mb-[1rem] space-y-[1.875rem]">
-        <div className="hidden items-center gap-2 lg:flex">
+        <div className="hidden items-center justify-center gap-2 lg:flex">
           {[...Array(6)].map((_, index) => (
             <React.Fragment key={index}>
               <input
