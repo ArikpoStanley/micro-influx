@@ -9,6 +9,7 @@ import { tailedBackArrow } from "@/helpers/svgs";
 
 import EditProfileHeader from "../../components/EditProfileHeader";
 import EditProfileSideInfo from "../../components/EditProfileSideInfo";
+import { hamburgerMenu } from "@/helpers/svgs";
 
 export default function ProfieEditPage() {
   const router = useRouter();
@@ -27,7 +28,8 @@ export default function ProfieEditPage() {
         <div className="flex justify-between minDesktop:hidden">
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Edit Profile</h3>
-          <HeaderNotifBtns />
+          {/* <HeaderNotifBtns /> */}
+          {hamburgerMenu()}
         </div>
       </header>
       <div className="grid-cols-5 gap-4 midDesktop:grid">
