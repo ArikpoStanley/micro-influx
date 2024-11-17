@@ -189,7 +189,7 @@ export const EarningStatuses: { [key: string]: CampaignStatusProps } = {
 
 export const BrandTransactionStatuses: { [key: string]: BrandTransactionStatusesProps } = {
   ongoing: { title: "In Progress", styles: "bg-blueLight text-primary" },
-  completed: { title: "Paid Out", styles: "bg-blueish text-primary" },
+  completed: { title: "Paid Out", styles: "bg-blueish " },
   approved: {
     title: "In Excrow",
     styles: "bg-blueish text-primary",

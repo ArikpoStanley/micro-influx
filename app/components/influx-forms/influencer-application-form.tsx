@@ -19,6 +19,10 @@ const channels = [
     channel: "All Channels",
   },
   {
+    channel: "Instagram",
+    logo: "Instagram"
+  },
+  {
     channel: "Facebook",
     logo: "Facebook",
   },
@@ -28,7 +32,7 @@ const channels = [
   },
   {
     channel: "Tiktok",
-    logo: "Tiktok",
+    logo: "TikTok",
   },
   {
     channel: "Twitch",
@@ -70,7 +74,7 @@ function InfluencerApplicationForm({
               {channel.logo && (
                 <Image
                   src={`/images/socials/${channel.logo}.png`}
-                  alt=""
+                  alt={channel?.channel}
                   width={24}
                   height={24}
                   className="size-6"
@@ -101,8 +105,7 @@ function InfluencerApplicationForm({
         </div>
       </div>
       <div className="flex flex-col">
-        <Heading className="text-base font-medium">Attachments</Heading>
-        <Heading className="text-base font-medium">Images</Heading>
+        <Heading className="text-base font-medium mt-3">Images</Heading>
         <div className="flex flex-wrap gap-2 py-2">
           <UploadFile />
           <UploadFile />
