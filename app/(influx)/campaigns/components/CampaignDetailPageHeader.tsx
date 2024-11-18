@@ -1,13 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
-import { Button } from "@/components/buttons";
 import { OpenMessageButton } from "@/components/buttons/OpenMessageBtn";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { CampaignStatuses } from "@/data/appData";
 import { cashIcon, downArrowIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
-
-import CampaignStatus from "../components/CampaignStatus";
 import CampaignDetailsItems from "./CampaignDetailsItems";
+import Badge from "@/components/texts/Badge";
 
 export default function CampaignDetailPageHeader({
   campaign,
@@ -26,22 +22,19 @@ export default function CampaignDetailPageHeader({
             <div>
               <OpenMessageButton>Open Campaign</OpenMessageButton>
             </div>
-            {/* <SquareButton text='Open Campaign' onClick={() => {
-                            //TODO: implement this method
-                        }} userType={userType} /> */}
-
             <button className="flex items-center gap-1 text-[10px] minDesktop:text-[13px]">
               Show More Details <span>{downArrowIcon()}</span>
             </button>
           </div>
         ) : (
           <div className="flex items-center justify-between">
-            <CampaignStatus
-              status={CampaignStatuses[campaign.status.toLowerCase()]}
-            />
-            <p className="text-[10px] minDesktop:text-[13px]">
-              Posted {campaign.posted}
-            </p>
+            <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">Completed Campaign</Badge>
+            <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[42%] right-2 bg-white ">
+          <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
+            Show More Details 
+          </p>
+          <span>{downArrowIcon()}</span>
+          </div>
           </div>
         )}
       </div>
@@ -58,9 +51,6 @@ export default function CampaignDetailPageHeader({
             >
               {campaign.title}
             </h4>
-            <div className="hidden minDesktop:block">
-              <ShareCampaignBtn userType={userType} />
-            </div>
             <div className="text-white minDesktop:hidden">{shareIcon()}</div>
           </div>
           <div className="mt-2 gap-10 minDesktop:flex">
@@ -71,7 +61,7 @@ export default function CampaignDetailPageHeader({
               <h6 className="text-[13px] font-bold minDesktop:text-xl">
                 {campaign.fee}
               </h6>
-              <p className="text-[10px]">(+including product samples).</p>
+              <p className="lg:text-[12px] text-[10px]">(+including product samples).</p>
             </div>
 
             <div className="hidden minDesktop:block">
@@ -83,9 +73,9 @@ export default function CampaignDetailPageHeader({
       <div className="mt-1 minDesktop:hidden">
         <CampaignDetailsItems userType={userType} campaign={campaign} />
       </div>
-      <div className="mt-4 minDesktop:hidden">
+      {/* <div className="mt-4 minDesktop:hidden">
         <Button variant="white">Open Message</Button>
-      </div>
+      </div> */}
     </div>
   );
 }

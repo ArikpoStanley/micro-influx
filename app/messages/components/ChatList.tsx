@@ -48,7 +48,7 @@ export default function ChatListComponent(props: Props) {
           />
         </div>
       </div>
-      <div className="chat max-h-[70vh] overflow-y-auto">
+      <div className="chat max-h-[74.5vh] overflow-y-auto">
         <div className="flex items-center gap-2 px-4 pt-4 text-primary">
           <div>{pinIcon()}</div>
           <p className="text-[12px]">Pinned</p>
