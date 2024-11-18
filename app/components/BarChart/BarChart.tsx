@@ -108,8 +108,8 @@ const BarChart: React.FC = () => {
 
   return (
     <div className="w-full">
-      <div className="my-2 flex flex-wrap gap-3 lg:gap-16 minDesktop:gap-16">
-        <div className="flex justify-around gap-10 minDesktop:gap-28 items-center">
+      <div className="my-2 flex flex-wrap gap-3 lg:gap-20 minDesktop:gap-24 ">
+        <div className="flex justify-around gap-10 minDesktop:gap-28 items-center pt-4">
           <div>
             <p className="text-[11px] text-[#595959] fold:text-[13px]">
               Total Expenditure
@@ -138,7 +138,7 @@ const BarChart: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-0 lg-mb-0 ">
+        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-1 lg-mb-0 pt-4">
           <p className="lg:text-[11px] text-[10px] text-[#0D1821] fold:text-[13px] flex items-center gap-2 font-medium">
             <GoDotFill color="#0D98FE" />
             Total Payout
@@ -158,21 +158,21 @@ const BarChart: React.FC = () => {
       {/* Only render Bar chart if patternData is available */}
       {patternData && <Bar options={options} data={patternData} />}
 
-      <div className="mt-6 flex flex-col gap-2 border-t py-6 pr-4 text-[12px] minDesktop:flex-row minDesktop:items-center">
+      <div className="mt-6 flex flex-col justify-between border-t py-6 pr-4 text-[18px] minDesktop:flex-row minDesktop:items-center w-full">
         <h6 className="font-bold text-primary">January Summary:</h6>
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Payout</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$500</p>
         </div>
 
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Fund in Escrow</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$350</p>
         </div>
 
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Expenditure</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$850</p>

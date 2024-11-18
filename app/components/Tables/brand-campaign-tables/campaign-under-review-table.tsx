@@ -11,63 +11,63 @@ function CampaignsUnderReviewTable() {
     {
       key: "1",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
     {
       key: "2",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Fix Campaign",
       slots: "984k Influencer Slots",
     },
     {
       key: "3",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
     {
       key: "4",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
     {
       key: "5",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Fix Campaign",
       slots: "984k Influencer Slots",
     },
     {
       key: "6",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
     {
       key: "7",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
     {
       key: "8",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Fix Campaign",
       slots: "984k Influencer Slots",
     },
     {
       key: "9",
       title: "TechGuru Tech Review Series",
-      date: "26 Days",
+      date: "Feb 25, 2022",
       status: "Under Review",
       slots: "984k Influencer Slots",
     },
@@ -117,6 +117,7 @@ function CampaignsUnderReviewTable() {
         dataSource={dataSource}
         columns={columns}
         className="custom-table"
+        pagination={{ position: ["bottomCenter"] }}
       />
     </div>
   );
