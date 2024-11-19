@@ -1,5 +1,3 @@
-import React from "react";
-
 import { Image } from "antd";
 
 import { dot, starFill, starOutline } from "@/helpers/svgs";
@@ -28,20 +26,26 @@ export default function InfluencerReviewCard() {
           {Array(4)
             .fill(0)
             .map((_, index: number) => (
-              <div key={index}>{starFill()}</div>
+              <div key={index} className="h-4 w-4">
+                {starFill()}
+              </div>
             ))}
           {Array(1)
             .fill(0)
             .map((_, index: number) => (
-              <div key={index}>{starOutline()}</div>
+              <div key={index} className="h-4 w-4">
+                {starOutline()}
+              </div>
             ))}
-          <p className="">4.0</p>
+          <p className="font-sf text-sm font-medium leading-[1.4rem]">4.0</p>
         </div>
         <div className="flex items-center gap-2 minDesktop:hidden">
           {Array(1)
             .fill(0)
             .map((_, index: number) => (
-              <div key={index}>{starFill()}</div>
+              <div key={index} className="h-4 w-4">
+                {starFill()}
+              </div>
             ))}
           {/* {Array(1).fill(0).map((_, index: number) => (<div key={index}>{starOutline()}</div>))} */}
           <p className="text-sm font-medium text-blueDarker">4.0</p>
