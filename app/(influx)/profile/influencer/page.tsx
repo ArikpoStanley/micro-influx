@@ -1,34 +1,32 @@
 "use client";
 
-import React from "react";
-
+import InfluencerReviewSection from "@/components/InfluencerReviewSection";
+import StatSection from "@/components/StatSection";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 
 import ActiveAccount from "../components/ActiveAccount";
 import BioSection from "../components/BioSection";
-import InfluencerReviewSection from "../components/InfluencerReviewSection";
 import PreviousCollaboration from "../components/PreviousCollaboration";
 import ProfileHeader from "../components/ProfileHeader";
 import RateCardSection from "../components/RateCardSection";
 import SpecialSkillsSection from "../components/SpecialSkillsSection";
-import StatSection from "../components/StatSection";
 
 export default function ProfiePage() {
   return (
     <>
       <header className="hidden justify-between minDesktop:flex">
-        <h3 className="text-[31px] font-medium text-primary">My Profile</h3>
+        <h3 className="text-[1.9375rem] font-medium text-primary">Profile</h3>
         <HeaderNotifBtns />
       </header>
 
-      <ProfileHeader />
+      <ProfileHeader isInfluencer={true} />
 
-      <div className="flex flex-col gap-2 minDesktop:flex-row">
+      <div className="flex w-full flex-col justify-center xl:flex-row xl:gap-2 maxDesktop:justify-start">
         <BioSection />
         <SpecialSkillsSection />
       </div>
 
-      <div className="grid-cols-3 gap-4 minDesktop:grid">
+      <div className="ultraWide:grid-rows-[800px] w-full items-start gap-4 xl:mb-6 xl:grid xl:grid-cols-[1fr_21.75rem] xl:grid-rows-[630px] 2xl:grid-rows-[700px]">
         <StatSection />
         <ActiveAccount />
       </div>
@@ -36,7 +34,7 @@ export default function ProfiePage() {
         <RateCardSection />
       </div>
 
-      <div className="flex flex-col-reverse gap-2 minDesktop:flex-row">
+      <div className="flex flex-col-reverse gap-2 xl:flex-row">
         <InfluencerReviewSection />
         <PreviousCollaboration />
       </div>

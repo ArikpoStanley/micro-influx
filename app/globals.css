@@ -388,7 +388,7 @@ input ~ label .radio-border {
     left: 40px;
     bottom: 200px;
   }
-  
+
   .hero-left_brand,
   .hero-right_brand,
   .hero-left_influencer,
@@ -554,4 +554,24 @@ input ~ label .radio-border {
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
+}
+
+/* side navigation */
+
+.side-nav-open {
+  animation: navOpen 0.3s ease-in-out;
+}
+.side-nav-open .side-bar-content {
+  animation: navContentOpen 0.3s ease-in-out;
+}
+
+@keyframes navOpen {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes navContentOpen {
+  from {
+    transform: translateX(300px);
+  }
 }

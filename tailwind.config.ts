@@ -47,7 +47,8 @@ const config: Config = {
         ipadMiniAbove: "760px",
         ipadAir: { min: "820px", max: "1180px" },
         ipadPro: { min: "1024px", max: "1366px" },
-        ipadMini: {min: "768px", max:"1023px"}
+        ipadMini: { min: "768px", max: "1023px" },
+        ultraWide: "2000px",
       },
       fontFamily: {
         sf: ["var(--font-sf-pro)"],

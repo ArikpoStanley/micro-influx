@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
+
 import { faker } from "@faker-js/faker";
-import { GoDotFill } from "react-icons/go";
-import { BiChevronDown } from "react-icons/bi";
 import {
   BarElement,
   CategoryScale,
@@ -11,16 +10,12 @@ import {
   Tooltip,
 } from "chart.js";
 import { Bar } from "react-chartjs-2";
+import { BiChevronDown } from "react-icons/bi";
+import { GoDotFill } from "react-icons/go";
 
 import { dot } from "@/helpers/svgs";
 
-ChartJS.register(
-  CategoryScale,
-  LinearScale,
-  BarElement,
-  Title,
-  Tooltip,
-);
+ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip);
 
 export const options = {
   plugins: {
@@ -41,16 +36,26 @@ export const options = {
 };
 
 const labels = [
-  "Jan", "Feb", "Mar", "Apr", "May", "June", 
-  "July", "Aug", "Sept", "Oct", "Nov", "Dec"
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "June",
+  "July",
+  "Aug",
+  "Sept",
+  "Oct",
+  "Nov",
+  "Dec",
 ];
 
 // Function to create the striped pattern with two colors
 function createStripedPattern(
-  baseColor = "#0A72BF", 
-  stripeColor = "#053559", 
-  stripeWidth = 5, 
-  gapWidth = 3
+  baseColor = "#0A72BF",
+  stripeColor = "#053559",
+  stripeWidth = 3,
+  gapWidth = 2
 ): CanvasPattern | null {
   const patternCanvas = document.createElement("canvas");
   patternCanvas.width = stripeWidth + gapWidth;
@@ -107,9 +112,9 @@ const BarChart: React.FC = () => {
   }, []);
 
   return (
-    <div className="w-full">
-      <div className="my-2 flex flex-wrap gap-3 lg:gap-20 minDesktop:gap-24 ">
-        <div className="flex justify-around gap-10 minDesktop:gap-28 items-center pt-4">
+    <div className="h-full w-full">
+      <div className="my-2 flex flex-wrap gap-3 lg:gap-16 minDesktop:gap-16">
+        <div className="flex items-center justify-around gap-10 minDesktop:gap-28">
           <div>
             <p className="text-[11px] text-[#595959] fold:text-[13px]">
               Total Expenditure
@@ -138,27 +143,29 @@ const BarChart: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-row lg:flex-col items-baseline gap-5 lg:gap-1 lg-mb-0 pt-4">
-          <p className="lg:text-[11px] text-[10px] text-[#0D1821] fold:text-[13px] flex items-center gap-2 font-medium">
+        <div className="lg-mb-0 flex flex-row items-baseline gap-5 lg:flex-col lg:gap-0">
+          <p className="flex items-center gap-2 text-[10px] font-medium text-[#0D1821] lg:text-[11px] fold:text-[13px]">
             <GoDotFill color="#0D98FE" />
             Total Payout
           </p>
-          <h2 className="lg:text-[11px] text-[10px] text-[#0D1821] mt-2 fold:text-[13px] flex items-center gap-2 font-medium">
+          <h2 className="mt-2 flex items-center gap-2 text-[10px] font-medium text-[#0D1821] lg:text-[11px] fold:text-[13px]">
             <GoDotFill color="#053559" />
             Total Fund in Escrow
           </h2>
         </div>
       </div>
 
-      <div className="float-end items-center lg:flex hidden">
-        <p className="text-[#053559] text-[16px] font-bold">2034</p>
+      <div className="float-end hidden items-center lg:flex">
+        <p className="text-[16px] font-bold text-[#053559]">2034</p>
         <BiChevronDown size={30} color="#053559" />
       </div>
 
       {/* Only render Bar chart if patternData is available */}
-      {patternData && <Bar options={options} data={patternData} />}
+      {patternData && (
+        <Bar options={options} data={patternData} height={"95%"} />
+      )}
 
-      <div className="mt-6 flex flex-col justify-between border-t py-6 pr-4 text-[18px] minDesktop:flex-row minDesktop:items-center w-full">
+      <div className="mt-6 flex w-full flex-col gap-2 border-t py-4 pr-4 text-[12px] md:py-6 minDesktop:flex-row minDesktop:items-center minDesktop:justify-evenly">
         <h6 className="font-bold text-primary">January Summary:</h6>
         <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Payout</p>
