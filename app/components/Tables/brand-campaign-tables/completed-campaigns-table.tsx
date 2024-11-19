@@ -116,6 +116,7 @@ function CompletedCampaignsTable() {
         dataSource={dataSource}
         columns={columns}
         className="custom-table"
+        pagination={{ position: ["bottomCenter"] }}
       />
       ;
     </div>

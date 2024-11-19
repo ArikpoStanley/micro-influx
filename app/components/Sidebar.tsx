@@ -96,7 +96,7 @@ export default function Sidebar() {
     },
   };
   return (
-    <aside className="chat hidden max-w-80 overflow-y-auto rounded-r-2xl px-4 py-10 shadow-md scrollbar-none minDesktop:block minDesktop:max-h-screen minDesktop:rounded-none minDesktop:p-10">
+    <aside className="chat hidden max-w-80 overflow-y-auto rounded-r-2xl px-4 py-10 shadow border scrollbar-none minDesktop:block minDesktop:max-h-screen minDesktop:rounded-none minDesktop:p-10">
       <div>
         <a href="/">
           <Heading className="text-[18px] font-bold">Micro-Influx</Heading>

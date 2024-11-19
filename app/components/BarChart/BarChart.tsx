@@ -167,19 +167,19 @@ const BarChart: React.FC = () => {
 
       <div className="mt-6 flex w-full flex-col gap-2 border-t py-4 pr-4 text-[12px] md:py-6 minDesktop:flex-row minDesktop:items-center minDesktop:justify-evenly">
         <h6 className="font-bold text-primary">January Summary:</h6>
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Payout</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$500</p>
         </div>
 
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Fund in Escrow</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$350</p>
         </div>
 
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-3">
           <p className="text-[#595959]">Total Expenditure</p>
           <div className="hidden minDesktop:block">{dot()}</div>
           <p className="font-bold text-primary">$850</p>
