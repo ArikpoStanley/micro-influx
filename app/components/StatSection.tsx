@@ -6,7 +6,7 @@ import { CustomLink } from "./texts";
 
 export default function StatSection() {
   return (
-    <div className="col-span-2 -mx-5 bg-white px-6 py-2 minDesktop:mx-0 minDesktop:my-2 minDesktop:rounded-2xl minDesktop:py-4 minDesktop:shadow">
+    <div className="col-span-1 h-max w-full bg-white px-2 py-2 md:my-2 md:rounded-2xl md:px-6 md:shadow minDesktop:mx-0 minDesktop:py-4">
       <div className="mb-6 flex items-center justify-between border-b py-4">
         <h1 className="font-medium text-primary minDesktop:text-xl">
           Financial Overview
@@ -15,7 +15,7 @@ export default function StatSection() {
           href={"#"}
           rightIcon={<TbExternalLink className="size-4 text-blueNormal" />}
         >
-          View All Transaction
+          View all Transaction
         </CustomLink>
       </div>
       <BarChart />

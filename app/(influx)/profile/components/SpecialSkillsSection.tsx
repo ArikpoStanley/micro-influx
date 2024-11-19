@@ -2,10 +2,10 @@ import { dot } from "@/helpers/svgs";
 
 export default function SpecialSkillsSection() {
   return (
-    <div className="-mx-5 w-[412px] bg-white px-6 py-2 minDesktop:mx-0 minDesktop:my-2 minDesktop:rounded-2xl minDesktop:py-4 minDesktop:shadow">
+    <div className="w-full bg-white px-2 py-2 md:mx-0 md:my-2 md:rounded-2xl md:px-6 md:shadow minDesktop:py-4 maxDesktop:max-w-[412px]">
       <div className="mb-6 flex items-center justify-between border-b py-2">
         <h1 className="font-medium text-primary minDesktop:text-xl">
-          Special skills
+          Special Skills
         </h1>
       </div>
 

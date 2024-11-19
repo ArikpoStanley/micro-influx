@@ -1,5 +1,3 @@
-import React from "react";
-
 import { downArrow, instagramIcon, linkIcon } from "@/helpers/svgs";
 
 import Badge from "../texts/Badge";
@@ -8,16 +6,17 @@ export default function ActiveAccountCard() {
   return (
     <div className="my-4 flex items-center justify-between minDesktop:my-6">
       <div className="flex items-center gap-2">
-        {instagramIcon()}
+        <div className="h-[32px] w-[32px]"> {instagramIcon()}</div>
+
         <div>
           {" "}
           <p className="text-[16px] text-blueDarker">@Olivia_Jacobs</p>
-          <div className="flex gap-1">
+          <div className="flex items-center gap-2">
             <p className="rounded text-[14px] text-whiteDarker">
               30.4k Followers
             </p>
-            <Badge className="h-[26px] w-[92px] p-[0px]">
-              <p className="flex gap-2 text-[14px] font-normal text-blueDarker">
+            <Badge className="flex w-min items-center justify-center rounded-[0.25rem] py-[2px]">
+              <p className="flex w-full items-center justify-center gap-2 text-[14px] font-normal text-blueDarker">
                 Audience{downArrow()}
               </p>{" "}
             </Badge>
