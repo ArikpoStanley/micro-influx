@@ -75,7 +75,10 @@ export default function MobileSideNav() {
     },
   };
   return (
-    <aside className="chat w-full overflow-y-auto rounded-r-2xl px-4 py-10 shadow-md scrollbar-none" onClick={(event) => event.stopPropagation()}>
+    <aside
+      className="chat w-full overflow-y-auto rounded-r-2xl px-4 py-10 shadow-md scrollbar-none"
+      onClick={(event) => event.stopPropagation()}
+    >
       <div>
         <div className="flex items-center justify-between">
           <a href="/">
