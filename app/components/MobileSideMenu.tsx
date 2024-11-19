@@ -6,8 +6,8 @@ import { ButtonOptionProps, LinkProps } from "@/types";
 import AuthButton from "./buttons/AuthButton";
 
 const authOptions: Array<ButtonOptionProps> = [
-  { name: "Login", path: "/login", type: "outline" },
-  { name: "Sign Up", path: "/signup", type: "secondary" },
+  { name: "Login", path: "/log-in", type: "outline" },
+  { name: "Sign Up", path: "/registration", type: "secondary" },
 ];
 
 export default function MobileSideMenu({

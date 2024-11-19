@@ -55,7 +55,7 @@ export const hows: Array<HowProps> = [
 
 export const GetStartedBtnOptions: ButtonOptionProps = {
   name: "Get Started",
-  path: "/signup",
+  path: "/registration",
   type: "primary",
 };
 
