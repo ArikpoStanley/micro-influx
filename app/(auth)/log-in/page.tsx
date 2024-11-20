@@ -2,7 +2,7 @@ import LogInForm from "@/components/influx-forms/LogInForm";
 
 function page() {
   return (
-    <div>
+    <div className="w-full">
       <header className="mb-[1.5rem] md:mb-[2.5rem]">
         <p className="mb-[0.625rem] text-[1.125rem] font-medium text-primary minDesktop:text-[1.5rem]">
           Log In

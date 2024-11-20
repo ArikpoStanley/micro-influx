@@ -14,6 +14,7 @@ interface SelectProps {
   defaultValue?: any;
   // value?: string | number;
   onChange?: (value: string | number | any) => void;
+  className?: string;
 }
 
 export default function FormSelect(props: SelectProps) {
@@ -26,7 +27,9 @@ export default function FormSelect(props: SelectProps) {
         onChange={props.onChange}
         placeholder={props.placeholder ?? ""}
         options={props.options}
-        className="h-12 w-full border-2 text-blueDarker placeholder-whiteDark placeholder:text-base focus:border-blueDarker focus:ring-blueDarker"
+        className={`h-12 w-full border-2 text-blueDarker placeholder-whiteDark placeholder:text-base focus:border-blueDarker focus:ring-blueDarker ${
+          props.className ?? ""
+        }`}
       />
     </div>
   );
