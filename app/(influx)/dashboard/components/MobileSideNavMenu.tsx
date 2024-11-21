@@ -4,7 +4,7 @@ import MobileSideNav from "@/components/MobileSideNav";
 import { cn } from "@/helpers/utility";
 import { useGlobalStore } from "@/stores/globalStore";
 
-const mobileBreakPoint = 768;
+const ipadBreakPoint = 1040;
 const MobileSideNavMenu = () => {
   const { showSideNav, setShowSideNav } = useGlobalStore((state) => ({
     showSideNav: state.showSideNav,
@@ -24,17 +24,18 @@ const MobileSideNavMenu = () => {
 
   useEffect(() => {
     // close the side nav when the window resizes
-    window.addEventListener("resize", () => {
-      if (window.innerWidth > mobileBreakPoint) {
+    const callback: ResizeObserverCallback = (entries) => {
+      const body = entries[0];
+      if (body.contentRect.width > ipadBreakPoint && showSideNav) {
         setShowSideNav("false");
       }
-    });
-    return () => {
-      window.removeEventListener("resize", () => {
-        setShowSideNav("false");
-      });
     };
-  });
+    const observer = new ResizeObserver(callback);
+    observer.observe(document.body);
+    return () => {
+      observer.disconnect();
+    };
+  }, [setShowSideNav, showSideNav]);
   return (
     <div
       className={cn(
