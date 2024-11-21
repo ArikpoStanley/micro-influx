@@ -1,5 +1,3 @@
-import React from "react";
-
 import { searchIcon } from "../helpers/svgs";
 
 type Props = {
@@ -8,7 +6,7 @@ type Props = {
 
 export default function SearchBar(props: Props) {
   return (
-    <div className="hidden h-11 max-w-[450px] rounded-l-lg bg-[#E7F5FF] md:w-[450px] lg:h-[50px] minDesktop:flex minDesktop:max-w-[450px]">
+    <div className="hidden h-11 max-w-[28.125rem] rounded-l-lg bg-[#E7F5FF] md:w-[28.125rem] lg:h-[3.125rem] minDesktop:flex minDesktop:max-w-[28.125rem]">
       <input
         type="search"
         placeholder={props.placeholder ?? "Search Description"}
@@ -45,7 +43,7 @@ export function SearchBarMobile() {
       <input
         type="search"
         placeholder="Search Campaigns"
-        className="h-full w-full rounded-lg bg-[#E7F5FF] pl-9 placeholder:text-[13px] placeholder:font-medium placeholder:text-primary"
+        className="h-full w-full rounded-lg bg-[#E7F5FF] pl-9 placeholder:text-[0.8125rem] placeholder:font-medium placeholder:text-primary"
       />
     </div>
   );
@@ -53,7 +51,7 @@ export function SearchBarMobile() {
 
 export function SkillsSearchBar(props: Props) {
   return (
-    <div className="flex h-[50px] rounded-lg border">
+    <div className="flex h-[3.125rem] rounded-lg border">
       <input
         type="search"
         placeholder={props.placeholder ?? "Search Description"}
