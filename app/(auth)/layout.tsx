@@ -8,17 +8,17 @@ export default function Layout({
 }>) {
   return (
     <>
-      {/* ipadPro:grid-cols-1 */}
-      <main className="relative grid min-h-screen w-full grid-cols-1 justify-between lg:grid-cols-2">
-        <div className="grid w-full place-content-center px-4 py-[3.5rem] md:px-20">
-          <div className="w-full">{children}</div>
+      <main className="relative grid w-full grid-cols-1 justify-between lg:grid-cols-2">
+        <div className="flex min-h-screen w-full items-center justify-center">
+          <div className="w-full px-4 md:px-20">
+            <div className="w-full">{children}</div>
+          </div>
         </div>
-        {/* ipadPro:hidden */}
-        <div className="hidden lg:block">
-          {" "}
-          <div className="relative flex h-full w-full flex-col bg-[url('/images/auth-image.png')] bg-cover bg-center bg-no-repeat pt-[142.222222%]">
+
+        <div className="hidden lg:block lg:h-full">
+          <div className="fixed top-0 h-full w-1/2 bg-[url('/images/auth-image.png')] bg-cover bg-[center_33%] bg-no-repeat pt-16">
             <div className="absolute bottom-0 left-0 right-0 h-full bg-auth-sidebar-gradient"></div>
-            <div className="absolute bottom-0 left-0 right-0 z-50 flex flex-col px-[2.875rem] text-white">
+            <div className="absolute bottom-0 left-0 right-0 z-50 flex flex-col px-[2.875rem] pb-[1.5625rem] text-white ipadAir:pb-[5.3125rem]">
               <p className="text-[2rem] font-medium leading-[2.4rem]">
                 Expand Your Reach And Spotlight Talents With Us!
               </p>
@@ -29,7 +29,7 @@ export default function Layout({
                 Choose your path and sign up today to start your journey with
                 us. The spotlight is yours – let's make it shine!
               </p>
-              <div className="mb-[5.3125rem]">
+              <div>
                 <div className="flex">
                   <Image
                     src="/svgs/auth-ellipse-1.svg"
