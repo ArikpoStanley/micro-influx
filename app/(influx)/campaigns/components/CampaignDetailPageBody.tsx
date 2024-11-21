@@ -1,5 +1,4 @@
 import React from "react";
-
 import CampaignChannels from "@/components/CampaignChannels";
 
 export default function CampaignDetailPageBody() {

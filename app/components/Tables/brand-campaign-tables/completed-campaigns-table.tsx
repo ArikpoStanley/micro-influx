@@ -118,7 +118,6 @@ function CompletedCampaignsTable() {
         className="custom-table"
         pagination={{ position: ["bottomCenter"] }}
       />
-      ;
     </div>
   );
 }

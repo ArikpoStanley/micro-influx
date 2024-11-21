@@ -20,7 +20,7 @@ function BulbIcon() {
 }
 function DescriptionForm({ onClick }: DescriptionFormProps) {
   return (
-    <form className="text-[#999999] lg:w-full ipadPro:w-[55.25vw] ipadAir:w-full ipadMini:w-[65vw] ipadMiniAbove:p-5">
+    <form className="flex flex-col text-[#999999] ipadMini:w-full xl:w-[40vw] ipadMiniAbove:p-5">
       <div className="">
         <p className="font-medium ">Description</p>
         <Heading className="py-2 text-[18px] font-medium">

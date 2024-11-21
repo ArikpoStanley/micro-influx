@@ -89,13 +89,13 @@ function CreateCampaign() {
         {form !== "previewDetails" && (
           <div className="hidden md:flex md:flex-col w-full md:w-auto">
             {createCampaignForms.map((createCampaignForm, idx) => (
-              <div key={idx} className="mb-4 lg:mb-8 flex items-center gap-2 lg:gap-4">
+              <div key={idx} className="mb-4 lg:mb-8 flex items-center gap-1 lg:gap-4">
                 <span
-                  className={`grid place-items-center rounded-full border-2 border-blueDarker p-1 
+                  className={`grid place-items-center rounded-full border-2 border-blueDarker
                     ${idx < currentIndex ? "bg-[#053559]" : ""} ${
                     idx === currentIndex ? "bg-white" : ""
                   }
-                    w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12`}
+                    w-8 h-8 md:w-8 md:h-8 lg:w-10 lg:h-10`}
                 >
                   {idx === currentIndex ? (
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -122,7 +122,7 @@ function CreateCampaign() {
                 <p
                   className={`${
                     idx === currentIndex ? "text-blueDarker" : "text-whiteDark"
-                  } text-sm md:text-lg lg:text-[20px] font-medium`}
+                  } text-[14px] lg:text-[20px] font-medium`}
                 >
                   {createCampaignForm.name}
                 </p>

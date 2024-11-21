@@ -38,8 +38,8 @@ function InfluencerApplicationFormPage() {
         </button>
       </div>
       <InfluencerApplicationHeader campaign={campaign} userType="brand" />
-      <div className="md:shadow-cardShadow mt-4 bg-white px-4 py-4 md:flex md:gap-[100px] md:rounded-2xl md:px-20 md:py-10">
-        <div className="flex gap-16 md:w-[45%]">
+      <div className="md:shadow-cardShadow mt-4 bg-white px-4 py-4 md:flex md:gap-[60px] md:rounded-2xl md:px-8 md:py-10">
+        <div className="flex lg:gap-16 md:w-[45%]">
           <div>
             <Heading className="text-[18px] font-medium">
               Let’s Start with a strong title and campaign type.
