@@ -1,6 +1,5 @@
 import Image from "next/image";
 import React from "react";
-
 import { CampaignStatuses } from "@/data/appData";
 import { CampaignProps, TableHeaderProps } from "@/types";
 
