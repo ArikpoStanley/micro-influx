@@ -16,7 +16,7 @@ export default function ExploreCampaignsSection() {
       <div className="mt-4 hidden minDesktop:block">
         <ExploreHeader />
         <div
-          className={`mt-4 ${view === "grid" ? "grid grid-cols-3 gap-4 ipadAir:grid-cols-2" : ""}`}
+          className={`mt-4 ${view === "grid" ? "grid grid-cols-2 gap-4 2xl:grid-cols-4 maxDesktop:grid-cols-3 ipadAir:grid-cols-2" : ""}`}
         >
           {Campaigns.map((campaign, index) => {
             return view === "list" ? (
