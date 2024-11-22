@@ -1,5 +1,5 @@
 import Image from "next/image";
-import React, { useState } from "react";
+import { useState } from "react";
 
 import { Button } from "@/components/buttons";
 import { InputField } from "@/components/inputs";
@@ -86,13 +86,14 @@ export default function EditProfileFormInfluencer() {
     <div>
       <div className="flex flex-col gap-2">
         <Heading>Personal Information</Heading>
-        <div className="grid gap-2 minDesktop:grid-cols-2 minDesktop:gap-4">
+        <div className="grid gap-2 md:grid-cols-2 minDesktop:gap-4">
           <InputField label="First Name" />
           <InputField label="Last Name" />
         </div>
-        <div className="grid gap-2 minDesktop:grid-cols-2 minDesktop:gap-4">
+        <div className="grid items-center gap-2 md:grid-cols-2 minDesktop:gap-4">
           <InputField label="Influencing Category" />
           <FormSelect
+            className="!h-[3.125rem] w-full border border-primary md:mt-[0.4375rem]"
             {...{
               label: "Country",
               options: [

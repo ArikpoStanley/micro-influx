@@ -17,7 +17,7 @@ export default function FormInput(props: InputProps) {
       <Input
         onChange={props.onChange}
         value={props.value}
-        className="h-[50px] w-full border-primary"
+        className="h-[3.125rem] w-full border border-primary"
         name={props.name}
         placeholder={props.placeholder}
       />

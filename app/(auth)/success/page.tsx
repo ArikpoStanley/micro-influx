@@ -6,7 +6,7 @@ import SuccessForm from "@/components/influx-forms/SuccessForm";
 
 function SuccessPage() {
   return (
-    <div className="ipadPro:mb-24">
+    <div className="py-0 lg:py-10 ipadPro:mb-24">
       <header className="mb-[3.125rem] text-center">
         <div className="relative mx-auto mb-5 h-[5.625rem] w-[5rem] ipadMiniAbove:h-[10.125rem] ipadMiniAbove:w-[9.25rem]">
           <Image

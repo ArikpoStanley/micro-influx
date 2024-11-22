@@ -1,5 +1,3 @@
-import React from "react";
-
 import CategoryDropdownBtn from "@/components/CategoryDropdownBtn";
 import { SearchBar2 } from "@/components/SearchBar";
 import FilterBtn from "@/components/buttons/FilterBtn";
@@ -25,8 +23,10 @@ export default function SearchResult(props: Props) {
         </div>
       ) : (
         <div className="text-base font-normal text-navyBlueNormal">
-          Search Results{" "}
-          <span className="font-medium text-blueDarker">432 Blog Posts</span>{" "}
+          Search Results:{" "}
+          <span className="ml-2 font-medium text-blueDarker">
+            432 Blog Posts
+          </span>{" "}
           Campaigns
         </div>
       )}
