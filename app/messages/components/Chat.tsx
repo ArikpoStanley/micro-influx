@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-
 import "react-chat-elements/dist/main.css";
 
 import { RichTextEditor } from "@/components/inputs";
@@ -74,7 +73,6 @@ export default function Chat(props: Props) {
   };
 
   const sampleDate = new Date();
-
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const openModal = () => {
