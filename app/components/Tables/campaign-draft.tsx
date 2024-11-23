@@ -173,15 +173,16 @@ function CampaignDraft() {
   <span className="text-sm text-gray-600 mt-1">
     26% Complete
   </span>
-</div>
-      </div>
-    </div>
+  </div>
+  </div>
+  </div>
 <div>
 
 <div className="flex flex-col gap-6">
 <div>{data?.timeline}</div>
 <FiExternalLink className="size-4 cursor-pointer text-blueNormal self-end " />
 </div>
+
 
 </div>
 </div>
