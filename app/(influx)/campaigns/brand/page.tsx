@@ -37,7 +37,7 @@ export default function CampaignsPage() {
           tabBarExtraContent={
             <Button
               leftIcon={<FaPlus />}
-              className="relative right-[20px] hidden w-[230px] md:flex"
+              className="relative right-[20px] hidden w-[230px] lg:flex"
             >
               Create a new Campaign
             </Button>

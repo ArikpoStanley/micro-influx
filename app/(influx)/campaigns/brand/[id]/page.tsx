@@ -56,7 +56,7 @@ export default function CampaignDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <CampaignReciept campaign={campaign} />
           )}
-          <div className="mt-5 flex flex-col gap-4 rounded-t-2xl">
+          <div className="mt-5 flex flex-col gap-4 rounded-2xl bg-white lg:p-5 md:p-5">
             <CampaignDetailPageHeader
               campaign={campaign}
               userType="influencer"
