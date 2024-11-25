@@ -12,10 +12,10 @@ export default function CampaignItem({
   return (
     <div className="w-full rounded-2xl bg-white">
       <TableHeader tabData={tabData} />
-      <div className="">
+      <div>
         {tabData?.data?.map((data: CampaignProps, index: number) => {
           return (
-            <div key={index} className="">
+            <div key={index}>
               <TableColumn data={data} headers={tabData.headers} />
               <CampaignItemMobile data={data} headers={tabData.headers} />
             </div>

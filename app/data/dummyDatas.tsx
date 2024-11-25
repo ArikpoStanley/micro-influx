@@ -263,7 +263,7 @@ export const Campaigns: Array<CampaignProps> = [
     posted: "2 days ago",
     bookmarked: true,
     date: "Feb 25, 2024",
-    status: "Approved",
+    status: "Submitted",
     fee: "$2,000",
     revenue: "$2,000",
   },
