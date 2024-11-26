@@ -22,7 +22,7 @@ export const ModalHeader = ({
 <path d="M9 1L1 9L9 17" stroke="#053559" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 
-      <h2 className={`text-[25px] font-bold leading-7 ${titleClassName}`}>
+      <h2 className={`ipadMiniAbove:text-[25px] text-20px font-bold leading-7 ${titleClassName}`}>
         {title}
       </h2>
   </div>

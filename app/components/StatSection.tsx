@@ -6,7 +6,7 @@ import { CustomLink } from "./texts";
 
 export default function StatSection() {
   return (
-    <div className="col-span-1 h-max w-full bg-white px-2 py-2 md:my-2 md:rounded-2xl md:px-6 md:shadow minDesktop:mx-0 minDesktop:py-4">
+    <div className="col-span-2 h-max w-full bg-white px-2 py-2 md:my-2 md:rounded-2xl md:px-6 md:shadow minDesktop:mx-0 minDesktop:py-4">
       <div className="mb-6 flex items-center justify-between border-b py-4">
         <h1 className="font-medium text-primary minDesktop:text-xl">
           Financial Overview

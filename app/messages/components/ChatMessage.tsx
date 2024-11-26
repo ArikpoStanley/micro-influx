@@ -21,6 +21,8 @@ export enum MessageType {
   file = "file",
   text = "text",
   photo = "photo",
+  video = "video",
+  audio = "audio",
 }
 
 const getMessageDefaults = (isUser: boolean) => ({
@@ -39,8 +41,8 @@ const getMessageDefaults = (isUser: boolean) => ({
 const constructMediaMessage = (uri: string) => ({
   uri,
   status: { click: true, loading: 0, download: true },
-  width: 500,
-  height: 500,
+  width: 250,
+  height: 310,
 });
 
 export default function ChatMessage(chat: Message) {
@@ -71,25 +73,20 @@ export default function ChatMessage(chat: Message) {
       {/* Buttons for file type messages */}
       {chat.type === MessageType.file && (
         <div
-          className="absolute lg:left-[18.8%] md:left-[24.8%] left-[50%] ipadMiniAbove:w-32 w-10 top-1/2 transform -translate-y-1/2 flex flex-col space-y-2 
-                     bg-white shadow-md rounded-md opacity-0 group-hover:opacity-100 group-hover:right-0 
-                     transition-all duration-300"
+          className="absolute lg:left-[18.8%] md:left-[24.8%] left-[50%] ipadMiniAbove:w-32 w-10 top-1/2 transform -translate-y-1/2 flex flex-col space-y-2bg-white shadow-md rounded-md opacity-0 group-hover:opacity-100 group-hover:right-0 transition-all duration-300"
         >
           <button className="flex items-center text-[#053559] font-medium hover:text-blue-900 justify-between border-b p-2 pb-3">
             <p className="material-icons-outlined ipadMiniAbove:inline-block hidden">Export</p>
-            
             <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1 14V16C1 16.5304 1.21071 17.0391 1.58579 17.4142C1.96086 17.7893 2.46957 18 3 18H15C15.5304 18 16.0391 17.7893 16.4142 17.4142C16.7893 17.0391 17 16.5304 17 16V14M4 8L9 13M9 13L14 8M9 13V1" stroke="#053559" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+            <path d="M1 14V16C1 16.5304 1.21071 17.0391 1.58579 17.4142C1.96086 17.7893 2.46957 18 3 18H15C15.5304 18 16.0391 17.7893 16.4142 17.4142C16.7893 17.0391 17 16.5304 17 16V14M4 8L9 13M9 13L14 8M9 13V1" stroke="#053559" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
 
           </button>
           <button className="flex hover:text-red-600 items-center text-[#FF2121] font-medium justify-between border-b px-2 py-1">
             <span className="material-icons-outlined  ipadMiniAbove:inline-block hidden">Delete</span>
-            
             <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M3 18C2.45 18 1.979 17.804 1.587 17.412C1.195 17.02 0.999333 16.5493 1 16V3H0V1H5V0H11V1H16V3H15V16C15 16.55 14.804 17.021 14.412 17.413C14.02 17.805 13.5493 18.0007 13 18H3ZM13 3H3V16H13V3ZM5 14H7V5H5V14ZM9 14H11V5H9V14Z" fill="#FF2121"/>
-</svg>
-
+            <path d="M3 18C2.45 18 1.979 17.804 1.587 17.412C1.195 17.02 0.999333 16.5493 1 16V3H0V1H5V0H11V1H16V3H15V16C15 16.55 14.804 17.021 14.412 17.413C14.02 17.805 13.5493 18.0007 13 18H3ZM13 3H3V16H13V3ZM5 14H7V5H5V14ZM9 14H11V5H9V14Z" fill="#FF2121"/>
+          </svg>
           </button>
         </div>
       )}
