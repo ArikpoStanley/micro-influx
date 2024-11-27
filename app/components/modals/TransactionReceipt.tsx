@@ -17,35 +17,35 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
 }) => {
   return (
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
-      <div className="max-w-[390px] md:max-w-[505px]">
+      <div className="max-w-[370px] md:max-w-[505px] overflow-x-hidden">
         <div className="bg-blueDarker p-[35px]">
           <ModalHeader
             title="Transaction Receipt"
-            titleClassName="m-auto text-center font-bold text-whiteLight text-[20px] w-[320px]"
+            titleClassName="ml-10 ipadMiniAbove:ml-16 text-center font-bold text-whiteLight ipadMiniAbove:text-[20px]"
             closeButtonClassName="text-whiteLight font-extralight text-[30px]"
             onClose={onClose}
           />
         </div>
 
-        <div className="content mt-4 p-[16px] md:max-w-[505px]">
+        <div className="content mt-4 p-[16px] lg:text-[16px] text-[14px] ">
           <div className="flex flex-col gap-1">
             <div className="rounded-lg border-[1px] p-[16px]">
               <p className="text-[14px] font-normal text-whiteDarker">
                 Transaction ID:{" "}
-                <span className="text-[16px] font-medium text-blueDarker">
+                <span className="ipadMiniAbove:text-[16px] font-medium text-blueDarker">
                   GhJkLmNpQrStUvWxYzAbCdEf
                 </span>
               </p>
               <p className="text-[14px] font-normal text-whiteDarker">
                 Payment Method:{" "}
-                <span className="text-[16px] font-medium text-blueDarker">
+                <span className="ipadMiniAbove:text-[16px] font-medium text-blueDarker">
                   {" "}
                   Escrow
                 </span>
               </p>
               <p className="text-[14px] font-normal text-whiteDarker">
                 Transaction Date:{" "}
-                <span className="text-[16px] font-medium text-blueDarker">
+                <span className="ipadMiniAbove:text-[16px] font-medium text-blueDarker">
                   {" "}
                   Feb 24th, 2023.
                 </span>
@@ -90,7 +90,7 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
                 </p>
               </div>
 
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-8">
                 <div className="flex w-[114px] flex-col justify-center gap-1">
                   <p className="text-[14px] font-normal text-whiteDarker">
                     Start Date
@@ -109,11 +109,11 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
                 </div>
               </div>
 
-              <div className="flex w-[342px] flex-col justify-center gap-1 md:w-[441px]">
+              <div className="flex flex-col justify-center gap-1">
                 <h6 className="text-[16px] font-normal text-whiteDarker">
                   Campaign Description
                 </h6>
-                <p className="w-[342px] text-[14px] font-normal text-navyBlueNormal md:w-[441px]">
+                <p className="flex text-[14px] font-normal text-navyBlueNormal ">
                   Egestas ullamcorper aliquam odio et. Non et dignissim eget
                   congue arcu leo lectus risus integer. Id laoreet suspendisse
                   sit scelerisque venenatis sit odio. Et suspendisse praesent

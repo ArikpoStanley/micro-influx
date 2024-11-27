@@ -28,38 +28,39 @@ export default function InfluencerApplicationHeader({
           : ""
       }`}
     >
-      <div className="">
-        {userType === "brand" ? (
-          <div className="flex items-center justify-between">
-            {!showDetails && (
-              <button
-                onClick={toggleDetails}
-                className="flex items-center gap-1 text-[10px] minDesktop:text-[13px]"
-              >
-                Show More Details <span>{downArrowIcon()}</span>
-              </button>
-            )}
-            {showDetails && (
-              <button
-                onClick={toggleDetails}
-                className="flex items-center gap-1 text-[11px] minDesktop:text-[13px] lg:text-white md:text-white text-primary"
-              >
-                Close Details <span className="hidden lg:flex">{UpArrowIcon()}</span>
-                <span className="text-primary">{UpArrowIconBlue()}</span>
-              </button>
-            )}
-          </div>
-        ) : (
-          <div className="flex items-center justify-between">
-            <CampaignStatus
-              status={CampaignStatuses[campaign.status.toLowerCase()]}
-            />
-            <p className="text-[10px] minDesktop:text-[13px]">
-              Posted {campaign.posted}
-            </p>
-          </div>
-        )}
-      </div>
+      <div className="w-full block">
+  {userType === "brand" ? (
+    <div className="flex items-center justify-between">
+      {!showDetails && (
+        <button
+          onClick={toggleDetails}
+          className="flex items-center gap-1 text-[10px] minDesktop:text-[13px] justify-end ml-auto"
+        >
+          Show More Details <span>{downArrowIcon()}</span>
+        </button>
+      )}
+      {showDetails && (
+        <button
+          onClick={toggleDetails}
+          className="flex items-center gap-1 text-[11px] minDesktop:text-[13px] lg:text-white md:text-white text-primary ml-auto"
+        >
+          Close Details <span className="hidden lg:flex">{UpArrowIcon()}</span>
+          <span className="text-primary">{UpArrowIconBlue()}</span>
+        </button>
+      )}
+    </div>
+  ) : (
+    <div className="flex items-center justify-between">
+      <CampaignStatus
+        status={CampaignStatuses[campaign.status.toLowerCase()]}
+      />
+      <p className="text-[10px] minDesktop:text-[13px]">
+        Posted {campaign.posted}
+      </p>
+    </div>
+  )}
+</div>
+
       <div className="mt-4 flex items-center">
         <img
           src={campaign.image}

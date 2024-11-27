@@ -7,8 +7,8 @@ import { BrandReportsModal } from "@/components/modals/BrandReportsModal";
 import { BrandSuccessModal } from "@/components/modals/BrandSuccessModal";
 import { BrandSuccessfulModal } from "@/components/modals/BrandSuccessfulModal";
 import { CampaignReportsModal } from "@/components/modals/CampaignReportsModal";
-import { CampaignReportsPreview } from "@/components/modals/CampaignReportsPreview";
 import { ExperienceModal } from "@/components/modals/ExperienceModal";
+import { InfluencerReportsModal } from "@/components/modals/InfluencerReportsModal";
 import { TransactionReceipt } from "@/components/modals/TransactionReceipt";
 import useModal from "@/hooks/useModalHook";
 
@@ -126,7 +126,7 @@ const Page = () => {
         </div>
 
         <p>Report Details Modal (Influencer)</p>
-        <CampaignReportsPreview
+        <InfluencerReportsModal
           isOpen={isCampaignReportModalOpen}
           onClose={closeCampaignReportModal}
         />

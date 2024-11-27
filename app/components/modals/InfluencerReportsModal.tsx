@@ -30,7 +30,6 @@ export const InfluencerReportsModal: React.FC<ModalProps> = ({
                       objectFit="cover"
                       quality={100}
                     />
-
                       <div className="flex flex-col ">
                     <h1 className="lg:text-[25px] text-[16px] font-medium leading-8 text-greyLight">
                       TechGuru Tech Review Series
