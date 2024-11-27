@@ -62,7 +62,7 @@ export default function CampaignDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <CampaignReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg">
+          <div className="mt-5 rounded-2xl minDesktop:shadow-lg  bg-white lg:p-5 md:p-5">
             <CampaignDetailPageHeader campaign={campaign} />
             <CampaignDetailPageBody />
           </div>

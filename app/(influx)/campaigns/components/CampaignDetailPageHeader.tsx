@@ -4,6 +4,7 @@ import { cashIcon, downArrowIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 import CampaignDetailsItems from "./CampaignDetailsItems";
 import Badge from "@/components/texts/Badge";
+import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
 
 export default function CampaignDetailPageHeader({
   campaign,
@@ -12,6 +13,8 @@ export default function CampaignDetailPageHeader({
   campaign: CampaignProps;
   userType?: "brand" | "influencer";
 }) {
+  const currentURL = window.location.href; 
+  const param = currentURL.includes("completed");
   return (
     <div
       className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
@@ -28,7 +31,7 @@ export default function CampaignDetailPageHeader({
           </div>
         ) : (
           <div className="flex items-center justify-between">
-            <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">Completed Campaign</Badge>
+            <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">{campaign.status + " Campaign" }</Badge>
             <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[42%] right-2 bg-white ">
           <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
             Show More Details 
@@ -42,14 +45,15 @@ export default function CampaignDetailPageHeader({
         <img
           src={campaign.image}
           alt={campaign.title}
-          className="h-[64px] w-[64px]"
+          className="h-[70px] w-[70px]"
         />
         <div className="ml-4 flex flex-col justify-between py-1">
           <div className="flex items-center gap-4">
             <h4
-              className={`text font-semibold minDesktop:text-2xl minDesktop:font-bold ${userType === "brand" ? "text-white" : "text-primary"}`}
+              className={`text flex gap-8 font-semibold minDesktop:text-2xl minDesktop:font-bold ${userType === "brand" ? "text-white" : "text-primary"}`}
             >
               {campaign.title}
+              {!param && <ShareCampaignBtn />}
             </h4>
             <div className="text-white minDesktop:hidden">{shareIcon()}</div>
           </div>
