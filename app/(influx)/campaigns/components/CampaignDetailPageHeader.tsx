@@ -15,6 +15,7 @@ export default function CampaignDetailPageHeader({
 }) {
   const currentURL = window.location.href; 
   const param = currentURL.includes("completed");
+  const influencer = currentURL.includes("influencer");
   return (
     <div
       className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
@@ -32,12 +33,18 @@ export default function CampaignDetailPageHeader({
         ) : (
           <div className="flex items-center justify-between">
             <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">{campaign.status + " Campaign" }</Badge>
+           {influencer? (
+            <div className="ipadMiniAbove:block hidden">
+            Posted 4hrs ago
+            </div>
+           ) : (
             <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[42%] right-2 bg-white ">
-          <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
-            Show More Details 
-          </p>
-          <span>{downArrowIcon()}</span>
-          </div>
+            <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
+              Show More Details 
+            </p>
+            <span>{downArrowIcon()}</span>
+            </div>
+           )}
           </div>
         )}
       </div>

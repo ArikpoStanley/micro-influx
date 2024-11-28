@@ -10,7 +10,7 @@ export default function CampaignDetailsItems({
 }) {
   return (
     <div
-      className={`flex justify-between text-[10px] fold:text-[13px] minDesktop:gap-10 minDesktop:text-base ${userType === "brand" ? "text-white" : "text-grayish"}`}
+      className={`flex justify-between text-[10px] fold:text-[13px] minDesktop:gap-28 minDesktop:text-base ${userType === "brand" ? "text-white" : "text-grayish"}`}
     >
       <div className="flex items-center gap-2">
         <div className="w-3 ipadMiniAbove:w-6">{shapesIcon()}</div>

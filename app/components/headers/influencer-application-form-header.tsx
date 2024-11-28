@@ -28,16 +28,73 @@ export default function InfluencerApplicationHeader({
           : ""
       }`}
     >
-      <div className="w-full block">
+  
+
+      <div className="flex justify-between items-center">
+     
+      <div className="mt-4 flex items-center">
+        <img
+          src={campaign.image}
+          alt={campaign.title}
+          className="h-[64px] w-[64px]"
+        />
+        <div className="ml-4 flex flex-col justify-between py-1">
+          <div className="flex items-center gap-4">
+          
+           <div className="flex justify-between w-full items-center">
+          
+           <div className="flex flex-grow gap-2 items-center">
+           <h4
+              className={`text font-semibold minDesktop:text-2xl  lg:text-white md:text-white text-primary minDesktop:font-bold ${
+                userType === "brand" ? "" : "text-primary"
+              }`}
+            >
+              {campaign.title}
+            </h4>
+            <div className="hidden minDesktop:block">
+              <ShareCampaignBtn userType={userType} />
+           </div>
+           <div className=" lg:text-white md:text-white text-primary minDesktop:hidden">{shareIcon()}</div>
+
+           </div>
+
+           <div className="ipadMiniAbove:hidden block justify-end self-end ml-auto"> 
+            <p className="text-[12px]">4hrs ago</p>
+          </div> 
+            </div>
+          </div>
+          <div className="mt-2 gap-10 minDesktop:flex">
+            <div
+              className={`flex items-center lg:gap-2 gap-1 text-grayish${
+                userType === "brand" ? "text-white" : "text-grayish"
+              }`}
+            >
+              <div className="w-3 ipadMiniAbove:w-6">{cashIcon()}</div>
+              <h6 className="lg:text-[16px] sm:text-[14px] text-[10px] lg:text-white md:text-white text-primary font-bold minDesktop:text-xl">
+              <span className="pr-1">$2,500</span> - <span className="pl-1">$4,000</span>
+              </h6>
+              <p className="text-[10px] lg:text-white md:text-white text-primary">(+including product samples).</p>
+            </div>
+            <div className="hidden minDesktop:block">
+              <CampaignDetailsItemsCopy userType={userType} campaign={campaign} />
+            </div>
+        </div>
+        </div>
+      </div>
+
+      <div>
   {userType === "brand" ? (
     <div className="flex items-center justify-between">
       {!showDetails && (
-        <button
+        <div>
+          <button
           onClick={toggleDetails}
-          className="flex items-center gap-1 text-[10px] minDesktop:text-[13px] justify-end ml-auto"
+          className="items-center gap-1 text-[10px] minDesktop:text-[13px] justify-end ml-auto ipadMiniAbove:flex hidden"
         >
           Show More Details <span>{downArrowIcon()}</span>
         </button>
+        
+        </div>
       )}
       {showDetails && (
         <button
@@ -60,45 +117,8 @@ export default function InfluencerApplicationHeader({
     </div>
   )}
 </div>
-
-      <div className="mt-4 flex items-center">
-        <img
-          src={campaign.image}
-          alt={campaign.title}
-          className="h-[64px] w-[64px]"
-        />
-        <div className="ml-4 flex flex-col justify-between py-1">
-          <div className="flex items-center gap-4">
-            <h4
-              className={`text font-semibold minDesktop:text-2xl  lg:text-white md:text-white text-primary minDesktop:font-bold ${
-                userType === "brand" ? "" : "text-primary"
-              }`}
-            >
-              {campaign.title}
-            </h4>
-            <div className="hidden minDesktop:block">
-              <ShareCampaignBtn userType={userType} />
-            </div>
-            <div className=" lg:text-white md:text-white text-primary minDesktop:hidden">{shareIcon()}</div>
-          </div>
-          <div className="mt-2 gap-10 minDesktop:flex">
-            <div
-              className={`flex items-center lg:gap-2 gap-1 text-grayish${
-                userType === "brand" ? "text-white" : "text-grayish"
-              }`}
-            >
-              <div className="w-3 ipadMiniAbove:w-6">{cashIcon()}</div>
-              <h6 className="lg:text-[16px] sm:text-[14px] text-[10px] lg:text-white md:text-white text-primary font-bold minDesktop:text-xl">
-              <span className="pr-1">$2,500</span> - <span className="pl-1">$4,000</span>
-              </h6>
-              <p className="text-[10px] lg:text-white md:text-white text-primary">(+including product samples).</p>
-            </div>
-            <div className="hidden minDesktop:block">
-              <CampaignDetailsItemsCopy userType={userType} campaign={campaign} />
-            </div>
-          </div>
-        </div>
       </div>
+
       <div className="mt-1 minDesktop:hidden ">
         <CampaignDetailsItemsCopy userType={userType} campaign={campaign} />
       </div>
