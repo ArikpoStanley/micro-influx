@@ -8,7 +8,7 @@ import { useState } from "react";
 import NotificationHeader from "../headers/Notification";
 
 export default function HeaderNotifBtns() {
-  const [showNotificationCard, setShowNotificationCard] = useState(false);
+ const [showNotificationCard, setShowNotificationCard] = useState(false);
   const handleShowNotification: () => void = () => {
     setShowNotificationCard(!showNotificationCard);
   };
@@ -20,10 +20,12 @@ export default function HeaderNotifBtns() {
         <button onClick={handleShowNotification}>{notificationIcon()}</button>
       </div>
       {showNotificationCard && (
-        <div className="absolute left-0 md:left-auto md:right-2 z-40 md:mt-5">
-          <NotificationHeader close={handleShowNotification} />
-        </div>
-      )}
+  <div 
+    className="absolute flex items-center left-0 top-6 md:top-20 lg:top-20 justify-center md:justify-end md:right-2 z-40"
+  >
+    <NotificationHeader close={handleShowNotification} />
+  </div>
+)}
 
       {/* Mobile */}
       <div className="flex items-center gap-4 minDesktop:hidden">
@@ -35,9 +37,23 @@ export default function HeaderNotifBtns() {
 }
 
 export function HeaderNotifBtnsMobile() {
+  const [showNotificationCard, setShowNotificationCard] = useState(false);
+  const handleShowNotification: () => void = () => {
+    setShowNotificationCard(!showNotificationCard);
+  };
   return (
-    <div className="flex items-center gap-4">
-      <button>{notificationIcon()}</button>
+
+    <>
+   {showNotificationCard && (
+  <div className="absolute flex items-center left-0 top-6 md:top-20 lg:top-20 justify-center md:justify-end md:right-2 z-40">
+    <NotificationHeader close={handleShowNotification} />
+  </div>
+)}
+
+      <div className="flex items-center gap-4">
+      <button onClick={handleShowNotification}>{notificationIcon()}</button>
     </div>
+    </>
+  
   );
 }

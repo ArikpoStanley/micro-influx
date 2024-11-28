@@ -17,7 +17,7 @@ export const TransactionReceipt: React.FC<ModalProps> = ({
 }) => {
   return (
     <ModalWrapper onClose={onClose} isOpen={isOpen}>
-      <div className="max-w-[370px] md:max-w-[505px] overflow-x-hidden">
+      <div className="max-w-[370px] md:max-w-[500px] overflow-x-hidden">
         <div className="bg-blueDarker p-[35px]">
           <ModalHeader
             title="Transaction Receipt"
