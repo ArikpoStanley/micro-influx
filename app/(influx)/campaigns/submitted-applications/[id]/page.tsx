@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+
 import { Button } from "@/components/buttons";
 import {
   hamburgerMenu,
@@ -8,7 +10,7 @@ import {
 } from "@/helpers/svgs";
 
 import ApplicationDetails from "../_components/ApplicationDetails";
-import CampaignInfo from "../_components/CampaignInfo";
+import CampaignOverview from "../_components/CampaignOverview";
 
 const campaign = {
   status: "Ongoing",
@@ -16,6 +18,8 @@ const campaign = {
 };
 
 export default function SubmittedApplications() {
+  const [showFullInfo, setShowFullInfo] = useState(false);
+
   return (
     <>
       <div className="flex items-center justify-between">
@@ -26,7 +30,7 @@ export default function SubmittedApplications() {
           <a className="hidden minDesktop:block" href="/campaigns/brand">
             {tailedBackArrow()}
           </a>
-          <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
+          <h4 className="hidden text-2xl font-medium text-primary md:block">
             {campaign?.status} Campaigns /
           </h4>
           <span className="text-lg font-normal text-blueDarker">
@@ -35,13 +39,16 @@ export default function SubmittedApplications() {
         </div>
         <button className="minDesktop:hidden">{hamburgerMenu()}</button>
 
-        <div className="hidden minDesktop:block">
-          <Button>Start Campaign</Button>
+        <div className="hidden maxDesktop:block">
+          <Button>Pause Application</Button>
         </div>
       </div>
 
       <div className="my-[1rem] md:my-[1.625rem]">
-        <CampaignInfo />
+        <CampaignOverview
+          setShowFullInfo={setShowFullInfo}
+          showFullInfo={showFullInfo}
+        />
       </div>
 
       <ApplicationDetails isApplicationsSubmitted={true} />

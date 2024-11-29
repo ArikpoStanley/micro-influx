@@ -1,12 +1,15 @@
 import Image from "next/image";
 
+import { Button } from "@/components/buttons";
 import { dot } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 export default function TransactionsDetailHeader({
   campaign,
+  isDropDown = false,
 }: {
   campaign: CampaignProps;
+  isDropDown?: boolean;
 }) {
   return (
     <div className="border-b pb-6">
@@ -14,7 +17,7 @@ export default function TransactionsDetailHeader({
         <div className="relative h-[3rem] w-[3rem] md:h-[5rem] md:w-[5rem]">
           <Image src={campaign.image} alt={campaign.title} fill />
         </div>
-        <div className="flex flex-1 justify-between">
+        <div className={`flex flex-1 ${!isDropDown ? "justify-between" : ""}`}>
           <div className="flex flex-col md:gap-1">
             <p className="text-base font-bold leading-[1.875rem] text-blueDarker md:text-[1.5625rem]">
               Influencer Name
@@ -25,19 +28,38 @@ export default function TransactionsDetailHeader({
               <p>Submitted 3 hours ago</p>
             </div>
           </div>
-          {/* big screen */}
-          <div className="hidden items-start gap-[0.625rem] xl:flex">
-            <button className="w-max text-nowrap rounded-[0.5rem] border border-[#FF2121] bg-transparent px-[1.7813rem] py-3 text-base font-medium text-[#FF2121] hover:bg-transparent">
-              Reject Application
-            </button>
-            <button className="w-max text-nowrap rounded-[0.5rem] border !border-[#00306D] !bg-transparent px-[1.7813rem] py-3 text-base font-medium text-[#00306D] hover:!bg-transparent">
-              Approve Application
-            </button>
-          </div>
-          {/* small screen */}
-          <button className="flex items-center gap-2 border-none xl:hidden">
-            <Image src="/svgs/delete.svg" alt="" width={24} height={24} />
-          </button>
+          {!isDropDown ? (
+            <>
+              {" "}
+              {/* big screen */}
+              <div className="hidden items-start gap-[0.625rem] xl:flex">
+                <button className="w-max text-nowrap rounded-[0.5rem] border border-[#FF2121] bg-transparent px-[1.7813rem] py-3 text-base font-medium text-[#FF2121] hover:bg-transparent">
+                  Reject Application
+                </button>
+                <button className="w-max text-nowrap rounded-[0.5rem] border !border-[#00306D] !bg-transparent px-[1.7813rem] py-3 text-base font-medium text-[#00306D] hover:!bg-transparent">
+                  Approve Application
+                </button>
+              </div>
+              {/* small screen */}
+              <button className="flex items-center gap-2 border-none xl:hidden">
+                <Image src="/svgs/delete.svg" alt="" width={24} height={24} />
+              </button>
+            </>
+          ) : (
+            <Button
+              rightIcon={
+                <Image
+                  src="/svgs/share-icon.svg"
+                  alt=""
+                  width={16}
+                  height={16}
+                />
+              }
+              className="w-max rounded-[4px] bg-white !px-[6px] !py-[4px] text-[0.75rem] font-medium leading-[1.05rem] text-navyBlueNormal hover:bg-white"
+            >
+              Share Campaign Link
+            </Button>
+          )}
         </div>
       </div>
 

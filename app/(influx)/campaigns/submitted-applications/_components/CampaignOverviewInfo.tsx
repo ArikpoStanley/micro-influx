@@ -2,28 +2,9 @@ import Image from "next/image";
 
 import { Button } from "@/components/buttons";
 
-export default function CampaignInfo() {
+export default function CampaignOverviewInfo() {
   return (
-    <div className="rounded-2xl bg-[url('/images/financialOverviewBG.png')] bg-cover p-4 text-white minDesktop:p-6">
-      <div className="flex flex-col gap-6 md:flex-row md:justify-between">
-        <div className="flex w-full items-center justify-between pb-6 md:border-b-0 md:pb-0">
-          <Button className="w-max border border-white bg-transparent !px-1 !py-1 text-center font-sf !text-[0.75rem] font-medium hover:bg-transparent">
-            Ongoing Campaign
-          </Button>
-          <Button
-            rightIcon={
-              <div className="relative h-[1rem] w-[1rem] md:h-[1.5rem] md:w-[1.5rem]">
-                {" "}
-                <Image src="/svgs/ion_chevron-down-outline.svg" alt="" fill />
-              </div>
-            }
-            className="w-max bg-transparent !px-1 !py-1 text-center font-sf !text-[0.75rem] font-normal hover:bg-transparent"
-          >
-            Show More Details
-          </Button>
-        </div>
-      </div>
-
+    <>
       {/* big screen */}
       <div className="hidden w-full items-center gap-4 pt-[1.5rem] maxDesktop:flex">
         <div>
@@ -179,12 +160,6 @@ export default function CampaignInfo() {
           </div>
         </div>
       </div>
-
-      <div className="flex items-center justify-center pt-4 maxDesktop:hidden maxDesktop:pt-0">
-        <Button className="bg-white text-base font-medium leading-[1.05rem] text-navyBlueNormal hover:bg-white">
-          Pause Applications
-        </Button>
-      </div>
-    </div>
+    </>
   );
 }

@@ -11,8 +11,8 @@ import {
 } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
-import TransactionsDetailHeader from "./_components/TransactionsDetailHeader";
-import TransactionsDetail from "./_components/TransactionsDetails";
+import TransactionsDetailHeader from "../../../_components/TransactionsDetailHeader";
+import TransactionsDetail from "../../../_components/TransactionsDetails";
 
 export default function ApplicationDetails() {
   const { slug } = useParams();
