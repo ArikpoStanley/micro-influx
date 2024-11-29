@@ -18,7 +18,7 @@ export default function CampaignOverview({
 }: CampaignOverviewProps) {
   return (
     <div
-      className={`rounded-2xl ${showFullInfo ? "bg-[url('/images/campaignInfoBcgSmall.svg')] bg-center bg-no-repeat md:bg-[url('/images/campaignInfoBcgBig.svg')]" : "bg-[url('/images/financialOverviewBG.png')]"} bg-cover p-4 text-white minDesktop:p-6`}
+      className={`rounded-2xl bg-[#053559] ${showFullInfo ? "bg-[url('/images/campaignInfoBcgSmall.svg')] bg-center bg-no-repeat md:bg-[url('/images/campaignInfoBcgBig.svg')]" : "bg-[url('/images/financialOverviewBG.png')]"} bg-cover p-4 text-white minDesktop:p-6`}
     >
       <div className="flex flex-col gap-6 md:flex-row md:justify-between">
         <div className="flex w-full items-center justify-between pb-[0.9375rem] md:border-b-0 md:pb-0">
