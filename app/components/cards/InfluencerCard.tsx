@@ -130,10 +130,12 @@ function InfluencerCard({
         <div className="flex items-center gap-2">
           <FaMoneyBills className="size-6 text-blueNormal" />{" "}
           <p className="text-xl font-bold">
-            $450k+
-            <span className="ml-1 text-sm font-normal text-whiteDarker">
-              earned
-            </span>{" "}
+            $450k{!isApplicationsSubmitted ? "+" : null}
+            {!isApplicationsSubmitted ? (
+              <span className="ml-1 text-sm font-normal text-whiteDarker">
+                earned
+              </span>
+            ) : null}
           </p>{" "}
         </div>
         <div className="flex items-center gap-2">

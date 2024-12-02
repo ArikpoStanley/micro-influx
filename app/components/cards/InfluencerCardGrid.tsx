@@ -112,7 +112,12 @@ function InfluencerCardGrid({
         <div className="flex items-center gap-2">
           <FaMoneyBills className="size-6 text-blueNormal" />{" "}
           <p className="font-bold">
-            $450k+ <span className="text-sm text-whiteDarker">Earned</span>{" "}
+            $450k{!isApplicationsSubmitted ? "+" : null}
+            {!isApplicationsSubmitted ? (
+              <span className="ml-1 text-sm font-normal text-whiteDarker">
+                Earned
+              </span>
+            ) : null}
           </p>{" "}
         </div>
         <div className="flex items-center gap-2">

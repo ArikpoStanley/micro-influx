@@ -27,11 +27,11 @@ export default function ProfileHeader({
       </header>
 
       <div
-        className={`relative my-1 p-0 minDesktop:-ml-0 ${!isInfluencer ? "h-[300px]" : "h-[210px]"} minDesktop:h-[18.8125rem]`}
+        className={`relative my-1 p-0 minDesktop:-ml-0 ${!isInfluencer ? "h-[18.75rem] minDesktop:h-[25rem] midDesktop:h-[20.75rem]" : "h-[13.125rem]"} minDesktop:h-[18.8125rem]`}
       >
         <div className='m-0 h-[40%] w-full bg-[url("/images/profile-page-bg.png")] bg-cover minDesktop:h-1/2 minDesktop:rounded-t-xl'></div>
         {editOption ? (
-          <div className="absolute right-6 -mt-12 minDesktop:mt-6">
+          <div className="absolute right-6 -mt-12 midDesktop:mt-6">
             <EditBtn
               options={{
                 name: "Edit Profile",
@@ -44,7 +44,7 @@ export default function ProfileHeader({
         ) : null}
 
         {!isInfluencer ? (
-          <div className="hidden items-center justify-end gap-4 pr-6 pt-6 minDesktop:flex">
+          <div className="hidden items-center justify-end gap-4 pr-6 pt-6 midDesktop:flex">
             <Button
               className="w-max"
               variant="white"
@@ -79,10 +79,10 @@ export default function ProfileHeader({
           className={`flex items-end justify-between border-none px-6 [&>div]:px-2 ${isInfluencer ? "items-end" : ""}`}
         >
           <div
-            className={`font-medium ${isInfluencer ? "mt-16 pt-[3px] minDesktop:mt-[85px] minDesktop:pt-[15px]" : "mt-[1.4375rem]"}`}
+            className={`font-medium ${isInfluencer ? "mt-16 pt-[3px] minDesktop:mt-[5.3125rem] minDesktop:pt-[0.9375rem]" : "mt-[1.4375rem]"}`}
           >
             <div
-              className={`flex items-center gap-2 ${!isInfluencer ? "mt-[40px] minDesktop:mt-[0.1875rem]" : "mt-[10px] minDesktop:mt-[0.1875rem]"}`}
+              className={`flex items-center gap-2 ${!isInfluencer ? "mt-[2.5rem] midDesktop:mt-[0.87rem]" : "mt-[0.625rem] minDesktop:mt-[0.1875rem]"}`}
             >
               <Heading className="text-xl font-medium leading-[2rem] md:text-[1.5625rem] md:leading-[1.875rem]">
                 Michael John
@@ -90,20 +90,24 @@ export default function ProfileHeader({
               <div>{verifiedIcon()}</div>
             </div>
             <div className="flex items-center gap-4 text-nowrap text-sm font-medium text-whiteDarker md:mt-1 minDesktop:text-base">
-              <p className="hidden sm:block">DevHeit</p>
-              <div className="hidden sm:block">{dot()}</div>
+              {!isInfluencer ? (
+                <>
+                  <p className="hidden sm:block">DevHeit</p>
+                  <div className="hidden sm:block">{dot()}</div>
+                </>
+              ) : null}
               <p className="font-sf text-sm font-normal leading-[1.4rem] md:text-[1.5625rem] md:text-base md:font-medium md:leading-[1.6rem]">
                 Software Engineer
               </p>
             </div>
           </div>
-          <div className="ml-auto grid w-max min-w-max gap-4 font-medium text-blueDarker minDesktop:grid-cols-[auto_auto_auto] [&>div>p]:font-sans [&>div>p]:text-sm [&>div>p]:font-medium [&>div>p]:leading-[1.225rem] [&>div>p]:md:text-base [&>div>p]:md:leading-[1.6rem]">
+          <div className="ml-auto grid w-max min-w-max gap-[0.8544rem] font-medium text-blueDarker midDesktop:grid-cols-[auto_auto_auto] midDesktop:gap-6 maxDesktop:gap-10 [&>div>p]:font-sans [&>div>p]:text-sm [&>div>p]:font-medium [&>div>p]:leading-[1.225rem] [&>div>p]:md:text-base [&>div>p]:md:leading-[1.6rem]">
             <div className="flex items-center gap-2">
-              <div className="relative h-[16px] w-[16px] md:h-[24px] md:w-[24px]">
+              <div className="relative h-[1rem] w-[1rem] md:h-[1.5rem] md:w-[1.5rem]">
                 <Image src="/svgs/earned-icon.svg" alt="" fill />
               </div>
               <p>
-                <span className="!font-bold leading-[1.225rem] md:!text-[1.25rem] md:leading-[1.75rem]">
+                <span className="text-sm !font-bold leading-[1.225rem] md:!text-[1.25rem] md:leading-[1.75rem]">
                   $628k+
                 </span>{" "}
                 earned
@@ -111,14 +115,14 @@ export default function ProfileHeader({
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="relative h-[16px] w-[16px] md:h-[24px] md:w-[24px]">
+              <div className="relative h-[1rem] w-[1rem] md:h-[1.5rem] md:w-[1.5rem]">
                 <Image src="/svgs/star-crown.svg" alt="" fill />
               </div>
               <p>91% Job success</p>
             </div>
 
             <div className="flex items-center gap-2">
-              <div className="relative h-[16px] w-[16px] md:h-[24px] md:w-[24px]">
+              <div className="relative h-[1rem] w-[1rem] md:h-[1.5rem] md:w-[1.5rem]">
                 <Image src="/svgs/location-pin.svg" alt="" fill />
               </div>
               <p>Abuja, Nigeria</p>
@@ -137,7 +141,7 @@ export default function ProfileHeader({
         </div>
 
         {!isInfluencer ? (
-          <div className="flex items-center justify-center gap-4 pt-6 md:justify-end md:pr-6 minDesktop:hidden">
+          <div className="flex items-center justify-center gap-4 pt-6 md:pr-6 midDesktop:hidden">
             <Button
               className="w-min text-sm minDesktop:text-base"
               variant="white"

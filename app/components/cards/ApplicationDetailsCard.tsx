@@ -30,7 +30,7 @@ function ApplicationDetailsCard({
       <div
         className={`${
           viewMode === "grid"
-            ? "grid-cols-2 gap-4 md:grid md:grid-cols-2 2xl:grid-cols-3"
+            ? "grid-cols-2 gap-4 md:grid md:grid-cols-2 2xl:grid-cols-4 maxDesktop:grid-cols-3 ultraWide:grid-cols-4"
             : "flex-col rounded-2xl md:flex"
         } hidden ${isApplicationsSubmitted && viewMode !== "grid" ? "bg-white shadow [&>*:not(:last-child)]:border-b-[0.5px] [&>*]:mx-auto [&>*]:w-[96%] [&>*]:border-[#BFBFBF] [&>*]:py-6" : ""}`}
       >

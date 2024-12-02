@@ -46,12 +46,12 @@ export default function ApprovedApplications() {
           <div className="hidden font-sf text-base font-medium leading-[1.6rem] text-[#053559] maxDesktop:block">
             10 Approved Applications
           </div>
-          <Button className="w-max">Start Campaign</Button>
+          <Button className="w-max">Pause Applications</Button>
         </div>
       </div>
 
       <div className="mt-[0.625rem] minDesktop:mt-0 minDesktop:hidden">
-        <Button>Start Campaign</Button>
+        <Button>Pause Applications</Button>
       </div>
 
       <ApplicationDetails isApplicationsSubmitted={true} isApproved={true} />
