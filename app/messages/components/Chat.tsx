@@ -15,6 +15,7 @@ const messageBoxProps: Message = {
     name: "Precious",
     id: "other",
   },
+  title: "",
   messageContent: {
     date: new Date("2024-01-30"), //,
     text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
@@ -28,6 +29,7 @@ const userBoxProps: Message = {
     name: "Temidayo",
     id: "user",
   },
+  title: "",
   messageContent: {
     date: new Date(), //,
     text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
@@ -41,9 +43,11 @@ const fileMessageBoxProps: Message = {
     name: "Victory",
     id: "other",
   },
+  title: "Sample PDF",
   messageContent: {
-    date: new Date(), //,
-    text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
+    date: new Date(),
+    text: "Sample PDF",
+    uri: "https://www.sample-videos.com/pdf/Sample-pdf-5mb.pdf"
   },
 };
 
@@ -54,15 +58,15 @@ const photoMessageBoxProps: Message = {
     name: "Tunere",
     id: "other",
   },
+  title: "Sample Photo",
   messageContent: {
     date: new Date(), //,
-    text: "sample photo",
     uri: "https://images.unsplash.com/photo-1721332155433-3a4b5446bcd9?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxfHx8ZW58MHx8fHx8",
   },
 };
 
 type Props = {
-  setActiveChat: () => void;
+  setActiveChat: (chat: null) => void;
 };
 
 export default function Chat(props: Props) {
@@ -88,7 +92,7 @@ export default function Chat(props: Props) {
       <div className="rounded-tr-lg border-b bg-white py-4 pb-1 minDesktop:px-6">
         <ChatHeaderCard
           data={chatHeaderData}
-          setActiveChat={props.setActiveChat}
+          setActiveChat={() => props.setActiveChat(null)}
           showModal={openModal}
         />
       </div>

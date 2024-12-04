@@ -680,8 +680,8 @@ export function starOutline() {
 export function backArrow() {
   return (
     <svg
-      width="40"
-      height="41"
+      width="25"
+      height="25"
       viewBox="0 0 40 41"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -742,8 +742,8 @@ export function tailedBackArrowSm() {
 export function upArrow() {
   return (
     <svg
-      width="25"
-      height="25"
+      width="20"
+      height="20"
       viewBox="0 0 24 25"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

@@ -15,6 +15,7 @@ const messageBoxProps: Message = {
     name: "Precious",
     id: "other",
   },
+  title: "",
   messageContent: {
     date: new Date("2024-01-30"), //,
     text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
@@ -28,6 +29,7 @@ const userBoxProps: Message = {
     name: "Temidayo",
     id: "user",
   },
+  title: "",
   messageContent: {
     date: new Date(), //,
     text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
@@ -41,6 +43,7 @@ const fileMessageBoxProps: Message = {
     name: "Victory",
     id: "other",
   },
+  title: "Sample PDF",
   messageContent: {
     date: new Date(), //,
     text: "Strong portfolio to be presented and defended during interview Hands-on experience creating wireframes, prototypes, storyboards, user flows, etc.ience creating wireframes, prot",
@@ -54,6 +57,7 @@ const photoMessageBoxProps: Message = {
     name: "Tunere",
     id: "other",
   },
+  title: "",
   messageContent: {
     date: new Date(), //,
     text: "sample photo",

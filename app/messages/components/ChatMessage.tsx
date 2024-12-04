@@ -5,6 +5,7 @@ export type Message = {
   type: MessageType;
   messageOwner: MessageOwner;
   messageContent: MessageContent;
+  title: string;
 };
 
 export type MessageOwner = {
@@ -13,7 +14,7 @@ export type MessageOwner = {
 };
 export type MessageContent = {
   date: Date | string;
-  text: string;
+  text?: string;
   uri?: string;
 };
 
@@ -38,13 +39,6 @@ const getMessageDefaults = (isUser: boolean) => ({
   retracted: false,
 });
 
-const constructMediaMessage = (uri: string) => ({
-  uri,
-  status: { click: true, loading: 0, download: true },
-  width: 250,
-  height: 310,
-});
-
 export default function ChatMessage(chat: Message) {
   let customClassName = "chats";
   const isUserChat = chat.messageOwner.id === "user"; // Replace with actual logic to check if user chat or brand chat
@@ -54,11 +48,19 @@ export default function ChatMessage(chat: Message) {
   const chatProps = {
     ...getMessageDefaults(isUserChat),
     type: chat.type,
-    text: chat.type === MessageType.text ? chat.messageContent.text : "",
-    data:
-      chat.type === MessageType.file || chat.type === MessageType.photo
-        ? constructMediaMessage(chat.messageContent.uri ?? "")
-        : undefined,
+    text: chat.messageContent.text,
+    data: {
+      uri: chat.messageContent.uri ?? "",
+      status: {
+        click: false,
+        loading: 0,
+        download: false
+      },
+    },
+    // data: 
+    //   chat.type === MessageType.file || chat.type === MessageType.photo
+    //     ? constructMediaMessage(chat.messageContent.uri ?? "")
+    //     : undefined,
     date: chat.messageContent.date,
     notch: false,
     focus: false,
@@ -70,10 +72,24 @@ export default function ChatMessage(chat: Message) {
       {/* Message Box */}
       <MessageBox {...chatProps} />
 
+      {/* <MessageBox
+  position={"left"}
+  type={"file"}
+  title={"Esra"}
+  text="Sample PDF"
+  data={{
+    uri: "https://www.sample-videos.com/pdf/Sample-pdf-5mb.pdf",
+    status: {
+      click: false,
+      loading: 0,
+    },
+  }}
+/> */}
+
       {/* Buttons for file type messages */}
       {chat.type === MessageType.file && (
         <div
-          className="absolute lg:left-[18.8%] md:left-[24.8%] left-[50%] ipadMiniAbove:w-32 w-10 top-1/2 transform -translate-y-1/2 flex flex-col space-y-2bg-white shadow-md rounded-md opacity-0 group-hover:opacity-100 group-hover:right-0 transition-all duration-300"
+          className="absolute lg:left-[24.8%] md:left-[34.8%] left-[65%] ipadMiniAbove:w-32 w-10 top-1/2 transform -translate-y-1/2 flex flex-col space-y-2bg-white shadow-md rounded-md opacity-0 group-hover:opacity-100 group-hover:right-0 transition-all duration-300"
         >
           <button className="flex items-center text-[#053559] font-medium hover:text-blue-900 justify-between border-b p-2 pb-3">
             <p className="material-icons-outlined ipadMiniAbove:inline-block hidden">Export</p>
