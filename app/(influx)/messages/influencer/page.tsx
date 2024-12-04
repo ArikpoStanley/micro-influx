@@ -60,9 +60,7 @@ const Page = () => {
           <div
             className={`col-span-2 h-full bg-transparent ${activeChat ? "block" : "hidden minDesktop:block"}`}
           >
-            <Chat setActiveChat={() => {
-              console.log("Active chat is ", activeChat)
-              setActiveChat(activeChat)}} />
+            <Chat setActiveChat={() => setActiveChat(null)} />
           </div>
         )}
       </div>

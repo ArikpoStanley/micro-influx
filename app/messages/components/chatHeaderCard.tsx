@@ -2,7 +2,6 @@ import { Image } from "antd";
 import { useState } from "react";
 import { Button } from "@/components/Button";
 import { backArrow, dot, menuIcon, upArrow } from "@/helpers/svgs";
-import Link from 'next/link';
 
 
 // when setActiveChat is clicked, it will set the current chat to active
@@ -31,7 +30,6 @@ export default function ChatHeaderCard({
     <div className="flex cursor-pointer items-center justify-between pr-4">
       <div className="flex items-center gap-2">
         <div className="flex items-center">
- 
           <button
             className="minDesktop:hidden"
             onClick={() => setActiveChat(null)}
@@ -90,7 +88,7 @@ export default function ChatHeaderCard({
                     />
                     </div>
                     {[...Array(6)].map((_, index) => (
-                    <ul className="space-y-4 py-2 md:py-3 border-b">
+                    <ul className="space-y-4 py-2 md:py-3 border-b" key={index}>
                           <li
                             className="flex items-center justify-between"
                           >

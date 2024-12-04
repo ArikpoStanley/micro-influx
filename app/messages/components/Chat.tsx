@@ -92,9 +92,7 @@ export default function Chat(props: Props) {
       <div className="rounded-tr-lg border-b bg-white py-4 pb-1 minDesktop:px-6">
         <ChatHeaderCard
           data={chatHeaderData}
-          setActiveChat={() => {
-            props.setActiveChat(null)
-          }}
+          setActiveChat={() => props.setActiveChat(null)}
           showModal={openModal}
         />
       </div>

@@ -39,12 +39,6 @@ const getMessageDefaults = (isUser: boolean) => ({
   retracted: false,
 });
 
-const constructMediaMessage = (uri: string) => ({
-  uri,
-  width: 250,
-  height: 310,
-});
-
 export default function ChatMessage(chat: Message) {
   let customClassName = "chats";
   const isUserChat = chat.messageOwner.id === "user"; // Replace with actual logic to check if user chat or brand chat
