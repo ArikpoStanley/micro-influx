@@ -16,7 +16,7 @@ export default function ActiveAccount({
           View Audience Demography
         </Button>
       </div>
-      <div className="chat h-[90%] overflow-y-scroll px-2 md:px-4 xl:px-3 2xl:px-6">
+      <div className="chat h-[90%] w-full overflow-y-scroll px-2 md:px-4 xl:px-3 2xl:px-6">
         {!isBrand ? (
           [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15].map(
             (item: number) => <ActiveAccountCard key={item} />

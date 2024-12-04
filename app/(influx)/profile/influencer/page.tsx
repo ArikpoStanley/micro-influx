@@ -26,7 +26,7 @@ export default function ProfiePage() {
         <SpecialSkillsSection />
       </div>
 
-      <div className="w-full items-start gap-4 xl:mb-6 xl:grid xl:grid-cols-[1fr_21.75rem] xl:grid-rows-[630px] 2xl:grid-rows-[700px] ultraWide:grid-rows-[800px]">
+      <div className="w-full items-start gap-4 xl:mb-6 xl:grid xl:grid-cols-[1fr_1fr_21.75rem] xl:grid-rows-[39.375rem] 2xl:grid-rows-[43.75rem] ultraWide:grid-rows-[50rem]">
         <StatSection />
         <ActiveAccount />
       </div>

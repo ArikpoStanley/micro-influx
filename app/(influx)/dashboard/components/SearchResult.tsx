@@ -3,20 +3,19 @@ import { SearchBar2 } from "@/components/SearchBar";
 import FilterBtn from "@/components/buttons/FilterBtn";
 import { gridIcon, tilesIcon } from "@/helpers/svgs";
 import { useGlobalStore } from "@/stores/globalStore";
+import { getUserTypeFromStore } from "@/stores/userSlice.ts";
 
-type Props = {
-  userType?: "brand" | "influencer";
-};
-
-export default function SearchResult(props: Props) {
+export default function SearchResult() {
   const { view, setView } = useGlobalStore((state) => ({
     view: state.view,
     setView: state.setView,
   }));
 
+  const userType = getUserTypeFromStore();
+
   return (
     <div className="my-4 flex items-center justify-between">
-      {props.userType === "brand" ? (
+      {userType === "brand" ? (
         <div className="hidden h-full w-1/2 items-center gap-4 minDesktop:flex">
           <SearchBar2 />
           <FilterBtn />

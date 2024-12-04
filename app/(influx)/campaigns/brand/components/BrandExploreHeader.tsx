@@ -1,5 +1,3 @@
-import React from "react";
-
 import SearchResult from "@/(influx)/dashboard/components/SearchResult";
 import { SearchBarMobile } from "@/components/SearchBar";
 import { linkIcon } from "@/helpers/svgs";
@@ -20,7 +18,7 @@ export default function BrandExploreHeader() {
         <SearchBarMobile />
       </div>
       <div className="h-full">
-        <SearchResult userType="brand" />
+        <SearchResult />
       </div>
     </div>
   );
