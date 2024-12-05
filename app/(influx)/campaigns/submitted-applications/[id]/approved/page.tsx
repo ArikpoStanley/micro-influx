@@ -1,9 +1,6 @@
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 
 import ApplicationDetails from "../../_components/ApplicationDetails";
 
@@ -40,7 +37,7 @@ export default function ApprovedApplications() {
             {campaign?.title}
           </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
 
         <div className="hidden w-max items-center gap-2 minDesktop:flex">
           <div className="hidden font-sf text-base font-medium leading-[1.6rem] text-[#053559] maxDesktop:block">

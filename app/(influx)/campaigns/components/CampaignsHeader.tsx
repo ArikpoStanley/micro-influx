@@ -1,7 +1,7 @@
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import { Heading } from "@/components/texts";
-import { hamburgerMenu } from "@/helpers/svgs";
 
 export default function CampaignsHeader() {
   return (
@@ -18,7 +18,7 @@ export default function CampaignsHeader() {
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Campaigns</h3>
           {/* <HeaderNotifBtns /> */}
-          {hamburgerMenu()}
+          <HamburgerTrigger />
         </div>
         <SearchBarMobile />
       </header>

@@ -1,9 +1,6 @@
-import React from "react";
-
 // import { GrAdd } from "react-icons/gr";
 // import { IoIosNotifications } from "react-icons/io";
-import {hamburgerMenu} from "@/helpers/svgs";
-
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 
 import ExportButton from "./ExportButton";
@@ -29,7 +26,7 @@ export default function BrandHistoryHeader() {
           <div className="flex items-center gap-4">
             {/* <GrAdd size={24} />
             <IoIosNotifications size={24} /> */}
-            <button>{hamburgerMenu()}</button>
+            <HamburgerTrigger />
           </div>
         </div>
         <SearchBarMobile />

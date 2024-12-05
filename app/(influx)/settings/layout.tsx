@@ -8,8 +8,8 @@ import React, { useEffect, useState } from "react";
 import { FaArrowLeft, FaChevronRight } from "react-icons/fa";
 
 import EditProfileSideInfo from "@/components/EditProfile";
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
-import { hamburgerMenu } from "@/helpers/svgs";
 import useScreenSize from "@/hooks/useScreenSize";
 
 type SettingOptionType = {
@@ -232,9 +232,9 @@ export default function SettingsLayout({
         <div className="text-[1.25rem] font-medium text-blueDarker">
           Settings
         </div>
-        <button className="ml-auto flex w-min items-center justify-end minDesktop:hidden">
-          {hamburgerMenu()}{" "}
-        </button>
+        <div className="ml-auto flex w-min items-center justify-end minDesktop:hidden">
+          <HamburgerTrigger />
+        </div>
       </div>
       <div className="rounded-md !bg-white md:!bg-transparent">
         <div className="my-6 flex w-full flex-col items-center justify-center gap-6 rounded-2xl bg-[#E7F5FF] p-4 md:p-6">
@@ -262,9 +262,9 @@ export default function SettingsLayout({
           {currentSettingTitle}
         </div>
 
-        <button className="ml-auto flex w-min items-center justify-end minDesktop:hidden">
-          {hamburgerMenu()}{" "}
-        </button>
+        <div className="ml-auto flex w-min items-center justify-end minDesktop:hidden">
+          <HamburgerTrigger />
+        </div>
       </div>
       <div className="rounded-md !bg-white">{children}</div>
     </div>
