@@ -4,9 +4,12 @@ import { FaChevronDown, FaChevronUp } from "react-icons/fa";
 
 import { Button } from "@/components/buttons";
 import DeactivateDeleteAccountRadioButton from "@/components/buttons/DeactivateDeleteAccountRadioButton";
+import useScreenSize from "@/hooks/useScreenSize";
 
 const DeactivateDeleteAccount = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  const { width } = useScreenSize();
+  const isSmallDevice = width < 1280;
+  const [isOpen, setIsOpen] = useState(isSmallDevice);
 
   const toggleIsOpen = () => {
     setIsOpen(!isOpen);
