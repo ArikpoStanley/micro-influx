@@ -2,15 +2,11 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import React from "react";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import useGoBack from "@/hooks/useGoBack";
 import { CampaignProps } from "@/types";
 
@@ -19,6 +15,8 @@ import BrandDetailCardHeader from "../components/BrandDetailCardHeader";
 import BrandDetailPageBody from "../components/BrandDetailPageBody";
 import BrandDetailPageHeader from "../components/BrandDetailPageHeader";
 import BrandReciept from "../components/BrandReceipt";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -67,7 +65,7 @@ export default function BrandDetailPage() {
           </h4>
           <span className="text-lg font-normal">{campaign?.title}</span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
         {campaign?.status.toLowerCase() === "ongoing" && (
           <div className="hidden minDesktop:block">
             <SquareButton text="" onClick={() => {}} />
@@ -75,17 +73,17 @@ export default function BrandDetailPage() {
         )}
       </div>
       {campaign && (
-        <div className="mt-4 ">
+        <div className="mt-4">
           {campaign.status.toLowerCase() === "completed" && (
             <BrandReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg bg-white p-3 lg:p-6">
+          <div className="mt-5 rounded-t-2xl bg-white p-3 lg:p-6 minDesktop:p-6 minDesktop:shadow-lg">
             <BrandDetailPageHeader campaign={campaign} />
             <BrandDetailPageBody />
           </div>
         </div>
       )}
-      <div className="flex flex-col gap-8 ">
+      <div className="flex flex-col gap-8">
         <div className="mt-4">
           <BrandDetailCardHeader data={brandfooterData} />
         </div>

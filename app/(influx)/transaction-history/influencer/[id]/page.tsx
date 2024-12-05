@@ -6,15 +6,14 @@ import { useParams } from "next/navigation";
 import TransactionsDetailPageBody from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageBody";
 import TransactionsDetailPageHeader from "@/(influx)/transaction-history/influencer/components/TransactionsDetailPageHeader";
 import Receiept from "@/(influx)/transaction-history/influencer/components/TransactionsReceipt";
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import useGoBack from "@/hooks/useGoBack";
 import { CampaignProps } from "@/types";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -49,7 +48,7 @@ export default function TransactionDetailPage() {
           </h4>
           <span className="text-lg font-normal">{campaign?.title}</span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
         {campaign?.status.toLowerCase() === "ongoing" && (
           <div className="hidden minDesktop:block">
             <SquareButton text="" onClick={() => {}} />

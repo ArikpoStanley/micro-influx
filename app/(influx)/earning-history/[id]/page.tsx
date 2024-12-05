@@ -2,21 +2,19 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import React from "react";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import useGoBack from "@/hooks/useGoBack";
 import { CampaignProps } from "@/types";
 
 import EarningsDetailPageBody from "../components/EarningsDetailPageBody";
 import EarningsDetailPageHeader from "../components/EarningsDetailPageHeader";
 import EarningsReciept from "../components/EarningsReceipt";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -36,7 +34,7 @@ export default function EarningsDetailPage() {
   return (
     <>
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2 ">
+        <div className="flex items-center gap-2">
           <div className="cursor-pointer minDesktop:hidden" onClick={goBack}>
             {tailedBackArrowSm()}
           </div>
@@ -46,12 +44,15 @@ export default function EarningsDetailPage() {
           >
             {tailedBackArrow()}
           </div>
-          <h4 className="lg:text-2xl text-[16px] items-center font-medium text-primary minDesktop:block">
+          <h4 className="items-center text-[16px] font-medium text-primary lg:text-2xl minDesktop:block">
             Earning History /
           </h4>
-          <span className="lg:block hidden text-[25px] text-[#999999] font-normal "> {campaign?.title}</span>
+          <span className="hidden text-[25px] font-normal text-[#999999] lg:block">
+            {" "}
+            {campaign?.title}
+          </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
         {campaign?.status.toLowerCase() === "ongoing" && (
           <div className="hidden minDesktop:block">
             <SquareButton text="" onClick={() => {}} />
@@ -63,7 +64,7 @@ export default function EarningsDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <EarningsReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-t-2xl minDesktop:p-6 minDesktop:shadow-lg bg-white">
+          <div className="mt-5 rounded-t-2xl bg-white minDesktop:p-6 minDesktop:shadow-lg">
             <EarningsDetailPageHeader campaign={campaign} />
             <EarningsDetailPageBody />
           </div>

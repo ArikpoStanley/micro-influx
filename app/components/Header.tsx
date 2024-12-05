@@ -1,16 +1,16 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import React, { useState } from "react";
+import { useState } from "react";
 
 import { useMotionValueEvent, useScroll } from "framer-motion";
 
-import { hamburgerMenu } from "@/helpers/svgs";
 import { cn } from "@/helpers/utility";
 import useHash from "@/hooks/useHash";
 import { ROUTES } from "@/routes";
 import { ButtonOptionProps, LinkProps } from "@/types";
 
+import HamburgerTrigger from "./HamburgerTrigger";
 import MobileSideMenu from "./MobileSideMenu";
 import AuthButton from "./buttons/AuthButton";
 import Logo from "./logo";
@@ -49,12 +49,7 @@ export default function Header() {
       )}
     >
       <Logo />
-      <button
-        onClick={() => setShowMenu(!showMenu)}
-        className="minDesktop:hidden"
-      >
-        {hamburgerMenu()}
-      </button>
+      <HamburgerTrigger />
       <MobileSideMenu
         links={links}
         setShowMenu={setShowMenu}

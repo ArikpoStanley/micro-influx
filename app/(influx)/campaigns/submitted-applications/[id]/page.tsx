@@ -2,12 +2,9 @@
 
 import { useState } from "react";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 
 import ApplicationDetails from "../_components/ApplicationDetails";
 import CampaignOverview from "../_components/CampaignOverview";
@@ -37,7 +34,7 @@ export default function SubmittedApplications() {
             {campaign?.title}
           </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
 
         <div className="hidden maxDesktop:block">
           <Button>Pause Application</Button>

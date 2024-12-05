@@ -2,13 +2,10 @@
 
 import { useParams } from "next/navigation";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import TransactionsDetailHeader from "../../../_components/TransactionsDetailHeader";
@@ -37,7 +34,7 @@ export default function ApplicationDetails() {
             Influencer Application
           </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
 
         <div className="hidden minDesktop:block">
           <Button>Start Campaign</Button>
