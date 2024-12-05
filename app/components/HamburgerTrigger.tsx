@@ -1,3 +1,5 @@
+"use client";
+
 import { hamburgerMenu } from "@/helpers/svgs";
 import { useGlobalStore } from "@/stores/globalStore";
 

@@ -58,8 +58,11 @@ function InfluencerApplicationForm({
     <form className="text-whiteDarker">
       <div className="">
         <InputField placeholder="Enter Price" label="Price" />
-        <Heading className="mt-2 text-base font-medium">
+        <Heading className="mt-2 text-base font-medium md:block hidden">
           Select channels
+        </Heading>
+        <Heading className="mt-2 text-base font-medium md:hidden block">
+          Channels
         </Heading>
         <p className="text-sm font-normal text-whiteDarker">
           This would help influencers satisfy you better

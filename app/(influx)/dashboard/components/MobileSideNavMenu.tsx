@@ -48,7 +48,7 @@ const MobileSideNavMenu = () => {
           )}
           onClick={() => setShowSideNav("false")}
         >
-          <div className="side-bar-content ml-auto h-screen w-[300px] overflow-y-scroll bg-white transition-all scrollbar-none">
+          <div className="side-bar-content ml-auto h-screen w-[300px] overflow-y-scroll bg-white scrollbar-none">
             <MobileSideNav />
           </div>
         </div>
