@@ -3,7 +3,7 @@ import React from "react";
 interface ButttonProps {
   label: string;
   type?: string;
-  onClick?: () => void;
+  onClick?: any;
 }
 
 export const Button = ({ label, onClick, type = "fill" }: ButttonProps) => {
