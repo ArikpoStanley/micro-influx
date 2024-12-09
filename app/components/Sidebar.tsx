@@ -4,6 +4,7 @@ import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 
 import { isRequiredPage } from "@/helpers";
+import useScreenSize from "@/hooks/useScreenSize";
 import { ROUTES } from "@/routes";
 import { useUserStore } from "@/stores/userSlice.ts";
 
@@ -28,6 +29,9 @@ export default function Sidebar() {
   const pathName = usePathname();
   const router = useRouter();
   const currentPage = pathName.substring(1);
+
+  const { width } = useScreenSize();
+  const isSmallDevice = width < 1280;
 
   const userType = useUserStore((state) => state.userType);
 
@@ -59,7 +63,7 @@ export default function Sidebar() {
       icon: messagesIcon(),
       active: currentPage.startsWith("messages"),
       path: "/messages",
-      hasVariant: false,
+      hasVariant: true,
     },
     explore:
       userType === "brand"
@@ -91,12 +95,12 @@ export default function Sidebar() {
       name: "Settings",
       icon: settingsIcon(),
       active: currentPage == "settings",
-      path: "/settings",
+      path: `${isSmallDevice ? "/settings" : "/settings/account"}`,
       hasVariant: false,
     },
   };
   return (
-    <aside className="chat hidden max-w-80 overflow-y-auto rounded-r-2xl px-4 py-10 shadow border scrollbar-none minDesktop:block minDesktop:max-h-screen minDesktop:rounded-none minDesktop:p-10">
+    <aside className="chat hidden max-w-80 overflow-y-auto rounded-r-2xl border px-4 py-10 shadow scrollbar-none minDesktop:block minDesktop:max-h-screen minDesktop:rounded-none minDesktop:p-10">
       <div>
         <a href="/">
           <Heading className="text-[18px] font-bold">Micro-Influx</Heading>
@@ -169,7 +173,7 @@ export default function Sidebar() {
 
       <button
         onClick={handleLogout}
-        className="mt-12 flex items-center gap-2 pb-14 text-[0.8125rem] font-medium text-[#FF2121] minDesktop:text-[16px]"
+        className="ml-2 mt-12 flex items-center gap-2 pb-14 text-[0.8125rem] font-medium text-[#FF2121] minDesktop:text-[16px]"
       >
         <Image
           src="/svgs/logout-btn.svg"

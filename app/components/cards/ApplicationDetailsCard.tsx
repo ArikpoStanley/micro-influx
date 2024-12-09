@@ -11,6 +11,7 @@ interface ApplicationDetailsCardProps {
   toggleView: (newView: View) => void;
   isApplicationsSubmitted: boolean;
   isApproved?: boolean;
+  applicationState?: "started" | "paused";
 }
 
 function ApplicationDetailsCard({
@@ -18,6 +19,7 @@ function ApplicationDetailsCard({
   toggleView,
   isApplicationsSubmitted = false,
   isApproved = false,
+  applicationState,
 }: ApplicationDetailsCardProps) {
   return (
     <>
@@ -39,12 +41,14 @@ function ApplicationDetailsCard({
           .map((_, idx) =>
             viewMode === "grid" ? (
               <InfluencerCardGrid
+                applicationState={applicationState}
                 isApproved={isApproved}
                 key={idx}
                 isApplicationsSubmitted={isApplicationsSubmitted}
               />
             ) : (
               <InfluencerCard
+                applicationState={applicationState}
                 isApproved={isApproved}
                 key={idx}
                 isApplicationsSubmitted={isApplicationsSubmitted}
@@ -60,6 +64,7 @@ function ApplicationDetailsCard({
             .fill(0)
             .map((_, idx) => (
               <InfluencerCardGrid
+                applicationState={applicationState}
                 isApproved={isApproved}
                 key={idx}
                 isApplicationsSubmitted={isApplicationsSubmitted}

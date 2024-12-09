@@ -9,7 +9,7 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
         <h6
           className={`mb-2 font-bold ${!isDropDownInfo ? "text-primary" : ""}`}
         >
-          Campaign Goals and Objective
+          {isDropDownInfo ? "Campaign Goals and Objective" : "My Bio"}
         </h6>
         <p className={`mb-1 ${!isDropDownInfo ? "text-navyBlueNormal" : ""}`}>
           Increase brand awareness and trust in TechGuru&apos;s latest tech
@@ -39,31 +39,35 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
         </p>
       </div>
 
-      <div>
-        <h6
-          className={`mb-2 font-bold ${!isDropDownInfo ? "text-primary" : ""}`}
-        >
-          Target Audience
-        </h6>
-        <ul className="ml-4 list-disc">
-          <li>Tech enthusiasts</li>
-          <li>Gadget lovers</li>
-          <li>Early Tech Adopters</li>
-        </ul>
-      </div>
+      {isDropDownInfo ? (
+        <div>
+          <h6
+            className={`mb-2 font-bold ${!isDropDownInfo ? "text-primary" : ""}`}
+          >
+            Target Audience
+          </h6>
+          <ul className="ml-4 list-disc">
+            <li>Tech enthusiasts</li>
+            <li>Gadget lovers</li>
+            <li>Early Tech Adopters</li>
+          </ul>
+        </div>
+      ) : null}
 
-      <div>
-        <h6
-          className={`mb-2 font-bold ${!isDropDownInfo ? "text-primary" : ""}`}
-        >
-          Campaign Deliverables
-        </h6>
-        <ul className="ml-4 list-disc">
-          <li>Post a YouTube product review video</li>
-          <li>Detailed blog posts</li>
-          <li>5 Instagram stories showcasing the products.</li>
-        </ul>
-      </div>
+      {isDropDownInfo ? (
+        <div>
+          <h6
+            className={`mb-2 font-bold ${!isDropDownInfo ? "text-primary" : ""}`}
+          >
+            Campaign Deliverables
+          </h6>
+          <ul className="ml-4 list-disc">
+            <li>Post a YouTube product review video</li>
+            <li>Detailed blog posts</li>
+            <li>5 Instagram stories showcasing the products.</li>
+          </ul>
+        </div>
+      ) : null}
       {!isDropDownInfo && (
         <div>
           <h6 className="mb-2 font-bold text-primary">Content Category </h6>
@@ -141,7 +145,7 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
         <div>
           <h6 className="mb-2 font-bold text-primary">Attachment</h6>
           <div className="flex items-center gap-2">
-            <div className="relative h-[2rem] w-[2rem]">
+            <div className="relative h-[5rem] w-[5rem] md:h-[7.5rem] md:w-[7.5rem]">
               <Image
                 src="/images/attachment-1.png"
                 alt="Attachment"
@@ -149,7 +153,7 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
                 className="object-cover"
               />
             </div>
-            <div className="relative h-[2rem] w-[2rem]">
+            <div className="relative h-[5rem] w-[5rem] md:h-[7.5rem] md:w-[7.5rem]">
               <Image
                 src="/images/attachment-2.png"
                 fill
@@ -157,7 +161,7 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
                 className="object-cover"
               />
             </div>
-            <div className="relative h-[2rem] w-[2rem]">
+            <div className="relative h-[5rem] w-[5rem] md:h-[7.5rem] md:w-[7.5rem]">
               <Image
                 fill
                 src="/images/attachment-3.png"
@@ -165,7 +169,7 @@ export default function TransactionsDetail({ isDropDownInfo = false }) {
                 className="object-cover"
               />
             </div>
-            <div className="relative h-[2rem] w-[2rem]">
+            <div className="relative h-[5rem] w-[5rem] md:h-[7.5rem] md:w-[7.5rem]">
               <Image
                 fill
                 src="/images/attachment-4.png"
