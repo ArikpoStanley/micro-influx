@@ -16,7 +16,7 @@ export default function ProfileHeader({
   isInfluencer = false,
 }: ProfileHeaderProps) {
   return (
-    <div className="-mx-6 bg-white md:mx-0 md:rounded-xl md:pb-6 md:shadow">
+    <div className="-mx-6 bg-white pb-5 md:mx-0 md:rounded-xl md:pb-6 md:shadow">
       {/* Mobile Header */}
       <header className="px-6 pt-2 minDesktop:px-0 minDesktop:pt-0">
         <div className="flex justify-between minDesktop:hidden">

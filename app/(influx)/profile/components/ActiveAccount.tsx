@@ -12,7 +12,9 @@ export default function ActiveAccount({
         <h1 className="whitespace-nowrap text-[16px] font-medium text-primary minDesktop:text-xl">
           Active Account
         </h1>
-        <Button className="mb-1 w-min whitespace-nowrap py-2 text-[0.875rem] md:mb-0 minDesktop:hidden">
+        <Button
+          className={`mb-1 w-min whitespace-nowrap py-2 text-[0.875rem] md:mb-0 ${isBrand ? "" : "minDesktop:hidden"}`}
+        >
           View Audience Demography
         </Button>
       </div>
@@ -22,7 +24,7 @@ export default function ActiveAccount({
             (item: number) => <ActiveAccountCard key={item} />
           )
         ) : (
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <div className="grid grid-cols-1 gap-[1.625rem] md:grid-cols-2 xl:grid-cols-3">
             {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((item: number) => (
               <ActiveAccountCard key={item} />
             ))}
