@@ -1,3 +1,8 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+
 import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
 import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
@@ -10,19 +15,30 @@ const campaign = {
 };
 
 export default function ApprovedApplications() {
+  const [applicationState, setApplicationState] = useState<
+    "started" | "paused"
+  >("paused");
+
+  const router = useRouter();
+
+  const handleToggleApplicationState = () =>
+    setApplicationState((prev) => {
+      if (prev === "paused") return "started";
+      return "paused";
+    });
+
+  const handleBack = () => router.back();
+
   return (
     <>
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <a
-            className="minDesktop:hidden"
-            href="/campaigns/submitted-applications/1"
-          >
+          <a className="cursor-pointer minDesktop:hidden" onClick={handleBack}>
             {tailedBackArrowSm()}
           </a>
           <a
-            className="hidden minDesktop:block"
-            href="/campaigns/submitted-applications/1"
+            className="hidden cursor-pointer minDesktop:block"
+            onClick={handleBack}
           >
             {tailedBackArrow()}
           </a>
@@ -43,15 +59,25 @@ export default function ApprovedApplications() {
           <div className="hidden font-sf text-base font-medium leading-[1.6rem] text-[#053559] maxDesktop:block">
             10 Approved Applications
           </div>
-          <Button className="w-max">Pause Applications</Button>
+          <Button className="w-max" onClick={handleToggleApplicationState}>
+            {applicationState === "paused"
+              ? "Start Campaign"
+              : "Pause Campaign"}
+          </Button>
         </div>
       </div>
 
       <div className="mt-[0.625rem] minDesktop:mt-0 minDesktop:hidden">
-        <Button>Pause Applications</Button>
+        <Button onClick={handleToggleApplicationState}>
+          {applicationState === "paused" ? "Start Campaign" : "Pause Campaign"}
+        </Button>
       </div>
 
-      <ApplicationDetails isApplicationsSubmitted={true} isApproved={true} />
+      <ApplicationDetails
+        isApplicationsSubmitted={true}
+        isApproved={true}
+        applicationState={applicationState}
+      />
     </>
   );
 }

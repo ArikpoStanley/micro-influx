@@ -12,6 +12,7 @@ import { MdLocationOn } from "react-icons/md";
 import { Button } from "@/components/buttons";
 import Badge from "@/components/texts/Badge";
 import { dot } from "@/helpers/svgs";
+import { useUserStore } from "@/stores/userSlice.ts";
 
 const services: string[] = [
   "Photography",
@@ -21,11 +22,20 @@ const services: string[] = [
   "Storytelling",
 ];
 
+type InfluencerCardProps = {
+  isApplicationsSubmitted?: boolean;
+  isApproved?: boolean;
+  applicationState?: "started" | "paused";
+};
+
 function InfluencerCard({
   isApplicationsSubmitted = false,
   isApproved = false,
-}) {
+  applicationState,
+}: InfluencerCardProps) {
   const router = useRouter();
+
+  const userType = useUserStore((state) => state.userType);
 
   const handleNavigate = (param: "toChatPage" | "toDetailsPage") => {
     if (param === "toDetailsPage")
@@ -33,7 +43,7 @@ function InfluencerCard({
         "/campaigns/submitted-applications/2/application-details/1"
       );
 
-    router.push("/messages");
+    router.push(`/messages/${userType}`);
   };
 
   return (
@@ -97,15 +107,27 @@ function InfluencerCard({
                 className="border-none"
                 onClick={(e) => {
                   e.stopPropagation();
-                  handleNavigate("toChatPage");
+                  if (applicationState === "paused")
+                    handleNavigate("toDetailsPage");
+                  if (applicationState === "started")
+                    handleNavigate("toChatPage");
                 }}
               >
-                <Image
-                  height={24}
-                  width={24}
-                  alt={"Chat"}
-                  src={"/svgs/chat.svg"}
-                />
+                {applicationState === "started" ? (
+                  <Image
+                    height={24}
+                    width={24}
+                    alt={"Chat"}
+                    src={"/svgs/chat.svg"}
+                  />
+                ) : (
+                  <Image
+                    height={24}
+                    width={24}
+                    alt={"Chat"}
+                    src={"/svgs/chat-light.svg"}
+                  />
+                )}
               </button>
             ) : (
               <button

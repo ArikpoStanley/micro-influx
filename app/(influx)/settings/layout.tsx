@@ -164,39 +164,41 @@ export default function SettingsLayout({
     return (
       <div
         key={option.slug}
-        className={`flex h-[7.25rem] w-full cursor-pointer items-start gap-[0.5713rem] py-4 xl:p-4 ${
+        className={`flex h-[content] w-full cursor-pointer items-center gap-[0.5713rem] py-4 xl:p-4 ${
           isActive ? "rounded-lg bg-white shadow-md" : ""
         } ${option.title === "Deactivate or Delete Account" ? "pl-2" : "border-b border-b-[#B9B9B9] xl:border-none"}`}
         onClick={() => handleSettingClick(option.slug)}
       >
-        <div className="mt-1">
-          <Image
-            src={getIconPath()}
-            alt={`${option.title} icon`}
-            width={24}
-            height={24}
-            className={`relative flex h-[1.5rem] w-[1.5rem] ${option.slug === "deactivate-delete-account" ? "hidden" : "block"} `}
-          />
-        </div>
-        <div className="w-full">
-          <div className="flex items-center justify-between">
-            <h2
-              className={`text-[1.25rem] font-medium ${isActive ? "text-blueDarker" : "text-blueDarker xl:text-whiteDark"} ${
-                option.title === "Deactivate or Delete Account"
-                  ? "text-error"
-                  : ""
-              }`}
-            >
-              {option.title}
-            </h2>
-
-            <div>{renderRightIcons(isActive, isSmallDevice, width)}</div>
+        <div className="flex h-full w-full gap-[0.5713rem] sm:pt-2 xl:pt-0">
+          <div className="flex h-full items-start pt-[2px]">
+            <Image
+              src={getIconPath()}
+              alt=""
+              width={24}
+              height={24}
+              className={`relative flex h-[1.5rem] w-[1.5rem] ${option.slug === "deactivate-delete-account" ? "hidden" : "block"} `}
+            />
           </div>
-          <p
-            className={`mt-2 ${option.title === "Deactivate or Delete Account" ? "hidden" : ""}`}
-          >
-            {option.description}
-          </p>
+          <div className="h-full w-full">
+            <div className="flex items-center justify-between">
+              <h2
+                className={`text-[1.25rem] font-medium ${isActive ? "text-blueDarker" : "text-blueDarker xl:text-whiteDark"} ${
+                  option.title === "Deactivate or Delete Account"
+                    ? "text-error"
+                    : ""
+                }`}
+              >
+                {option.title}
+              </h2>
+
+              <div>{renderRightIcons(isActive, isSmallDevice, width)}</div>
+            </div>
+            <p
+              className={`mt-2 ${option.title === "Deactivate or Delete Account" ? "hidden" : ""}`}
+            >
+              {option.description}
+            </p>
+          </div>
         </div>
       </div>
     );
@@ -258,7 +260,7 @@ export default function SettingsLayout({
         >
           <FaArrowLeft />
         </button>
-        <div className="text-[20px] font-medium text-blueDarker">
+        <div className="text-[1.25rem] font-medium text-blueDarker">
           {currentSettingTitle}
         </div>
 
@@ -271,27 +273,29 @@ export default function SettingsLayout({
   );
 
   return (
-    <div className="flex w-full gap-6 pb-6">
-      {/* Desktop Sidebar */}
-      {renderDesktopSidebar()}
+    <div className="min-h-screen">
+      <div className="flex w-full gap-6 pb-6">
+        {/* Desktop Sidebar */}
+        {renderDesktopSidebar()}
 
-      {/* Mobile View */}
-      {isSmallDevice && (
-        <>
-          {/* Mobile Settings List (when no section selected) */}
-          {activeSection === "settings" && renderMobileSettingsList()}
+        {/* Mobile View */}
+        {isSmallDevice && (
+          <>
+            {/* Mobile Settings List (when no section selected) */}
+            {activeSection === "settings" && renderMobileSettingsList()}
 
-          {/* Mobile Detail View (when a section is selected) */}
-          {activeSection !== "settings" && renderMobileDetailView()}
-        </>
-      )}
+            {/* Mobile Detail View (when a section is selected) */}
+            {activeSection !== "settings" && renderMobileDetailView()}
+          </>
+        )}
 
-      {/* Desktop Detail View */}
-      {!isSmallDevice && (
-        <div className="mt-6 h-max w-full rounded-lg bg-white pb-6 shadow-lg">
-          {children}
-        </div>
-      )}
+        {/* Desktop Detail View */}
+        {!isSmallDevice && (
+          <div className="mt-6 h-max w-full rounded-lg bg-white pb-6 shadow-lg">
+            {children}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

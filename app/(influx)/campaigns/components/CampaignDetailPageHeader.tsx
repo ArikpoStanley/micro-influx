@@ -1,11 +1,16 @@
 /* eslint-disable @next/next/no-img-element */
+"use client";
+
+import { Button } from "@/components/buttons";
 import { OpenMessageButton } from "@/components/buttons/OpenMessageBtn";
+import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
+import Badge from "@/components/texts/Badge";
 import { cashIcon, downArrowIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
+
 import CampaignDetailsItems from "./CampaignDetailsItems";
-import Badge from "@/components/texts/Badge";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { Button } from "@/components/buttons";
+
+/* eslint-disable @next/next/no-img-element */
 
 export default function CampaignDetailPageHeader({
   campaign,
@@ -14,7 +19,7 @@ export default function CampaignDetailPageHeader({
   campaign: CampaignProps;
   userType?: "brand" | "influencer";
 }) {
-  const currentURL = window.location.href; 
+  const currentURL = window.location.href;
   const param = currentURL.includes("completed");
   const influencer = currentURL.includes("influencer");
   const ongoing = currentURL.includes("ongoing");
@@ -34,19 +39,19 @@ export default function CampaignDetailPageHeader({
           </div>
         ) : (
           <div className="flex items-center justify-between">
-            <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">{campaign.status + " Campaign" }</Badge>
-           {influencer && !param ? (
-            <div className="ipadMiniAbove:block hidden">
-            Posted 4hrs ago
-            </div>
-           ) : (
-            <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[42%] right-2 bg-white ">
-            <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
-              Show More Details 
-            </p>
-            <span>{downArrowIcon()}</span>
-            </div>
-           )}
+            <Badge className="bg-[#DBF0FF] px-2 py-2 font-medium lg:justify-center">
+              {campaign.status + " Campaign"}
+            </Badge>
+            {influencer && !param ? (
+              <div className="hidden ipadMiniAbove:block">Posted 4hrs ago</div>
+            ) : (
+              <div className="absolute right-2 top-[42%] flex flex-row items-center gap-2 bg-white md:relative lg:relative">
+                <p className="text-[16px] font-medium text-[#595959] minDesktop:text-[13px]">
+                  Show More Details
+                </p>
+                <span>{downArrowIcon()}</span>
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -59,14 +64,14 @@ export default function CampaignDetailPageHeader({
         <div className="ml-4 flex flex-col justify-between py-1">
           <div className="flex items-center gap-4">
             <h4
-              className={`text flex gap-8 font-semibold minDesktop:text-2xl minDesktop:font-bold items-center ${userType === "brand" ? "text-white" : "text-primary"}`}
+              className={`text flex items-center gap-8 font-semibold minDesktop:text-2xl minDesktop:font-bold ${userType === "brand" ? "text-white" : "text-primary"}`}
             >
               {campaign.title}
               <div className="hidden minDesktop:block">
-              {!param && <ShareCampaignBtn />}
+                {!param && <ShareCampaignBtn />}
               </div>
               <div className="block minDesktop:hidden">
-              <div className="text-blue minDesktop:hidden">{shareIcon()}</div>
+                <div className="text-blue minDesktop:hidden">{shareIcon()}</div>
               </div>
             </h4>
             <div className="text-white minDesktop:hidden">{shareIcon()}</div>
@@ -79,7 +84,9 @@ export default function CampaignDetailPageHeader({
               <h6 className="text-[13px] font-bold minDesktop:text-xl">
                 {campaign.fee}
               </h6>
-              <p className="lg:text-[12px] text-[10px]">(+including product samples).</p>
+              <p className="text-[10px] lg:text-[12px]">
+                (+including product samples).
+              </p>
             </div>
 
             <div className="hidden minDesktop:block">
@@ -91,10 +98,10 @@ export default function CampaignDetailPageHeader({
       <div className="mt-1 minDesktop:hidden">
         <CampaignDetailsItems userType={userType} campaign={campaign} />
       </div>
-      {ongoing &&(
+      {ongoing && (
         <div className="mt-4 minDesktop:hidden">
-        <Button variant="blue">Open Message</Button>
-      </div>
+          <Button variant="blue">Open Message</Button>
+        </div>
       )}
     </div>
   );
