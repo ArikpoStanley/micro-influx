@@ -17,7 +17,7 @@ export default function CampaignDetailPageHeader({
   const currentURL = window.location.href; 
   const param = currentURL.includes("completed");
   const influencer = currentURL.includes("influencer");
-  const ongoing = currentURL.includes("ongoing");
+  const ongoing = currentURL.includes("9");
   return (
     <div
       className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
@@ -35,6 +35,11 @@ export default function CampaignDetailPageHeader({
         ) : (
           <div className="flex items-center justify-between">
             <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">{campaign.status + " Campaign" }</Badge>
+
+            <div className="ipadMiniAbove:hidden block">
+            Posted 4hrs ago
+            </div>
+
            {influencer && !param ? (
             <div className="ipadMiniAbove:block hidden">
             Posted 4hrs ago
@@ -76,9 +81,15 @@ export default function CampaignDetailPageHeader({
               className={`flex items-center gap-2 ${userType === "brand" ? "text-white" : "text-grayish"}`}
             >
               <div className="w-3 ipadMiniAbove:w-6">{cashIcon()}</div>
-              <h6 className="text-[13px] font-bold minDesktop:text-xl">
+              {ongoing? (
+                <h6 className="text-[13px] font-bold minDesktop:text-xl">
+                $2,500 - $4,000
+              </h6>
+              ): (
+                <h6 className="text-[13px] font-bold minDesktop:text-xl">
                 {campaign.fee}
               </h6>
+              )}
               <p className="lg:text-[12px] text-[10px]">(+including product samples).</p>
             </div>
 
