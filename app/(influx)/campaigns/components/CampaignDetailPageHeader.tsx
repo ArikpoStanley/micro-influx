@@ -22,7 +22,7 @@ export default function CampaignDetailPageHeader({
   const currentURL = window.location.href;
   const param = currentURL.includes("completed");
   const influencer = currentURL.includes("influencer");
-  const ongoing = currentURL.includes("ongoing");
+  const ongoing = currentURL.includes("influencer/9/ongoing");
   return (
     <div
       className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
@@ -39,19 +39,24 @@ export default function CampaignDetailPageHeader({
           </div>
         ) : (
           <div className="flex items-center justify-between">
-            <Badge className="bg-[#DBF0FF] px-2 py-2 font-medium lg:justify-center">
-              {campaign.status + " Campaign"}
-            </Badge>
-            {influencer && !param ? (
-              <div className="hidden ipadMiniAbove:block">Posted 4hrs ago</div>
-            ) : (
-              <div className="absolute right-2 top-[42%] flex flex-row items-center gap-2 bg-white md:relative lg:relative">
-                <p className="text-[16px] font-medium text-[#595959] minDesktop:text-[13px]">
-                  Show More Details
-                </p>
-                <span>{downArrowIcon()}</span>
-              </div>
-            )}
+            <Badge className=" px-2 py-2 font-medium lg:justify-center bg-[#DBF0FF]">{campaign.status + " Campaign" }</Badge>
+
+            <div className="ipadMiniAbove:hidden block">
+            Posted 4hrs ago
+            </div>
+
+           {influencer && !param ? (
+            <div className="ipadMiniAbove:block hidden">
+            Posted 4hrs ago
+            </div>
+           ) : (
+            <div className="flex flex-row gap-2 items-center lg:relative md:relative absolute top-[42%] right-2 bg-white ">
+            <p className="text-[16px] text-[#595959] font-medium minDesktop:text-[13px]">
+              Show More Details 
+            </p>
+            <span>{downArrowIcon()}</span>
+            </div>
+           )}
           </div>
         )}
       </div>
@@ -81,12 +86,16 @@ export default function CampaignDetailPageHeader({
               className={`flex items-center gap-2 ${userType === "brand" ? "text-white" : "text-grayish"}`}
             >
               <div className="w-3 ipadMiniAbove:w-6">{cashIcon()}</div>
-              <h6 className="text-[13px] font-bold minDesktop:text-xl">
+              {ongoing? (
+                <h6 className="text-[13px] font-bold minDesktop:text-xl">
+                $2,500 - $4,000
+              </h6>
+              ): (
+                <h6 className="text-[13px] font-bold minDesktop:text-xl">
                 {campaign.fee}
               </h6>
-              <p className="text-[10px] lg:text-[12px]">
-                (+including product samples).
-              </p>
+              )}
+              <p className="lg:text-[12px] text-[10px]">(+including product samples).</p>
             </div>
 
             <div className="hidden minDesktop:block">

@@ -61,6 +61,7 @@ export default function InfluencerApplicationHeader({
             <p className="text-[12px]">4hrs ago</p>
           </div> 
             </div>
+            
           </div>
           <div className="mt-2 gap-10 minDesktop:flex">
             <div
