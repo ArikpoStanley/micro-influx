@@ -22,7 +22,7 @@ export default function CampaignDetailPageHeader({
   const currentURL = window.location.href;
   const param = currentURL.includes("completed");
   const influencer = currentURL.includes("influencer");
-  const ongoing = currentURL.includes("9");
+  const ongoing = currentURL.includes("influencer/9/ongoing");
   return (
     <div
       className={`border-b pb-6 ${userType === "brand" ? "rounded-2xl bg-[url('/images/financialOverviewBG.png')] px-5 py-5 text-white" : ""}`}
