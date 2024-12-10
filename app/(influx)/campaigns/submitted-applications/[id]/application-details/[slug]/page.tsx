@@ -1,14 +1,10 @@
 "use client";
 
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 
-import { Button } from "@/components/buttons";
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import TransactionsDetailHeader from "../../../_components/TransactionsDetailHeader";
@@ -16,18 +12,25 @@ import TransactionsDetail from "../../../_components/TransactionsDetails";
 
 export default function ApplicationDetails() {
   const { slug } = useParams();
+  const router = useRouter();
 
   const campaign = Campaigns.find(
     (campaign: CampaignProps) => campaign.id === +slug
   );
+
+  const handleBack = () => router.back();
+
   return (
     <>
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <a className="minDesktop:hidden" href="/campaigns/brand">
+          <a className="cursor-pointer minDesktop:hidden" onClick={handleBack}>
             {tailedBackArrowSm()}
           </a>
-          <a className="hidden minDesktop:block" href="/campaigns/brand">
+          <a
+            className="hidden cursor-pointer minDesktop:block"
+            onClick={handleBack}
+          >
             {tailedBackArrow()}
           </a>
           <h4 className="hidden text-2xl font-medium text-primary minDesktop:block">
@@ -37,11 +40,11 @@ export default function ApplicationDetails() {
             Influencer Application
           </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
 
-        <div className="hidden minDesktop:block">
+        {/* <div className="hidden minDesktop:block">
           <Button>Start Campaign</Button>
-        </div>
+        </div> */}
       </div>
 
       <div className="mt-5 bg-white md:rounded-[0.5rem] md:p-4 md:shadow-lg minDesktop:p-6">

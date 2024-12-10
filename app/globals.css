@@ -559,10 +559,10 @@ input ~ label .radio-border {
 /* side navigation */
 
 .side-nav-open {
-  animation: navOpen 0.3s ease-in-out;
+  animation: navOpen 0.3s ease;
 }
 .side-nav-open .side-bar-content {
-  animation: navContentOpen 0.3s ease-in-out;
+  animation: navContentOpen 0.45s cubic-bezier(0.17, 0.84, 0.44, 1);
 }
 
 @keyframes navOpen {

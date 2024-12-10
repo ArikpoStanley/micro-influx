@@ -1,8 +1,6 @@
-import React from "react";
-
 // import { GrAdd } from "react-icons/gr";
 // import { IoIosNotifications } from "react-icons/io";
-import {hamburgerMenu} from "@/helpers/svgs";
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SearchBar, { SearchBarMobile } from "@/components/SearchBar";
 
 import ExportButton from "./ExportButton";
@@ -10,7 +8,7 @@ import ExportButton from "./ExportButton";
 export default function EarningsHeader() {
   return (
     <div className="overflow-x-hidden">
-      <header className="hidden justify-between minDesktop:flex overflow-x-hidden">
+      <header className="hidden justify-between overflow-x-hidden minDesktop:flex">
         <h3 className="page-header text-[18px] font-medium text-primary">
           History
         </h3>
@@ -21,14 +19,14 @@ export default function EarningsHeader() {
       </header>
 
       {/* Mobile Header */}
-      <header className="pr-1 overflow-x-hidden">
+      <header className="overflow-x-hidden pr-1">
         <div className="flex justify-between minDesktop:hidden">
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Earning History</h3>
           <div className="flex items-center gap-4">
             {/* <GrAdd size={24} />
             <IoIosNotifications size={24} /> */}
-            <button>{hamburgerMenu()}</button>
+            <HamburgerTrigger />
           </div>
         </div>
         <SearchBarMobile />

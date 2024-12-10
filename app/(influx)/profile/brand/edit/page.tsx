@@ -2,10 +2,10 @@
 
 import { useRouter } from "next/navigation";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import HeaderNotifBtns from "@/components/buttons/HeaderNotifBtns";
 import EditProfileFormBrand from "@/components/influx-forms/EditProfileFormBrand";
 import { tailedBackArrow } from "@/helpers/svgs";
-import { hamburgerMenu } from "@/helpers/svgs";
 
 import EditProfileHeader from "../../components/EditProfileHeader";
 import EditProfileSideInfo from "../../components/EditProfileSideInfo";
@@ -28,7 +28,7 @@ export default function ProfieEditPage() {
           <div className='h-8 w-8 rounded-md bg-[url("/images/think.png")] bg-cover'></div>
           <h3 className="font-medium text-primary">Edit Profile</h3>
           {/* <HeaderNotifBtns /> */}
-          {hamburgerMenu()}
+          <HamburgerTrigger />
         </div>
       </header>
       <div className="grid-cols-5 gap-4 midDesktop:grid">

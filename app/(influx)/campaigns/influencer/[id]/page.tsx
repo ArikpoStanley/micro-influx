@@ -2,20 +2,18 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import React from "react";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import SquareButton from "@/components/buttons/OpenMessageBtn";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import CampaignDetailPageBody from "../../components/CampaignDetailPageBody";
 import CampaignDetailPageHeader from "../../components/CampaignDetailPageHeader";
 import CampaignReciept from "../../components/CampaignReciept";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -45,7 +43,7 @@ export default function CampaignDetailPage() {
           </h4>
           <span className="text-lg font-normal">{campaign?.title}</span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
         {campaign?.status.toLowerCase() === "ongoing" && (
           <div className="hidden minDesktop:block">
             <SquareButton
@@ -62,7 +60,7 @@ export default function CampaignDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <CampaignReciept campaign={campaign} />
           )}
-          <div className="mt-5 rounded-2xl minDesktop:shadow-lg  bg-white lg:p-5 md:p-5">
+          <div className="mt-5 rounded-2xl bg-white md:p-5 lg:p-5 minDesktop:shadow-lg">
             <CampaignDetailPageHeader campaign={campaign} />
             <CampaignDetailPageBody />
           </div>

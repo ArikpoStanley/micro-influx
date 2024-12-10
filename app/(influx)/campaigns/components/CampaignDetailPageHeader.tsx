@@ -1,11 +1,16 @@
 /* eslint-disable @next/next/no-img-element */
+"use client";
+
+import { Button } from "@/components/buttons";
 import { OpenMessageButton } from "@/components/buttons/OpenMessageBtn";
+import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
+import Badge from "@/components/texts/Badge";
 import { cashIcon, downArrowIcon, shareIcon } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
+
 import CampaignDetailsItems from "./CampaignDetailsItems";
-import Badge from "@/components/texts/Badge";
-import ShareCampaignBtn from "@/components/buttons/ShareCampaignBtn";
-import { Button } from "@/components/buttons";
+
+/* eslint-disable @next/next/no-img-element */
 
 export default function CampaignDetailPageHeader({
   campaign,
@@ -14,7 +19,7 @@ export default function CampaignDetailPageHeader({
   campaign: CampaignProps;
   userType?: "brand" | "influencer";
 }) {
-  const currentURL = window.location.href; 
+  const currentURL = window.location.href;
   const param = currentURL.includes("completed");
   const influencer = currentURL.includes("influencer");
   const ongoing = currentURL.includes("9");
@@ -64,14 +69,14 @@ export default function CampaignDetailPageHeader({
         <div className="ml-4 flex flex-col justify-between py-1">
           <div className="flex items-center gap-4">
             <h4
-              className={`text flex gap-8 font-semibold minDesktop:text-2xl minDesktop:font-bold items-center ${userType === "brand" ? "text-white" : "text-primary"}`}
+              className={`text flex items-center gap-8 font-semibold minDesktop:text-2xl minDesktop:font-bold ${userType === "brand" ? "text-white" : "text-primary"}`}
             >
               {campaign.title}
               <div className="hidden minDesktop:block">
-              {!param && <ShareCampaignBtn />}
+                {!param && <ShareCampaignBtn />}
               </div>
               <div className="block minDesktop:hidden">
-              <div className="text-blue minDesktop:hidden">{shareIcon()}</div>
+                <div className="text-blue minDesktop:hidden">{shareIcon()}</div>
               </div>
             </h4>
             <div className="text-white minDesktop:hidden">{shareIcon()}</div>
@@ -102,10 +107,10 @@ export default function CampaignDetailPageHeader({
       <div className="mt-1 minDesktop:hidden">
         <CampaignDetailsItems userType={userType} campaign={campaign} />
       </div>
-      {ongoing &&(
+      {ongoing && (
         <div className="mt-4 minDesktop:hidden">
-        <Button variant="blue">Open Message</Button>
-      </div>
+          <Button variant="blue">Open Message</Button>
+        </div>
       )}
     </div>
   );

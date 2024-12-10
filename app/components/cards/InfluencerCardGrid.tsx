@@ -8,6 +8,7 @@ import { MdLocationOn } from "react-icons/md";
 
 import Badge from "@/components/texts/Badge";
 import { dot } from "@/helpers/svgs";
+import { useUserStore } from "@/stores/userSlice.ts";
 
 interface InfluencerCardGrid {
   isApplicationsSubmitted: boolean;
@@ -21,12 +22,21 @@ const services: string[] = [
   "Storytelling",
 ];
 
+type InfluencerCardGridProps = {
+  isApplicationsSubmitted?: boolean;
+  isApproved?: boolean;
+  applicationState?: "started" | "paused";
+};
+
 function InfluencerCardGrid({
   isApplicationsSubmitted = false,
   isApproved = false,
-}) {
+  applicationState,
+}: InfluencerCardGridProps) {
   const [showAllSkills, setShowAllSkills] = useState(false);
   const router = useRouter();
+
+  const userType = useUserStore((state) => state.userType);
 
   const visibleSkills = showAllSkills ? services : services.slice(0, 2);
 
@@ -36,7 +46,7 @@ function InfluencerCardGrid({
         "/campaigns/submitted-applications/2/application-details/1"
       );
 
-    router.push("/messages");
+    router.push(`/messages/${userType}`);
   };
 
   return (
@@ -79,15 +89,27 @@ function InfluencerCardGrid({
               className="border-none"
               onClick={(e) => {
                 e.stopPropagation();
-                handleNavigate("toChatPage");
+                if (applicationState === "paused")
+                  handleNavigate("toDetailsPage");
+                if (applicationState === "started")
+                  handleNavigate("toChatPage");
               }}
             >
-              <Image
-                height={24}
-                width={24}
-                alt={"Chat"}
-                src={"/svgs/chat.svg"}
-              />
+              {applicationState === "started" ? (
+                <Image
+                  height={24}
+                  width={24}
+                  alt={"Chat"}
+                  src={"/svgs/chat.svg"}
+                />
+              ) : (
+                <Image
+                  height={24}
+                  width={24}
+                  alt={"Chat"}
+                  src={"/svgs/chat-light.svg"}
+                />
+              )}
             </button>
           ) : (
             <button

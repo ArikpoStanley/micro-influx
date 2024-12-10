@@ -3,18 +3,17 @@
 
 import { useParams } from "next/navigation";
 
+import HamburgerTrigger from "@/components/HamburgerTrigger";
 import { Button } from "@/components/buttons";
 import CampaignGoalsAndObjectives from "@/components/campaign-goals-and-objectives";
 import { Campaigns } from "@/data/dummyDatas";
-import {
-  hamburgerMenu,
-  tailedBackArrow,
-  tailedBackArrowSm,
-} from "@/helpers/svgs";
+import { tailedBackArrow, tailedBackArrowSm } from "@/helpers/svgs";
 import { CampaignProps } from "@/types";
 
 import CampaignDetailPageHeader from "../../components/CampaignDetailPageHeader";
 import CampaignReciept from "../../components/CampaignReciept";
+
+/* eslint-disable @next/next/no-img-element */
 
 /* eslint-disable @next/next/no-img-element */
 
@@ -44,7 +43,7 @@ export default function CampaignDetailPage() {
             {campaign?.title}
           </span>
         </div>
-        <button className="minDesktop:hidden">{hamburgerMenu()}</button>
+        <HamburgerTrigger />
         {campaign?.status.toLowerCase() === "ongoing" && (
           <div className="hidden minDesktop:block">
             <Button>Open Messages</Button>
@@ -56,7 +55,7 @@ export default function CampaignDetailPage() {
           {campaign.status.toLowerCase() === "completed" && (
             <CampaignReciept campaign={campaign} />
           )}
-          <div className="mt-5 flex flex-col gap-4 rounded-2xl bg-white lg:p-5 md:p-5">
+          <div className="mt-5 flex flex-col gap-4 rounded-2xl bg-white md:p-5 lg:p-5">
             <CampaignDetailPageHeader
               campaign={campaign}
               userType="influencer"

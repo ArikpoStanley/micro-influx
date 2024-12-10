@@ -15,11 +15,13 @@ import { useGlobalStore } from "@/stores/globalStore";
 interface ApplicationDetailsProps {
   isApplicationsSubmitted?: boolean;
   isApproved?: boolean;
+  applicationState?: "started" | "paused";
 }
 
 const ApplicationDetails = ({
   isApplicationsSubmitted = false,
   isApproved = false,
+  applicationState,
 }: ApplicationDetailsProps) => {
   const router = useRouter();
 
@@ -115,6 +117,7 @@ const ApplicationDetails = ({
         isApproved={isApproved}
         viewMode={view}
         toggleView={handleViewModeChange}
+        applicationState={applicationState}
         isApplicationsSubmitted={isApplicationsSubmitted}
       />
     </>

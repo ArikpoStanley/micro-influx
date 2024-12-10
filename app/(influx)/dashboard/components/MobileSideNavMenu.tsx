@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect } from "react";
 
 import MobileSideNav from "@/components/MobileSideNav";
@@ -37,17 +39,21 @@ const MobileSideNavMenu = () => {
     };
   }, [setShowSideNav, showSideNav]);
   return (
-    <div
-      className={cn(
-        "fixed bottom-0 left-0 right-0 top-0 z-50 flex min-h-screen w-full overflow-hidden bg-black/50",
-        showSideNav ? "side-nav-open" : "side-nav-closed"
+    <>
+      {showSideNav === "true" && (
+        <div
+          className={cn(
+            "fixed bottom-0 left-0 right-0 top-0 z-50 flex min-h-screen w-full overflow-hidden bg-black/50",
+            showSideNav ? "side-nav-open" : "side-nav-closed"
+          )}
+          onClick={() => setShowSideNav("false")}
+        >
+          <div className="side-bar-content ml-auto h-screen w-[300px] overflow-y-scroll bg-white scrollbar-none">
+            <MobileSideNav />
+          </div>
+        </div>
       )}
-      onClick={() => setShowSideNav("false")}
-    >
-      <div className="side-bar-content ml-auto h-screen w-[300px] overflow-y-scroll bg-white transition-all scrollbar-none">
-        <MobileSideNav />
-      </div>
-    </div>
+    </>
   );
 };
 
