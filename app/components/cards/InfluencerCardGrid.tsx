@@ -159,7 +159,7 @@ function InfluencerCardGrid({
             ) : (
               <>
                 <div className="hidden items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:flex md:gap-2 md:text-base">
-                  <FaCrown className="size-4 text-blueNormal" />
+                  <FaCrown className="size-6 text-blueNormal" />
                   91% Job success
                 </div>
                 <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
@@ -183,11 +183,11 @@ function InfluencerCardGrid({
           </div>
 
           <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:gap-2 md:text-base">
-            <FaCrown className="size-4 text-blueNormal" />
+            <FaCrown className="size-5 text-blueNormal" />
             91% Job success
           </div>
           <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
-            <MdLocationOn className="size-4 text-blueNormal" />
+            <MdLocationOn className="size-5 text-blueNormal" />
             Lagos, Nigeria.
           </div>
         </div>
