@@ -37,6 +37,13 @@ function InfluencerCard({
 
   const userType = useUserStore((state) => state.userType);
 
+  const handleApproveApplicationChatButtonClick = (
+    param: "paused" | "started" | undefined
+  ) => {
+    if (param === "paused") handleNavigate("toDetailsPage");
+    if (param === "started") handleNavigate("toChatPage");
+  };
+
   const handleNavigate = (param: "toChatPage" | "toDetailsPage") => {
     if (param === "toDetailsPage")
       return router.push(
@@ -52,7 +59,7 @@ function InfluencerCard({
       className={` ${!isApplicationsSubmitted ? "rounded-2xl bg-white p-6 shadow" : ""} mb-4 cursor-pointer`}
     >
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-4">
+        <div className="flex w-max items-center gap-4">
           <Image
             height={48}
             width={48}
@@ -101,37 +108,41 @@ function InfluencerCard({
             </Button>
           </div>
         ) : (
-          <div className="flex">
+          <div className="flex flex-1">
             {isApproved ? (
-              <button
-                className="border-none"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  if (applicationState === "paused")
-                    handleNavigate("toDetailsPage");
-                  if (applicationState === "started")
-                    handleNavigate("toChatPage");
-                }}
-              >
-                {applicationState === "started" ? (
-                  <Image
-                    height={24}
-                    width={24}
-                    alt={"Chat"}
-                    src={"/svgs/chat.svg"}
-                  />
-                ) : (
-                  <Image
-                    height={24}
-                    width={24}
-                    alt={"Chat"}
-                    src={"/svgs/chat-light.svg"}
-                  />
-                )}
-              </button>
+              <div className="flex w-full items-center">
+                <div className="leaing-[1.6rem] mx-auto font-sf text-base font-medium text-blueDarker">
+                  Approved Application
+                </div>
+                <div>
+                  <button
+                    className="border-none"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleApproveApplicationChatButtonClick(applicationState);
+                    }}
+                  >
+                    {applicationState === "started" ? (
+                      <Image
+                        height={24}
+                        width={24}
+                        alt={"Chat"}
+                        src={"/svgs/chat.svg"}
+                      />
+                    ) : (
+                      <Image
+                        height={24}
+                        width={24}
+                        alt={"Chat"}
+                        src={"/svgs/chat-light.svg"}
+                      />
+                    )}
+                  </button>
+                </div>
+              </div>
             ) : (
               <button
-                className="border-none"
+                className="ml-auto border-none"
                 onClick={(e) => {
                   e.stopPropagation();
                   handleNavigate("toDetailsPage");
@@ -160,6 +171,7 @@ function InfluencerCard({
             ) : null}
           </p>{" "}
         </div>
+
         <div className="flex items-center gap-2">
           <FaCrown className="size-6 text-blueNormal" />
           91% Job success

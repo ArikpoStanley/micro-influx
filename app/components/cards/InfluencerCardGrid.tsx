@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { FaCrown } from "react-icons/fa";
 import { FaMoneyBills } from "react-icons/fa6";
 import { IoBookmarkOutline } from "react-icons/io5";
 import { MdLocationOn } from "react-icons/md";
@@ -52,9 +53,14 @@ function InfluencerCardGrid({
   return (
     <div
       onClick={() => handleNavigate("toDetailsPage")}
-      className="mb-4 cursor-pointer border-b-2 bg-white p-4 md:rounded-2xl md:p-6 md:shadow"
+      className="cursor-pointer border-b-2 bg-white p-4 md:rounded-2xl md:p-6 md:shadow"
     >
-      <div className="flex items-center justify-between">
+      {isApproved ? (
+        <div className="leaing-[1.6rem] md:leaing-[1.6rem] font-sf text-sm font-medium leading-[1.4rem] text-blueDarker md:hidden md:text-base">
+          Approved Application
+        </div>
+      ) : null}
+      <div className="flex justify-between">
         <div className="flex items-center gap-4">
           <Image
             height={48}
@@ -130,23 +136,62 @@ function InfluencerCardGrid({
         </div>
       </div>
 
-      <div className="my-6 flex items-center justify-between text-base text-blueDarker">
-        <div className="flex items-center gap-2">
-          <FaMoneyBills className="size-6 text-blueNormal" />{" "}
-          <p className="font-bold">
-            $450k{!isApplicationsSubmitted ? "+" : null}
+      {!isApproved ? (
+        <div className="my-6 flex items-center justify-between text-base text-blueDarker">
+          <div className="flex items-center gap-2">
+            <FaMoneyBills className="size-6 text-blueNormal" />{" "}
+            <p className="font-bold">
+              $450k{!isApplicationsSubmitted ? "+" : null}
+              {!isApplicationsSubmitted ? (
+                <span className="ml-1 text-sm font-normal text-whiteDarker">
+                  Earned
+                </span>
+              ) : null}
+            </p>{" "}
+          </div>
+          <div className="flex items-center gap-2">
             {!isApplicationsSubmitted ? (
-              <span className="ml-1 text-sm font-normal text-whiteDarker">
-                Earned
-              </span>
-            ) : null}
-          </p>{" "}
+              <>
+                {" "}
+                <MdLocationOn className="size-6 text-blueNormal" />
+                Lagos, Nigeria.
+              </>
+            ) : (
+              <>
+                <div className="hidden items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:flex md:gap-2 md:text-base">
+                  <FaCrown className="size-6 text-blueNormal" />
+                  91% Job success
+                </div>
+                <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
+                  <MdLocationOn className="size-6 text-blueNormal" />
+                  Lagos, Nigeria.
+                </div>
+              </>
+            )}
+          </div>
         </div>
-        <div className="flex items-center gap-2">
-          <MdLocationOn className="size-6 text-blueNormal" />
-          Lagos, Nigeria.
+      ) : (
+        <div className="my-6 flex items-center justify-between text-blueDarker">
+          <div className="flex items-center gap-1 md:gap-2">
+            <FaMoneyBills className="size-5 text-blueNormal" />{" "}
+            <p className="hidden text-sm font-bold md:block md:text-base">
+              $450+
+            </p>{" "}
+            <p className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
+              $450
+            </p>{" "}
+          </div>
+
+          <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:gap-2 md:text-base">
+            <FaCrown className="size-5 text-blueNormal" />
+            91% Job success
+          </div>
+          <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
+            <MdLocationOn className="size-5 text-blueNormal" />
+            Lagos, Nigeria.
+          </div>
         </div>
-      </div>
+      )}
 
       <div>
         <p className="line-clamp-2 text-base font-normal text-navyBlueNormal">

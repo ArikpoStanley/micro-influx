@@ -4,9 +4,9 @@ import Badge from "../texts/Badge";
 
 export default function ActiveAccountCard() {
   return (
-    <div className="my-4 flex items-center justify-between minDesktop:my-6">
+    <div className="flex w-[content] items-center justify-between md:justify-stretch md:gap-[2rem]">
       <div className="flex items-center gap-2">
-        <div className="h-[32px] w-[32px]"> {instagramIcon()}</div>
+        <div className="h-[2rem] w-[2rem]"> {instagramIcon()}</div>
 
         <div>
           {" "}
