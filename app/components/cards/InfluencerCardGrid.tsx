@@ -187,7 +187,7 @@ function InfluencerCardGrid({
             91% Job success
           </div>
           <div className="flex items-center gap-1 text-sm font-medium leading-[1.4rem] text-navyBlueNormal md:hidden md:gap-2 md:text-base">
-            <MdLocationOn className="size-6 text-blueNormal" />
+            <MdLocationOn className="size-4 text-blueNormal" />
             Lagos, Nigeria.
           </div>
         </div>
