@@ -37,6 +37,13 @@ function InfluencerCard({
 
   const userType = useUserStore((state) => state.userType);
 
+  const handleApproveApplicationChatButtonClick = (
+    param: "paused" | "started" | undefined
+  ) => {
+    if (param === "paused") handleNavigate("toDetailsPage");
+    if (param === "started") handleNavigate("toChatPage");
+  };
+
   const handleNavigate = (param: "toChatPage" | "toDetailsPage") => {
     if (param === "toDetailsPage")
       return router.push(
@@ -111,11 +118,8 @@ function InfluencerCard({
                   <button
                     className="border-none"
                     onClick={(e) => {
-                      e.stopPropagation();
-                      if (applicationState === "paused")
-                        handleNavigate("toDetailsPage");
-                      if (applicationState === "started")
-                        handleNavigate("toChatPage");
+                      e.preventDefault();
+                      handleApproveApplicationChatButtonClick(applicationState);
                     }}
                   >
                     {applicationState === "started" ? (
