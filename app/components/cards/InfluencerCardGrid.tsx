@@ -52,9 +52,14 @@ function InfluencerCardGrid({
   return (
     <div
       onClick={() => handleNavigate("toDetailsPage")}
-      className="mb-4 cursor-pointer border-b-2 bg-white p-4 md:rounded-2xl md:p-6 md:shadow"
+      className="cursor-pointer border-b-2 bg-white p-4 md:rounded-2xl md:p-6 md:shadow"
     >
-      <div className="flex items-center justify-between">
+      {isApproved ? (
+        <div className="leaing-[1.6rem] md:leaing-[1.6rem] font-sf text-sm font-medium leading-[1.4rem] text-blueDarker md:text-base">
+          Approved Application
+        </div>
+      ) : null}
+      <div className="flex justify-between">
         <div className="flex items-center gap-4">
           <Image
             height={48}
