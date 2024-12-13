@@ -24,7 +24,7 @@ export default function ActiveAccount({
             (item: number) => <ActiveAccountCard key={item} />
           )
         ) : (
-          <div className="grid grid-cols-1 gap-[1.625rem] md:grid-cols-2 xl:grid-cols-3">
+          <div className="grid w-full grid-cols-[repeat(auto-fit,_minmax(18.4375rem,_1fr))] gap-[1.625rem] py-4 md:py-6">
             {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((item: number) => (
               <ActiveAccountCard key={item} />
             ))}
